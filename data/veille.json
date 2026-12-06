@@ -1,5 +1,878 @@
 {
- "generatedAt": null,
- "sources": {},
- "items": []
+ "generatedAt": "2026-12-06T12:22:05.303Z",
+ "sources": {
+  "anssi": {
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
+  },
+  "certfr": {
+   "ok": true,
+   "url": "https://www.cert.ssi.gouv.fr/feed/",
+   "count": 30
+  },
+  "certfr-cti": {
+   "ok": true,
+   "url": "https://cert.cyber.gouv.fr/cti/feed/",
+   "count": 30
+  },
+  "cnil": {
+   "ok": true,
+   "url": "https://www.cnil.fr/fr/rss.xml",
+   "count": 10
+  },
+  "enisa": {
+   "ok": false,
+   "count": 0,
+   "error": "https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS : HTTP 404",
+   "keptFromPrevious": false
+  },
+  "lmi": {
+   "ok": true,
+   "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
+   "count": 30
+  }
+ },
+ "items": [
+  {
+   "title": "Avis de l’ANSSI sur les publications récentes concernant les avancées permises par l’IA et leur impact sur la cryptographie",
+   "link": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
+   "date": "2026-12-04T10:01:00.000Z",
+   "summary": "Ces derniers jours, plusieurs publications ([5, 9, 10]) font état d’avancées sur la résolution de problèmes mathématiques qui [...]",
+   "source": "anssi"
+  },
+  {
+   "title": "Résultats de l’enquête relative à la maturité des bénéficiaires de l’ANSSI en matière d’open source",
+   "link": "https://cyber.gouv.fr/actualites/resultats-enquete-maturite-beneficiaires-open-source/",
+   "date": "2026-12-03T08:39:00.000Z",
+   "summary": "L’ANSSI publie les résultats d'une enquête sur la maturité de ses bénéficiaires concernant l'utilisation et la sécurisation de logiciel open source.",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI accompagne les organisations dans leur sécurisation",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
+   "date": "2026-11-23T08:52:00.000Z",
+   "summary": "Toutes les organisations doivent faire face à de potentielles cyberattaques. Relevez votre niveau de sécurité avec le parcours de cybersécurité.",
+   "source": "anssi"
+  },
+  {
+   "title": "Appel à projets national du NCC-FR « Soutien au développement de solutions de cybersécurité »",
+   "link": "https://cyber.gouv.fr/actualites/appel-a-projets-national-du-ncc-fr-soutien-au-developpement-de-solutions-de-cybersecurite/",
+   "date": "2026-11-18T07:00:00.000Z",
+   "summary": "Incarné par l'ANSSI, le Centre de coordination cyber français (NCC-FR) lance son nouvel appel à projets « Soutien au [...]",
+   "source": "anssi"
+  },
+  {
+   "title": "Campagnes de déstabilisation et sabotage menées à l’encontre des intérêts français par la République islamique d’Iran",
+   "link": "https://cyber.gouv.fr/actualites/campagnes-de-d%C3%A9stabilisation-et-sabotage-men%C3%A9es-%C3%A0-lencontre-des-int%C3%A9r%C3%AAts-fran%C3%A7ais-par-la-r%C3%A9publique-islamique-diran/",
+   "date": "2026-11-09T16:00:00.000Z",
+   "summary": "Depuis les années 2020, le Centre de coordination des Crises Cyber (C4) [1] a observé des attaques à but de déstabilisation et [...]",
+   "source": "anssi"
+  },
+  {
+   "title": "Participation de l’ANSSI à l’European Cyber Week (ECW) 2026",
+   "link": "https://cyber.gouv.fr/actualites/anssi-ecw-2026/",
+   "date": "2026-11-09T15:35:00.000Z",
+   "summary": "Du 16 au 19 novembre 2026, l’ANSSI participera à l’European Cyber Week (ECW), le grand rendez-vous européen des acteurs de la [...]",
+   "source": "anssi"
+  },
+  {
+   "title": "ECSC 2026 : la Team France à Bochum",
+   "link": "https://cyber.gouv.fr/actualites/ecsc-2026-la-team-france-a-bochum/",
+   "date": "2026-10-12T07:03:00.000Z",
+   "summary": "Pour aller plus loin European Cybersecurity Challenge ECSC 2026 […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Résultat de l'appel à manifestation d‘intérêt – Sécurité des écosystèmes de cybersécurité",
+   "link": "https://cyber.gouv.fr/actualites/resultat-ami-sec/",
+   "date": "2026-09-30T10:00:00.000Z",
+   "summary": "L’ANSSI a publié le 17 juin 2026 un appel à manifestation d‘intérêt (AMI) pour le soutien à la création et […]",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI publie le rapport d’incident sur les cyberattaques ayant touché la DGFiP",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-publie-le-rapport-dincident-sur-les-cyberattaques-ayant-touche-la-dgfip/",
+   "date": "2026-09-29T10:00:00.000Z",
+   "summary": "Le Premier ministre a demandé à l’Agence nationale de la sécurité des systèmes d’information (ANSSI) un audit approfondi de la […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Cyber Résilience Act : l'ANSSI, l'ANFR et la DGE accompagnent les fabricants dans la conformité des produits numériques",
+   "link": "https://cyber.gouv.fr/actualites/cra-lanssi-lanfr-et-la-dge-accompagnent-les-fabricants-dans-la-conformite-des-produits-numeriques/",
+   "date": "2026-09-23T10:41:00.000Z",
+   "summary": "L'ANSSI, l'ANFR et la DGE ont coorganisé un évènement autour du Cyber Resilient Act (CRA) afin d'accompagner les fabricants dans la mise en conformité des produits numériques aux exigences du CRA",
+   "source": "anssi"
+  },
+  {
+   "title": "Cyberattaques : L’ANSSI met en place une capacité renforcée de réaction dédiée aux services de l’État",
+   "link": "https://cyber.gouv.fr/actualites/cyberattaques-lanssi-met-en-place-une-capacite-renforcee-de-reaction-dediee-aux-services-de-letat/",
+   "date": "2026-09-07T13:45:00.000Z",
+   "summary": "Face à l’intensification des attaques cybercriminelles liées à des violations de données affectant les services de l’Etat, le Premier ministre […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Transition post-quantique, l’ANSSI et ses partenaires du G7 publient un appel à action",
+   "link": "https://cyber.gouv.fr/actualites/transition-post-quantique-lanssi-et-ses-partenaires-du-g7-publient-un-appel-a-action/",
+   "date": "2026-09-03T07:19:00.000Z",
+   "summary": "Dans le cadre de la Présidence française du G7 (PFG7) en 2026 , l’ ANSSI a pris la tête du […]",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI renforce son engagement dans le Pacifique aux côtés du réseau PaCSON",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-renforce-son-engagement-dans-le-pacifique-aux-cotes-du-reseau-pacson/",
+   "date": "2026-08-05T09:00:00.000Z",
+   "summary": "Du 27 au 29 juillet 2026, l’ANSSI a participé à l’assemblée générale du réseau PaCSON (Pacific Cyber Security Operational Network) […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
+   "link": "https://cyber.gouv.fr/actualites/exigences-du-cra-processus-de-notification-pour-les-organismes-notifies/",
+   "date": "2026-07-21T10:00:00.000Z",
+   "summary": "Dans un contexte marqué par l’exploitation croissante de vulnérabilités affectant des produits numériques ayant un niveau de cybersécurité insuffisant, le […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Ciblage et compromission d’entités françaises par le Centre du service fédéral de sécurité de la fédération de Russie (FSB)",
+   "link": "https://cyber.gouv.fr/actualites/ciblage-et-compromission-dentites-francaises-par-le-fsb/",
+   "date": "2026-07-13T07:16:00.000Z",
+   "summary": "Depuis 2010, le Centre de coordination des Crises Cyber (C4) a observé le ciblage et la compromission d’entités françaises au […]",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI, l’ACPR et la Banque de France signent un accord de coopération",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-lacpr-et-la-banque-de-france-signe-un-accord-de-cooperation/",
+   "date": "2026-07-06T07:56:00.000Z",
+   "summary": "Les entités du secteur financier sont des cibles privilégiées en raison de la sensibilité des données qu’elles gèrent et des […]",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI publie un kit d’exercice de crise pour le secteur agroalimentaire.",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-publie-un-kit-dexercice-de-crise-pour-le-secteur-agroalimentaire/",
+   "date": "2026-06-25T09:55:00.000Z",
+   "summary": "A l’heure où la menace cyber est omniprésente, les organisations et les entreprises doivent se préparer et réagir rapidement en […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Publication d’un nouveau référentiel de formation dédié au pilotage de la remédiation",
+   "link": "https://cyber.gouv.fr/actualites/publication-dun-nouveau-r%C3%A9f%C3%A9rentiel-de-formation-d%C3%A9di%C3%A9-au-pilotage-de-la-rem%C3%A9diation/",
+   "date": "2026-06-17T09:16:00.000Z",
+   "summary": "La formation au cœur des missions de l’ANSSI A l’heure où le secteur du numérique en général et particulièrement celui […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Appel à manifestation d‘intérêt – Sécurité des écosystèmes de cybersécurité",
+   "link": "https://cyber.gouv.fr/actualites/appel-a-manifestation-dinteret-securite-des-ecosystemes-de-cybersecurite/",
+   "date": "2026-06-16T07:53:00.000Z",
+   "summary": "L'ANSSI ouvre un appel à manifestation d‘intérêt pour le soutien à la création et le développement d’entités chargées de l’accompagnement […]",
+   "source": "anssi"
+  },
+  {
+   "title": "L’ANSSI accompagne les organisateurs dans la cybersécurité du Sommet du G7 à Evian",
+   "link": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisateurs-dans-la-cybersecurite-du-sommet-du-g7-a-evian/",
+   "date": "2026-06-09T15:00:00.000Z",
+   "summary": "Dans un contexte de fortes tensions géopolitiques mondiales, la présidence française du G7 en 2026 est exposée à de potentielles […]",
+   "source": "anssi"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Xen (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans MongoDB PHP Driver (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Synology DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Synacor Zimbra Collaboration. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Shibboleth Identity Provider (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans SPIP (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans SPIP. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+   "date": "2026-12-04T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Microsoft Azure. Elle permet à un attaquant de provoquer une élévation de privilèges. Microsoft indique que la vulnérabilité CVE-2026-139934 est activement exploitée.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+   "date": "2026-12-03T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à…",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Mattermost Server (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Mattermost Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Laravel (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "date": "2026-12-02T00:00:00.000Z",
+   "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business Solution Virtual…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "date": "2026-12-01T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Point de situation de l’opération REACTIV – octobre 2026 (12 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/",
+   "date": "2026-11-12T00:00:00.000Z",
+   "summary": "Face à l’intensification des attaques cybercriminelles liées à des violations de données affectant les services de l’État, le Premier ministre a demandé le 1er septembre 2026 à l’Agence nationale de la sécurité des systèmes d’information (ANSSI) de mettre en…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Activités cyber offensives ciblant la France menées par des acteurs iraniens liés au CGRI (09 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/",
+   "date": "2026-11-09T00:00:00.000Z",
+   "summary": "Les membres du **Centre de Coordination des Crises Cyber (C4)** \\* ont observé plusieurs attaques à but de déstabilisation menées à l’encontre des intérêts français, qu’ils sont en mesure d’imputer **aux unités cyber-offensives Shahid Shoostari et Shahid…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Violations de données applicatives - Retour d’expérience du CERT-FR (20 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-008/",
+   "date": "2026-10-20T00:00:00.000Z",
+   "summary": "En 2025, le CERT-FR a suivi près de 200 violations de données issues d’applications web. Dans de nombreux cas, ces exfiltrations ont été permises par des actions attaquantes d’un faible niveau de complexité, sans exploitation de vulnérabilité technique. Les…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Vulnérabilités de produits du secteur santé : Retour d'expérience du CERT Santé et du CERT-FR (02 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-007/",
+   "date": "2026-10-02T00:00:00.000Z",
+   "summary": "Le CERT Santé et le CERT-FR assurent le traitement des vulnérabilités qui leur sont signalées par des tiers. A ce titre, ils accompagnent les éditeurs affectés dans la conception et le suivi de plan d’action incluant le développement de correctifs et la…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Point de situation de l’opération REACTIV – septembre 2026 (30 septembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-006/",
+   "date": "2026-09-30T00:00:00.000Z",
+   "summary": "Face à l’intensification des attaques cybercriminelles liées à des violations de données affectant les services de l’État, le Premier ministre a demandé le 1er septembre 2026 à l’Agence nationale de la sécurité des systèmes d’information (ANSSI) de mettre en…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Ciblage et compromission d’entités françaises au moyen du mode opératoire d’attaque Turla (13 juillet 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-004/",
+   "date": "2026-07-13T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 Les membres du Centre de Coordination des Crises Cyber (C4) ont observé le ciblage et la compromission d’entités françaises au moyen du mode opératoire d’attaque (MOA) Turla, opéré par le 16ème Centre du service fédéral de sécurité de…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Targeting and Compromise of French Entities Using the Turla Intrusion Set (13 juillet 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-005/",
+   "date": "2026-07-13T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 Members of the Cyber Crisis Coordination Centre (C4) have observed the targeting and compromise of French entities using the Turla intrusion set operated by the 16th Centre of the Federal Security Service of the Russian Federation…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Cyber Threat Overview 2025 (13 mai 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-003/",
+   "date": "2026-05-13T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 The boundaries which traditionally separate state-sponsored and cybercriminal actors continued to blur in 2025, thereby further complexifying the imputation process. The exploitation of legitimate applications and services for…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Panorama de la cybermenace 2025 (11 mars 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-002/",
+   "date": "2026-03-11T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 En 2025, les frontières qui existent traditionnellement entre acteurs étatiques et cybercriminels ont continué de s’éroder, complexifiant notamment le processus d'imputation. Ainsi par exemple le détournement, à des fins malveillantes…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "L’intelligence artificielle générative face aux attaques informatiques (04 février 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-001/",
+   "date": "2026-02-04T00:00:00.000Z",
+   "summary": "En tant que service numérique innovant, performant et flexible, l’IA générative est progressivement intégrée à l’éventail d’outils et de services auxquels sont susceptibles de recourir les attaquants informatiques quel que soit leur profil. Des modèles d’IA…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
+   "date": "2025-11-26T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Mobile phones : Threat landscape since 2015 (26 novembre 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
+   "date": "2025-11-26T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 Mobile phones are an integral part of everyday life. Their use in every aspect of life, personal as well as professional, makes them a prime target for malicious actors. Mobile phones actually offer unique opportunities for attackers…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Opération ENDGAME de novembre 2025 (13 novembre 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-011/",
+   "date": "2025-11-13T00:00:00.000Z",
+   "summary": "Dans le cadre de l'opération de coopération judiciaire internationale ENDGAME lancée en mai 2024, de nouvelles actions de démantèlement ont été menées contre les infrastructures liées à des codes cybercriminels depuis la semaine du 3 novembre 2025. Ces…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Campagne de notifications de menace envoyée par Apple (11 septembre 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-010/",
+   "date": "2025-09-11T00:00:00.000Z",
+   "summary": "Depuis 2021, Apple envoie des campagnes de notifications aux individus ciblés par des attaques menées à l’aide de logiciels espions. Ces logiciels, tels que Pegasus, Predator, Graphite ou Triangulation sont particulièrement sophistiqués et difficiles à…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Houken seeking a path by living on the edge with zero-days (01 juillet 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-009/",
+   "date": "2025-07-01T00:00:00.000Z",
+   "summary": "In September 2024, ANSSI observed an attack campaign seeking initial access to French entities’ networks through the exploitation of several zero-day vulnerabilities on Ivanti Cloud Service Appliance (CSA) devices. French organizations from governmental…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Opération ENDGAME 2025 (23 mai 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-008/",
+   "date": "2025-05-23T00:00:00.000Z",
+   "summary": "Entre le 19 et le 23 mai 2025, de nouvelles actions de démantèlement ont été menées contre plusieurs infrastructures liées à des codes cybercriminels. Ces actions ont été réalisées dans le cadre de l’opération de coopération judiciaire internationale ENDGAME…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Targeting and compromise of french entities using the APT28 intrusion set (29 avril 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-007/",
+   "date": "2025-04-29T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 ANSSI and its partners at the Cyber Crisis Coordination Center (C4) have observed informatic attacks conducted by APT28 operators between 2021 and 2024. The attackers are publicly linked to the Russian Federation. The APT28 intrusion…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Ciblage et compromission d'entités françaises au moyen du mode opératoire d'attaque APT28 (29 avril 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-006/",
+   "date": "2025-04-29T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 L’ANSSI et ses partenaires du Centre de coordination des crises cyber (C4) ont observé entre 2021 et 2024 des attaques informatiques conduites par les opérateurs d’APT28, qui sont publiquement rattachés par différentes sources à la…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Transports urbains - État de la menace informatique (17 avril 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-005/",
+   "date": "2025-04-17T00:00:00.000Z",
+   "summary": "La menace à l’encontre des entités des transports urbains cible des entreprises de toutes les tailles dans le monde entier qui opèrent différents modes de transport. La convergence de technologies industrielles et bureautique, l’interconnexion de réseaux…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Cyber Threat Overview 2024 (11 mars 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
+   "date": "2025-03-11T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 In this fourth edition of the Cyber Threat Overview, The French Cybersecurity Agency (ANSSI) addresses prevalent cybersecurity threats and the pivotal incidents which occurred in 2024. In line with the previous years, ANSSI estimates…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Panorama de la cybermenace 2024 (11 mars 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-003/",
+   "date": "2025-03-11T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 Dans cette quatrième édition du panorama de la menace, l’Agence nationale de la sécurité des systèmes d’information (ANSSI) revient sur les grandes tendances de la menace informatique ainsi que sur les éléments et incidents marquants…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Collectivités territoriales - Synthèse de la menace (24 février 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-002/",
+   "date": "2025-02-24T00:00:00.000Z",
+   "summary": "Les collectivités territoriales gèrent de nombreux services selon leurs compétences, en matière administrative et régalienne, mais également sur de nombreux aspects de la vie sociale, territoriale et économique d’un territoire. Les conséquences d’attaques…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Secteur du cloud - État de la menace informatique (20 février 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-001/",
+   "date": "2025-02-20T00:00:00.000Z",
+   "summary": "Le *Cloud computing*, devenu incontournable pour les secteurs public et privé, favorise la transformation numérique mais offre également de nouvelles opportunités d’attaques et problématiques de sécurité pour les organisations qui l’utilisent. L'ANSSI observe…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Secteur de l'eau : état de la menace informatique (28 novembre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-011/",
+   "date": "2024-11-28T00:00:00.000Z",
+   "summary": "En 2024, le secteur de l'eau a fait l'objet d'une attention particulière des attaquants informatiques notamment dans le contexte des Jeux Olympiques et Paralympiques 2024 et de l'importance portée à la qualité de l'eau de la Seine. A plusieurs reprises au…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Secteur de la santé - État de la menace informatique (07 novembre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-010/",
+   "date": "2024-11-07T00:00:00.000Z",
+   "summary": "Le secteur de la santé est un secteur hautement critique, qui intègre une typologie d’acteurs variée allant des acteurs liés à la gestion du système de santé, aux prestataires de soins, en passant par les industriels de produits de santé et les fournisseurs…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Exfiltration de données du secteur social - Retour d’expérience du CERT-FR (24 septembre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-009/",
+   "date": "2024-09-24T00:00:00.000Z",
+   "summary": "L’année 2023 et le début de l’année 2024 ont été marqués par de nombreux incidents ciblant des entités du secteur social gérant des données à caractère personnel. Compte tenu des impacts qu’ont eu ces exfiltrations de données, le CERT-FR propose un retour…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Organismes de recherche et think tanks - État de la menace informatique (02 septembre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-008/",
+   "date": "2024-09-02T00:00:00.000Z",
+   "summary": "Le secteur de la recherche et des *think tanks* couvre un périmètre large et hétéroclite. Celui-ci comprend des entités publiques et privées de toute nature, dont certaines peuvent être des fondations, des organisations internationales ou des associations…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Codes malveillants utilisés à des fins destructrices (11 juillet 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-007/",
+   "date": "2024-07-11T00:00:00.000Z",
+   "summary": "Les attaques à but de déstabilisation constituent des menaces informatiques qui visent de manière récurrente les grands évènements sportifs. Si elles prennent souvent la forme d’attaques par déni de service distribué (DDoS) ou de défigurations de sites Web…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Malicious activities linked to the Nobelium intrusion set (19 juin 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-006/",
+   "date": "2024-06-19T00:00:00.000Z",
+   "summary": "Several cyberattacks against French diplomatic entities can be linked to the Nobelium intrusion set. Nobelium is an intrusion set active since at least October 2020, used against high-value targets, most likely for espionage purposes. Western diplomatic…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Failles sur les équipements de sécurité - Retour d'expérience du CERT-FR (12 juin 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-005/",
+   "date": "2024-06-12T00:00:00.000Z",
+   "summary": "L'année 2023 et le début de l'année 2024 ont été marqués par de nombreux incidents concernant des équipements de sécurité présents notamment en bordure de réseau. Ces incidents ont pour origine l'exploitation d'une ou plusieurs vulnérabilités critiques dans…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+   "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+   "date": "2026-12-04T12:00:00.000Z",
+   "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence…",
+   "source": "cnil"
+  },
+  {
+   "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+   "date": "2026-12-03T12:00:00.000Z",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "source": "cnil"
+  },
+  {
+   "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+   "link": "https://www.cnil.fr/fr/air2026",
+   "date": "2026-12-03T12:00:00.000Z",
+   "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+   "source": "cnil"
+  },
+  {
+   "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
+   "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+   "date": "2026-11-27T12:00:00.000Z",
+   "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes…",
+   "source": "cnil"
+  },
+  {
+   "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
+   "date": "2026-11-26T12:00:00.000Z",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "source": "cnil"
+  },
+  {
+   "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
+   "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
+   "date": "2026-11-24T12:00:00.000Z",
+   "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment…",
+   "source": "cnil"
+  },
+  {
+   "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
+   "link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
+   "date": "2026-11-23T12:00:00.000Z",
+   "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est : « Comment je sécurise mes données personnelles en ligne ? ».",
+   "source": "cnil"
+  },
+  {
+   "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
+   "link": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
+   "date": "2026-11-23T12:00:00.000Z",
+   "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des « Trophées des classes », un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
+   "source": "cnil"
+  },
+  {
+   "title": "Contrôles de la CNIL : une charte pour tout comprendre",
+   "link": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
+   "date": "2026-11-23T12:00:00.000Z",
+   "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des…",
+   "source": "cnil"
+  },
+  {
+   "title": "IA et éducation : une résolution mondiale pour la protection des données",
+   "link": "https://www.cnil.fr/fr/gpa-ia-education",
+   "date": "2026-11-20T12:00:00.000Z",
+   "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
+   "source": "cnil"
+  },
+  {
+   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "date": "2026-12-04T18:04:33.000Z",
+   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaques en série, les systèmes IT sous pression",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+   "date": "2026-12-04T16:31:15.000Z",
+   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus…",
+   "source": "lmi"
+  },
+  {
+   "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+   "date": "2026-12-04T16:17:56.000Z",
+   "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par des entreprises…",
+   "source": "lmi"
+  },
+  {
+   "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+   "date": "2026-12-04T15:05:04.000Z",
+   "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements bretons concernés par…",
+   "source": "lmi"
+  },
+  {
+   "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+   "date": "2026-12-04T14:53:52.000Z",
+   "summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces données dès le 5…",
+   "source": "lmi"
+  },
+  {
+   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+   "date": "2026-12-04T13:44:00.000Z",
+   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés sur Amazon Bedrock.",
+   "source": "lmi"
+  },
+  {
+   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+   "date": "2026-12-04T09:43:39.000Z",
+   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la…",
+   "source": "lmi"
+  },
+  {
+   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "date": "2026-12-03T16:52:52.000Z",
+   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels…",
+   "source": "lmi"
+  },
+  {
+   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+   "date": "2026-12-03T13:17:04.000Z",
+   "summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la…",
+   "source": "lmi"
+  },
+  {
+   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+   "date": "2026-12-01T10:39:25.000Z",
+   "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+   "date": "2026-12-01T09:49:16.000Z",
+   "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit…",
+   "source": "lmi"
+  },
+  {
+   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+   "date": "2026-12-01T07:30:00.000Z",
+   "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En…",
+   "source": "lmi"
+  },
+  {
+   "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+   "date": "2026-11-30T16:06:08.000Z",
+   "summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au…",
+   "source": "lmi"
+  },
+  {
+   "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+   "date": "2026-11-30T14:28:18.000Z",
+   "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+   "date": "2026-11-30T14:09:17.000Z",
+   "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+   "source": "lmi"
+  },
+  {
+   "title": "Identité numérique : Docaposte lance Wallet Ready",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+   "date": "2026-11-30T12:52:19.000Z",
+   "summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+   "source": "lmi"
+  },
+  {
+   "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+   "date": "2026-11-30T08:00:00.000Z",
+   "summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des…",
+   "source": "lmi"
+  },
+  {
+   "title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+   "date": "2026-11-30T07:30:00.000Z",
+   "summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé…",
+   "source": "lmi"
+  },
+  {
+   "title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
+   "date": "2026-11-27T14:50:50.000Z",
+   "summary": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales…",
+   "source": "lmi"
+  },
+  {
+   "title": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
+   "date": "2026-11-27T14:39:12.000Z",
+   "summary": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
+   "date": "2026-11-27T09:56:54.000Z",
+   "summary": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
+   "date": "2026-11-27T09:08:03.000Z",
+   "summary": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
+   "date": "2026-11-27T08:27:48.000Z",
+   "summary": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses…",
+   "source": "lmi"
+  },
+  {
+   "title": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
+   "date": "2026-11-27T08:00:00.000Z",
+   "summary": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non…",
+   "source": "lmi"
+  },
+  {
+   "title": "Les lunettes Meta dans le viseur de la justice néerlandaise",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
+   "date": "2026-11-26T16:18:59.000Z",
+   "summary": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur…",
+   "source": "lmi"
+  },
+  {
+   "title": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
+   "date": "2026-11-26T14:39:32.000Z",
+   "summary": "Les eurodéputés ont adopté une mesure de simplification qui dispense certaines entreprises de tenir un registre exhaustif de leurs traitements de données personnelles. Cette évolution du RGPD, intégrée au règlement Omnibus IV, maintient toutefois des…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
+   "date": "2026-11-26T13:46:15.000Z",
+   "summary": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une…",
+   "source": "lmi"
+  },
+  {
+   "title": "1Password victime d'une intrusion via GitHub",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/1password-victime-d-une-intrusion-via-github",
+   "date": "2026-11-26T10:28:36.000Z",
+   "summary": "Le gestionnaire de mots de passe a subi une compromission de ses systèmes internes à la suite du piratage d'un compte GitHub d'entreprise. Si les coffres-forts chiffrés n'ont pas été affectés, des informations personnelles et des données techniques ont été…",
+   "source": "lmi"
+  },
+  {
+   "title": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
+   "date": "2026-11-26T08:15:00.000Z",
+   "summary": "Une campagne malveillante cible les développeurs .NET en diffusant de faux exercices techniques de recrutement contenant des dépendances NuGet compromises. Dans un rapport publié le 23 novembre 2026, Socket indique avoir identifié 13 paquets suspects…",
+   "source": "lmi"
+  },
+  {
+   "title": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
+   "date": "2026-11-26T07:30:00.000Z",
+   "summary": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels…",
+   "source": "lmi"
+  }
+ ]
 }
