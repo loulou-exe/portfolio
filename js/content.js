@@ -250,7 +250,7 @@ projets: [
        solution: "Réaliser un rapprochement systématique des deux inventaires et documenter les écarts constatés."}
     ],
 
-    competences: ["B2.1", "B2.2"],
+    competences: ["B1.1"],
 
     resultat: "Le projet a pour objectif d'obtenir un inventaire informatique plus fiable et cohérent avec la réalité du stock. Le rapprochement des données physiques et logiques permet d'identifier les anomalies, de faciliter leur correction et d'améliorer le suivi des équipements informatiques.",
 
@@ -634,7 +634,7 @@ projets: [
         { titre: "etape 3", texte: "Vérifier la configuration et la connectivité", commande: "", capture: "" },
       ],
       resultat: "Obtenir une adresse statique",
-      competences: ["B2.2","B1.5","B3.3"],
+      competences: ["B2.2","B1.5"],
       pdf: "assets/PROCEDURE - RES1.pdf",
     },
      /* {
