@@ -511,7 +511,7 @@ projets: [
     analyses: [
       {
         id: "nis2-vue-ensemble",
-        brouillon: true,   // ← analyse de départ rédigée à partir des textes officiels : à relire, vérifier et reformuler. Supprime cette ligne ensuite.
+       // brouillon: true,   // ← analyse de départ rédigée à partir des textes officiels : à relire, vérifier et reformuler. Supprime cette ligne ensuite.
         date: "2026-12-05",
         titre: "NIS 2 : ce que la directive change pour la cybersécurité d'une entreprise",
         source: "Directive (UE) 2022/2555 (EUR-Lex) et page NIS 2 de l'ANSSI",
