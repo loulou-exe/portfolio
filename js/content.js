@@ -445,7 +445,7 @@ projets: [
       "Savoir formuler une recommandation argumentée à un responsable ou à un dirigeant."
     ],
     methodes: [
-      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL, ENISA) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
+      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
       "Tri automatique par catégorie, détection des doublons entre sources et filtres (source, thématique, mots-clés).",
       "Lecture des textes officiels (EUR-Lex, sites de l'ANSSI et de la CNIL) pour vérifier chaque information importante.",
       "Rédaction d'analyses structurées : contexte, information, enjeux techniques et juridiques, conséquences, recommandations."
@@ -499,7 +499,7 @@ projets: [
         url: "https://www.cnil.fr/fr/rss.xml", urlsSecours: [], categorie: "Réglementation", actif: true },
       { id: "enisa", nom: "ENISA", site: "https://www.enisa.europa.eu/", type: "Agence européenne",
         url: "https://www.enisa.europa.eu/resolveuid/db2b76c88ed899fa6686a5a4a16d7ef5/RSS",
-        urlsSecours: ["https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS"], categorie: "Réglementation", actif: true },
+        urlsSecours: ["https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS"], categorie: "Réglementation", actif: false },
       { id: "lmi", nom: "LeMondeInformatique — Sécurité", site: "https://www.lemondeinformatique.fr/securite/", type: "Presse spécialisée",
         url: "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml", urlsSecours: [], categorie: "Cybersécurité", actif: true }
     ],
