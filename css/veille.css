@@ -1,0 +1,96 @@
+/* =====================================================================
+   Rubrique « Veille technologique » — styles propres à cette page.
+   Réutilise les variables du thème (css/style.css) : aucune couleur en dur,
+   donc le thème clair / bleu nuit s'applique automatiquement.
+   ===================================================================== */
+
+/* ---- présentation ---- */
+.vprob{margin:0 0 16px;padding:14px 18px;border:1px solid var(--cy-line);border-left:4px solid var(--cy);background:var(--cy-soft)}
+.vkicker{margin:0 0 4px;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cy)}
+.vprob-t{margin:0;font-size:clamp(1rem,2.2vw,1.2rem);line-height:1.5;color:var(--txt)}
+.vbox{border:1px solid var(--line2);background:var(--inset);padding:12px 14px;margin:0 0 14px}
+.vbox-t{margin:0 0 8px;padding-bottom:8px;border-bottom:2px solid var(--cy);font:700 13px var(--mono);color:var(--cy);text-transform:uppercase;letter-spacing:.06em}
+.vbox-tech .vbox-t{border-bottom-color:var(--sky)}
+.vbox-jur .vbox-t{border-bottom-color:var(--or);color:var(--or-t)}
+.vbox ul{margin-bottom:0}
+
+/* ---- indicateurs ---- */
+.vtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 18px}
+.vtile{display:flex;flex-direction:column;gap:2px;padding:12px 14px;background:var(--inset);border:1px solid var(--line2);border-top:3px solid var(--cy)}
+.vtile-l{font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.vtile-v{font:700 clamp(1.15rem,2.6vw,1.6rem)/1.25 var(--mono);color:var(--txt)}
+.vtile-s{font:11px var(--mono);color:var(--mut)}
+.vbars{display:grid;gap:8px;margin:0 0 6px}
+.vbar{display:grid;grid-template-columns:minmax(110px,150px) 1fr 34px;gap:10px;align-items:center;font:12px var(--mono)}
+.vbar-t{display:block;height:12px;background:var(--line)}
+.vbar-t i{display:block;height:100%;background:var(--vc,var(--cy));transition:width .6s ease}
+.vbar b{text-align:right}
+table.vsrc td small{color:var(--mut);font-family:var(--mono);font-size:11px}
+table.vsrc td.vnum{text-align:right;font-family:var(--mono);font-weight:700}
+
+/* couleurs par catégorie (variables du thème : pas de violet ni de rose) */
+.vc-regl{--vc:var(--cy)}
+.vc-vuln{--vc:var(--red)}
+.vc-inc{--vc:var(--or)}
+.vc-infra{--vc:var(--green)}
+.vc-cyber{--vc:var(--sky)}
+
+/* ---- barre d'outils des actualités ---- */
+.vtools{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 14px;margin:0 0 12px}
+.vfield{display:flex;flex-direction:column;min-width:150px}
+.vfield label{margin:0 0 4px}
+.vfield-q{flex:2 1 260px}
+.vfield select{width:100%}
+.chip .vn{font-size:10px;color:var(--mut);margin-left:2px}
+.chip .vn:not(:empty)::before{content:"("}
+.chip .vn:not(:empty)::after{content:")"}
+.vrefresh:disabled{opacity:.6;cursor:progress}
+.vmsg{margin:0 0 14px;padding:10px 14px;border:1px solid rgba(217,115,13,.55);border-left:4px solid var(--or);background:rgba(217,115,13,.08);font-size:13px}
+.vmsg p{margin:.2em 0}
+.vmsg ul{margin:.2em 0 .4em}
+.vmsg .vhelp{color:var(--mut);font-size:12px}
+.vmsg code{font-size:12px;background:var(--inset);padding:0 4px}
+
+/* ---- cartes d'actualité ---- */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.vcard{display:flex;flex-direction:column;gap:8px;padding:14px 16px;background:linear-gradient(180deg,var(--panel-a),var(--panel-b));
+  border:1px solid var(--line2);border-left:4px solid var(--vc,var(--cy));border-radius:2px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.vcard:hover{border-color:var(--vc,var(--cy));box-shadow:var(--glowbox);transform:translateY(-2px)}
+.vcard-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.vcard-h .tag{margin:0}
+.vcard .vcat{color:var(--vc,var(--cy));border-color:var(--vc,var(--cy))}
+.vdate{margin-left:auto;font:11px var(--mono);color:var(--mut)}
+.vcard h3{margin:0;font-family:var(--sans);font-size:1rem;line-height:1.35;color:var(--txt);letter-spacing:0;overflow-wrap:anywhere}
+.vsum{margin:0;font-size:13.5px;color:var(--mut);overflow-wrap:anywhere}
+.vcard-f{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding-top:6px}
+.vcard-f small{font:11px var(--mono);color:var(--mut)}
+.vmore-w{text-align:center;margin:16px 0 0}
+
+/* ---- analyses ---- */
+.vanalyse .d{color:var(--green-t)}
+.vanalyse .tag{margin:0}
+.va-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 22px;padding-top:8px}
+.va-grid section{min-width:0}
+.va-grid h4{margin:10px 0 4px;padding-bottom:4px;border-bottom:1px solid var(--line2);font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--cy)}
+.va-tech h4{color:var(--sky)}
+.va-jur h4{color:var(--or-t)}
+.va-reco h4{color:var(--green-t)}
+.va-grid ul{margin:.2em 0 .6em}
+.va-grid li{margin:0 0 .3em}
+.va-foot{margin:12px 0 0;padding-top:8px;border-top:1px dashed var(--line2)}
+
+/* ---- ressources ---- */
+.vres-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.vres{display:flex;flex-direction:column;padding:14px 16px;background:var(--inset);border:1px solid var(--line2);border-top:3px solid var(--cy)}
+.vres h3{margin:0 0 6px;color:var(--txt);font-size:1.05rem}
+.vres p{margin:.2em 0 .6em;font-size:14px}
+.vres-l{margin-top:auto!important;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+.vres-l .btn{font-size:12px;padding:5px 10px}
+
+@media (max-width:700px){
+  .vbar{grid-template-columns:100px 1fr 30px}
+  .vgrid,.vres-grid{grid-template-columns:1fr}
+  .vfield{min-width:100%}
+  .vtools .btn{width:100%;justify-content:center}
+}
+@media print{.vtools,.vmore-w,.vrefresh{display:none!important}.vcard{break-inside:avoid}}
