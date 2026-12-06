@@ -1,0 +1,26 @@
+name: Mise à jour de la veille RSS
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Télécharger les flux RSS
+        run: node scripts/update-veille.mjs
+      - name: Enregistrer l'archive si elle a changé
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add data/veille.json
+          git diff --staged --quiet || (git commit -m "Veille : mise à jour automatique des flux RSS" && git push)
