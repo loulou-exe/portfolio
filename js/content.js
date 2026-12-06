@@ -97,8 +97,8 @@ globalThis.PORTFOLIO = {
     travauxPratiques: [
       { titre: "COMPLET — TP DNS & DHCP", description: "l'adressage IP de toutes les cartes réseau des serveurs, la création de la ZRD et ZRI du DNS principal, la présence de la ZRD et ZRI dans le serveur DNS secondaire, la configuration du routage et de l'agent de relais dhcp, la présence de toutes les machines dans la zone de recherche directe et inversée, la configuration de LS1 et LS2 dans la DHCP principal, la configuration du basculement du DHCP, la preuve que le client ping www.google.fr à partir de LS1, la preuve que le client ping www.wikipedia.org à partir de LS2", lien: "assets/TP-EC1.pdf" },
       { titre: "COMPLET — TP DHCP", description: "La configuration IP complète des serveur(IP, MSR, passerelle, DNS...), La configuration les étendues LS1 et LS3(nom, ip de début et de fin, bail, passerelle, DNS...), La configuration complète du routage( NAT, agent de relais DHCP...), La preuve que le serveur DHCP-1 ai accès à internet, La preuve que le client reçois bien les adresses IP avec les options dans chaque Lan segment, La preuve que le client ai accès à internet", lien: "assets/TP-EC2.pdf" },
-     /* { titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC3.pdf" },
-      { titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC4.pdf" } */
+      { titre: "COMPLET — TP CISCO/ROUTAGE RIP", description: "Voici un TP justifiant une architecture virtuelle sur Cisco Packet Tracer représentant un routage RIP", lien: "assets/TP-EC3.pdf" },
+     /* { titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC4.pdf" } */
     ],
     // Dépose ton dossier E5 au format PDF dans assets/ puis indique son chemin ici.
     // Exemple : fichier: "assets/epreuve-e5.pdf"
