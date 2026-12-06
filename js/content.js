@@ -377,7 +377,7 @@ projets: [
   difficulte: "Facile",
   solution: "Remplacement complet du PC portable par un modèle conforme aux critères de sécurité du parc.",
   resultat: "Poste opérationnel et sécurisé",
-  competences: ["B1.2","B1.1","B1.5","B3.4"],
+  competences: ["B1.2","B1.1","B1.5","B3.3"],
   preuves: [{ titre: "INC0109785", lien: "assets/preuve.inc0109785.png" }]
 },
     {
@@ -399,7 +399,7 @@ projets: [
   difficulte: "Moyen",
   solution: "Réinitialisation du mot de passe utilisateur et raccordement filaire du poste au réseau local sur site pour valider l'authentification au domaine.",
   resultat: "Poste rattaché au domaine et session utilisateur opérationnelle",
-  competences: ["B1.2","B2.1","B3.1"],
+  competences: ["B1.2","B1.1","B2.3"],
   preuves: [{ titre: "INC0112654", lien: "assets/preuve.inc0112654.png" }]
 },
 {
@@ -419,7 +419,7 @@ projets: [
   difficulte: "Moyen",
   solution: "Ouverture d'une session via un compte administrateur local puis connexion au VPN pour joindre le domaine et authentifier le compte utilisateur.",
   resultat: "Poste rattaché au domaine et session utilisateur opérationnelle",
-  competences: ["B1.2", "B1.5", "B2.1"],
+  competences: ["B1.2", "B1.5", "B2.2"],
   preuves: [{ titre: "INC0112855", lien: "assets/preuve.inc0112855.png" }]
 },
 
