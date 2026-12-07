@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-07T18:23:47.087Z",
+ "generatedAt": "2026-12-07T19:37:11.286Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -21,6 +20,12 @@
    "ok": true,
    "url": "https://www.cnil.fr/fr/rss.xml",
    "count": 10
+  },
+  "enisa": {
+   "ok": false,
+   "count": 0,
+   "error": "https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS : HTTP 404",
+   "keptFromPrevious": false
   },
   "lmi": {
    "ok": true,
