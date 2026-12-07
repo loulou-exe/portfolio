@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T10:31:09.140Z",
+ "generatedAt": "2026-12-07T13:35:13.643Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "date": "2026-12-07T13:18:58.000Z",
+   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les…",
+   "source": "lmi"
+  },
+  {
    "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
    "date": "2026-12-07T09:12:29.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
    "date": "2026-11-27T09:08:03.000Z",
    "summary": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
-   "date": "2026-11-27T08:27:48.000Z",
-   "summary": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses…",
    "source": "lmi"
   }
  ]
