@@ -573,7 +573,7 @@
       'Il arrive sur login-micr0soft.example : un faux site qui relaie tout vers le vrai service (proxy inversé).',
       'Il saisit identifiant et mot de passe : l\'attaquant les transmet au vrai service en temps réel.',
       'Le service envoie un code à usage unique ; l\'utilisateur le tape sur le faux site.',
-      'L\'attaquant rejoue le code et récupère le cookie de session : il est connecté à la place de la victime.'], bad: true, verdict: '✖ COMPTE COMPROMIS — l'OTP repose sur un secret partagé saisi par l'utilisateur, qu'un faux site peut lui soutirer en temps réel.' },
+      'L\'attaquant rejoue le code et récupère le cookie de session : il est connecté à la place de la victime.'], bad: true, verdict: '✖ COMPTE COMPROMIS — l\'OTP repose sur un secret partagé saisi par l\'utilisateur, qu\'un faux site peut lui soutirer en temps réel.' },
     fido: { label: 'Clé de sécurité FIDO2 / YubiKey', steps: [
       'L\'utilisateur reçoit le même e-mail frauduleux et clique sur le lien.',
       'Il arrive sur le même faux site login-micr0soft.example.',
