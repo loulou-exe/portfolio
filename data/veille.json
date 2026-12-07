@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T16:21:10.561Z",
+ "generatedAt": "2026-12-07T18:19:50.671Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "Retour sur la journée scientifique de l’INESIA",
+   "link": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia/",
+   "date": "2026-12-07T17:40:00.000Z",
+   "summary": "Retour sur la journée scientifique de l'INESIA au cours de laquelle l'institut a présenté ses travaux sur l'impact de l'IA sur la sécurité des systèmes d'information critiques.",
+   "source": "anssi"
+  },
   {
    "title": "Avis de l’ANSSI sur les publications récentes concernant les avancées permises par l’IA et leur impact sur la cryptographie",
    "link": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
@@ -159,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/appel-a-manifestation-dinteret-securite-des-ecosystemes-de-cybersecurite/",
    "date": "2026-06-16T07:53:00.000Z",
    "summary": "L'ANSSI ouvre un appel à manifestation d‘intérêt pour le soutien à la création et le développement d’entités chargées de l’accompagnement […]",
-   "source": "anssi"
-  },
-  {
-   "title": "L’ANSSI accompagne les organisateurs dans la cybersécurité du Sommet du G7 à Evian",
-   "link": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisateurs-dans-la-cybersecurite-du-sommet-du-g7-a-evian/",
-   "date": "2026-06-09T15:00:00.000Z",
-   "summary": "Dans un contexte de fortes tensions géopolitiques mondiales, la présidence française du G7 en 2026 est exposée à de potentielles […]",
    "source": "anssi"
   },
   {
@@ -708,10 +708,10 @@
    "source": "lmi"
   },
   {
-   "title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "title": "Binance engage 10 Md$ pour préparer les cryptomonnaies au risque quantique",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
    "date": "2026-12-07T07:00:01.000Z",
-   "summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur…",
+   "summary": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne…",
    "source": "lmi"
   },
   {
