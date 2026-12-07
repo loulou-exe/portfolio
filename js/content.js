@@ -144,6 +144,12 @@ globalThis.PORTFOLIO = {
   competences: {
     // Niveaux : 0 Non évalué · 1 Découverte · 2 Application guidée · 3 Autonomie · 4 Maîtrise
     niveaux: {
+       "B1.1" : 3,
+       "B1.2" : 3,
+       "B1.3" : 0,
+       "B1.4" : 0,
+       "B1.5" : 3,
+       "B1.6" : 0,
       // "B2.1": 2,
     },
     // Preuves supplémentaires hors projets/missions/docs : { "B2.1": [{ titre: "…", lien: "assets/…" }] }
