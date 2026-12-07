@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T19:37:11.286Z",
+ "generatedAt": "2026-12-07T22:14:31.270Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -20,12 +20,6 @@
    "ok": true,
    "url": "https://www.cnil.fr/fr/rss.xml",
    "count": 10
-  },
-  "enisa": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS : HTTP 404",
-   "keptFromPrevious": false
   },
   "lmi": {
    "ok": true,
