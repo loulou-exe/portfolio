@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T07:49:02.262Z",
+ "generatedAt": "2026-12-07T10:31:09.140Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,27 @@
    "source": "cnil"
   },
   {
+   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "date": "2026-12-07T09:12:29.000Z",
+   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de…",
+   "source": "lmi"
+  },
+  {
+   "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "date": "2026-12-07T08:15:00.000Z",
+   "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de…",
+   "source": "lmi"
+  },
+  {
+   "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "date": "2026-12-07T08:00:00.000Z",
+   "summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises…",
+   "source": "lmi"
+  },
+  {
    "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
    "date": "2026-12-07T07:45:00.000Z",
@@ -845,27 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
    "date": "2026-11-27T08:27:48.000Z",
    "summary": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses…",
-   "source": "lmi"
-  },
-  {
-   "title": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-   "date": "2026-11-27T08:00:00.000Z",
-   "summary": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non…",
-   "source": "lmi"
-  },
-  {
-   "title": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-   "date": "2026-11-26T16:18:59.000Z",
-   "summary": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur…",
-   "source": "lmi"
-  },
-  {
-   "title": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
-   "date": "2026-11-26T14:39:32.000Z",
-   "summary": "Les eurodéputés ont adopté une mesure de simplification qui dispense certaines entreprises de tenir un registre exhaustif de leurs traitements de données personnelles. Cette évolution du RGPD, intégrée au règlement Omnibus IV, maintient toutefois des…",
    "source": "lmi"
   }
  ]
