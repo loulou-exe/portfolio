@@ -230,6 +230,12 @@
 
   /* ------------------------- état ------------------------- */
   var S = null;   /* état de la page ouverte : { cfg, root, items, status, filters, … } */
+  /* Archive « à jour » : générée par le workflow GitHub Actions il y a moins de rss.archiveMaxHeures (6 h par défaut).
+     Tant qu'elle l'est, la lecture via l'archive est un fonctionnement normal et non une alerte. */
+  function snapFresh() {
+    var t = S && S.snapAt ? Date.parse(S.snapAt) : NaN, max = ((S && S.cfg.rss.archiveMaxHeures) || 6) * 36e5;
+    return isFinite(t) && Date.now() - t <= max;
+  }
   var timer = null, CACHE = 'veille:v2';
 
   function activeSources(cfg) { return (cfg.sources || []).filter(function (s) { return s.actif !== false; }); }
@@ -378,12 +384,19 @@
     var html = '';
     if (S.fatal) html += '<p><b>Le chargement a échoué.</b> Recharge la page ou réessaie avec « Actualiser ».</p>';
     if (bad.length) html += '<p><b>Sources illisibles pour le moment :</b></p><ul>' + bad.join('') + '</ul>';
-    if (arch.length) html += '<p>Lecture en direct impossible pour : ' + arch.join(', ') + '. Ces articles viennent de l\'archive locale' +
-      (S.snapAt ? ' du ' + fmtDateTime(Date.parse(S.snapAt)) : '') + '.</p>';
-    if (bad.length || arch.length) {
-      html += '<p class="vhelp">Pourquoi ? Les sites officiels n\'autorisent pas toujours la lecture de leur flux depuis un autre site (règle CORS) ; la source peut aussi être en panne, ou la page ouverte hors connexion. ' +
-        'Solutions : activer l\'archive automatique (<code>scripts/update-veille.mjs</code>) ou renseigner un proxy personnel (<code>veille.rss.proxy</code>) — voir le README.</p>';
+    var calm = !!arch.length && !bad.length && !S.fatal && snapFresh();   /* archive récente et aucune erreur : simple information */
+    if (calm) {
+      html += '<p><b>Veille alimentée par l\'archive automatique</b>, actualisée par GitHub Actions. Dernière mise à jour : ' + fmtDateTime(Date.parse(S.snapAt)) + '.</p>' +
+        '<p class="vhelp">Les sites officiels n\'autorisent pas la lecture directe de leurs flux depuis un autre site (règle CORS) : une tâche planifiée les récupère côté serveur et enregistre les articles dans <code>data/veille.json</code>.</p>';
+    } else {
+      if (arch.length) html += '<p>Lecture en direct impossible pour : ' + arch.join(', ') + '. Ces articles viennent de l\'archive locale' +
+        (S.snapAt ? ' du ' + fmtDateTime(Date.parse(S.snapAt)) + (snapFresh() ? '' : ' (plus ancienne que ' + (S.cfg.rss.archiveMaxHeures || 6) + ' h : vérifie que le workflow GitHub Actions s\'exécute bien)') : '') + '.</p>';
+      if (bad.length || arch.length) {
+        html += '<p class="vhelp">Pourquoi ? Les sites officiels n\'autorisent pas toujours la lecture de leur flux depuis un autre site (règle CORS) ; la source peut aussi être en panne, ou la page ouverte hors connexion. ' +
+          'Solutions : activer l\'archive automatique (<code>scripts/update-veille.mjs</code>) ou renseigner un proxy personnel (<code>veille.rss.proxy</code>) — voir le README.</p>';
+      }
     }
+    err.className = 'vmsg' + (calm ? ' vok' : ''); err.setAttribute('role', calm ? 'status' : 'alert');
     err.hidden = !html; err.innerHTML = html;
   }
 
@@ -422,13 +435,14 @@
     var cfg = S.cfg, srcs = activeSources(cfg), items = S.items, ok = 0, live = 0, arch = 0, ko = 0;
     srcs.forEach(function (s) { var x = S.status[s.id]; if (!x) return; if (x.state === 'live') { live++; ok++; } else if (x.state === 'archive') { arch++; ok++; } else ko++; });
     var latest = items.reduce(function (m, it) { return it.ts != null && it.ts > m ? it.ts : m; }, 0);
-    var mode = !S.loaded ? '' : (live && !arch ? 'lecture en direct' : (arch && !live ? 'archive locale' : (live && arch ? 'direct + archive' : 'aucune donnée')));
+    var fresh = snapFresh();
+    var mode = !S.loaded ? '' : (live && !arch ? 'lecture en direct' : (arch && !live ? (fresh ? 'archive automatique' : 'archive locale') : (live && arch ? 'direct + archive' : 'aucune donnée')));
     var tile = function (label, val, sub) { return '<div class="vtile"><span class="vtile-l">' + label + '</span><b class="vtile-v">' + val + '</b><span class="vtile-s">' + (sub || '&nbsp;') + '</span></div>'; };
     var dash = '—';
     var tiles = '<div class="vtiles">' +
       tile('Actualités récupérées', S.loaded ? items.length : dash, S.loaded ? 'après suppression des doublons' : 'chargement…') +
       tile('Dernière actualisation', S.loaded ? fmtDateTime(S.at) : dash, mode) +
-      tile('Sources surveillées', S.loaded ? ok + ' / ' + srcs.length : srcs.length, S.loaded ? live + ' en direct · ' + arch + ' archive · ' + ko + ' en erreur' : 'sources actives') +
+      tile('Sources surveillées', S.loaded ? ok + ' / ' + srcs.length : srcs.length, S.loaded ? live + ' en direct · ' + arch + (fresh ? ' archive à jour' : ' archive') + ' · ' + ko + ' en erreur' : 'sources actives') +
       tile('Article le plus récent', latest ? fmtDate(latest) : dash, S.loaded && S.snapAt && arch ? 'archive du ' + fmtDateTime(Date.parse(S.snapAt)) : '') + '</div>';
     var max = 0, counts = {};
     (cfg.categories || []).forEach(function (c) { counts[c] = items.filter(function (it) { return it.cat === c; }).length; if (counts[c] > max) max = counts[c]; });
@@ -437,11 +451,13 @@
       return '<div class="vbar vc-' + (CAT_COLOR[c] || 'cyber') + '" role="listitem"><span>' + esc(c) + '</span><span class="vbar-t"><i style="width:' + w + '%"></i></span><b>' + (S.loaded ? n : dash) + '</b></div>';
     }).join('') + '</div>';
     var rows = srcs.map(function (s) {
-      var x = S.status[s.id], label = !x ? '…' : x.state === 'live' ? 'En direct' + (x.fallback ? ' (flux de remplacement)' : '') : x.state === 'archive' ? 'Archive' : 'Erreur';
-      var cls = !x ? '' : x.state === 'live' ? 'st-green' : x.state === 'archive' ? 'st-orange' : 'st-red';
-      var dot = !x ? '' : x.state === 'live' ? 'green' : x.state === 'archive' ? 'orange' : 'red';
+      var x = S.status[s.id], okArch = !!x && x.state === 'archive' && fresh;
+      var label = !x ? '…' : x.state === 'live' ? 'En direct' + (x.fallback ? ' (flux de remplacement)' : '') : x.state === 'archive' ? (okArch ? 'Archive à jour' : 'Archive') : 'Erreur';
+      var cls = !x ? '' : x.state === 'live' || okArch ? 'st-green' : x.state === 'archive' ? 'st-orange' : 'st-red';
+      var dot = !x ? '' : x.state === 'live' || okArch ? 'green' : x.state === 'archive' ? 'orange' : 'red';
+      var sub = okArch ? 'archive du ' + fmtDateTime(Date.parse(S.snapAt)) : (x && x.message ? x.message : '');
       return '<tr><td><a href="' + esc(s.site || s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.nom) + '</a><br><small>' + esc(s.type || '') + '</small></td>' +
-        '<td>' + (dot ? '<span class="led-dot ' + dot + '"></span> ' : '') + '<span class="' + cls + '">' + label + '</span>' + (x && x.message ? '<br><small>' + esc(x.message) + '</small>' : '') + '</td>' +
+        '<td>' + (dot ? '<span class="led-dot ' + dot + '"></span> ' : '') + '<span class="' + cls + '">' + label + '</span>' + (sub ? '<br><small>' + esc(sub) + '</small>' : '') + '</td>' +
         '<td class="vnum">' + (x ? x.n : dash) + '</td></tr>';
     }).join('');
     el.innerHTML = tiles + '<div class="cols"><div><h3>Articles par catégorie</h3>' + bars + '</div>' +
