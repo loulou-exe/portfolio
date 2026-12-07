@@ -101,7 +101,7 @@ globalThis.PORTFOLIO = {
     { id: "tp-ec2", competences: ["B2.1", "B2.2", "B1.5"], titre: "COMPLET — TP DHCP", description: "La configuration IP complète des serveur(IP, MSR, passerelle, DNS...), La configuration les étendues LS1 et LS3(nom, ip de début et de fin, bail, passerelle, DNS...), La configuration complète du routage( NAT, agent de relais DHCP...), La preuve que le serveur DHCP-1 ai accès à internet, La preuve que le client reçois bien les adresses IP avec les options dans chaque Lan segment, La preuve que le client ai accès à internet", lien: "assets/TP-EC2.pdf" },
      /* Pour un nouveau TP : ajoute un bloc avec un "id" unique et les codes du référentiel dans "competences" ;
         il apparaît alors dans la matrice de compétences (colonne TP) et dans le décompte des preuves. */
-     { id: "tp-ec3", competences: ["À compléter"], titre: "COMPLET — TP CISCO/ROUTAGE RIP", description: "Voici un TP justifiant une architecture virtuelle sur Cisco Packet Tracer représentant un routage RIP", lien: "assets/TP-EC3.pdf" },
+     { id: "tp-ec3", competences: ["B2.2"], titre: "COMPLET — TP CISCO/ROUTAGE RIP", description: "Voici un TP justifiant une architecture virtuelle sur Cisco Packet Tracer représentant un routage RIP", lien: "assets/TP-EC3.pdf" },
     /*  { id: "tp-ec4", competences: ["À compléter"], titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC4.pdf" } */
     ],
     // Dépose ton dossier E5 au format PDF dans assets/ puis indique son chemin ici.
@@ -447,7 +447,7 @@ projets: [
       "Relier chaque exigence réglementaire à une mesure technique qui pourrait se reporter à un contexte professionnel"
     ],
     methodes: [
-      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL, ENISA) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
+      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
       "Tri automatique par catégorie, détection des doublons entre sources et filtres (source, thématique, mots-clés).",
       "Lecture des textes officiels (EUR-Lex, sites de l'ANSSI et de la CNIL) pour vérifier chaque information importante.",
       "Rédaction d'analyses structurées : contexte, information, enjeux techniques et juridiques, conséquences, recommandations."
@@ -498,9 +498,6 @@ projets: [
         url: "https://cert.cyber.gouv.fr/cti/feed/", urlsSecours: [], categorie: "Incident", actif: true },
       { id: "cnil", nom: "CNIL", site: "https://www.cnil.fr/", type: "Autorité de protection des données",
         url: "https://www.cnil.fr/fr/rss.xml", urlsSecours: [], categorie: "Réglementation", actif: true },
-      { id: "enisa", nom: "ENISA", site: "https://www.enisa.europa.eu/", type: "Agence européenne",
-        url: "https://www.enisa.europa.eu/resolveuid/db2b76c88ed899fa6686a5a4a16d7ef5/RSS",
-        urlsSecours: ["https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS"], categorie: "Réglementation", actif: true },
       { id: "lmi", nom: "LeMondeInformatique — Sécurité", site: "https://www.lemondeinformatique.fr/securite/", type: "Presse spécialisée",
         url: "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml", urlsSecours: [], categorie: "Cybersécurité", actif: true }
     ],
