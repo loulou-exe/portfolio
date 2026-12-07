@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T04:28:55.345Z",
+ "generatedAt": "2026-12-07T07:49:02.262Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,34 @@
    "source": "cnil"
   },
   {
+   "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "date": "2026-12-07T07:45:00.000Z",
+   "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est…",
+   "source": "lmi"
+  },
+  {
+   "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "date": "2026-12-07T07:30:00.000Z",
+   "summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de…",
+   "source": "lmi"
+  },
+  {
+   "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "date": "2026-12-07T07:20:00.000Z",
+   "summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement…",
+   "source": "lmi"
+  },
+  {
+   "title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "date": "2026-12-07T07:00:01.000Z",
+   "summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne, sur…",
+   "source": "lmi"
+  },
+  {
    "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
    "date": "2026-12-04T18:04:33.000Z",
@@ -838,34 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
    "date": "2026-11-26T14:39:32.000Z",
    "summary": "Les eurodéputés ont adopté une mesure de simplification qui dispense certaines entreprises de tenir un registre exhaustif de leurs traitements de données personnelles. Cette évolution du RGPD, intégrée au règlement Omnibus IV, maintient toutefois des…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
-   "date": "2026-11-26T13:46:15.000Z",
-   "summary": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une…",
-   "source": "lmi"
-  },
-  {
-   "title": "1Password victime d'une intrusion via GitHub",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/1password-victime-d-une-intrusion-via-github",
-   "date": "2026-11-26T10:28:36.000Z",
-   "summary": "Le gestionnaire de mots de passe a subi une compromission de ses systèmes internes à la suite du piratage d'un compte GitHub d'entreprise. Si les coffres-forts chiffrés n'ont pas été affectés, des informations personnelles et des données techniques ont été…",
-   "source": "lmi"
-  },
-  {
-   "title": "De faux tests de recrutement ciblent les développeurs .NET via NuGet",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/de-faux-tests-de-recrutement-ciblent-les-developpeurs-net-via-nuget",
-   "date": "2026-11-26T08:15:00.000Z",
-   "summary": "Une campagne malveillante cible les développeurs .NET en diffusant de faux exercices techniques de recrutement contenant des dépendances NuGet compromises. Dans un rapport publié le 23 novembre 2026, Socket indique avoir identifié 13 paquets suspects…",
-   "source": "lmi"
-  },
-  {
-   "title": "Artex : les cyberattaquants intensifient l'utilisation d'agents IA offensifs",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-les-cyberattaquants-intensifient-l-utilisation-d-agents-ia-offensifs",
-   "date": "2026-11-26T07:30:00.000Z",
-   "summary": "L’utilisation d’Artex, un framework de tests d’intrusion piloté par des agents d’intelligence artificielle, progresse dans les campagnes malveillantes. Selon Microsoft Threat Intelligence, plusieurs groupes liés à des États et des acteurs cybercriminels…",
    "source": "lmi"
   }
  ]
