@@ -150,6 +150,15 @@ globalThis.PORTFOLIO = {
        "B1.4" : 0,
        "B1.5" : 3,
        "B1.6" : 0,
+       "B2.1" : 2,
+       "B2.2" : 3,
+       "B2.3" : 1,
+       "B3.1" : 0,
+       "B3.2" : 0,
+       "B3.3" : 2,
+       "B3.4" : 0,
+       "B3.5" : 0
+       
       // "B2.1": 2,
     },
     // Preuves supplémentaires hors projets/missions/docs : { "B2.1": [{ titre: "…", lien: "assets/…" }] }
