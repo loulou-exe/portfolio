@@ -46,6 +46,7 @@ table.vsrc td.vnum{text-align:right;font-family:var(--mono);font-weight:700}
 .chip .vn:not(:empty)::after{content:")"}
 .vrefresh:disabled{opacity:.6;cursor:progress}
 .vmsg{margin:0 0 14px;padding:10px 14px;border:1px solid rgba(217,115,13,.55);border-left:4px solid var(--or);background:rgba(217,115,13,.08);font-size:13px}
+.vmsg.vok{border-color:rgba(18,163,96,.45);border-left-color:var(--green);background:rgba(18,163,96,.07)}
 .vmsg p{margin:.2em 0}
 .vmsg ul{margin:.2em 0 .4em}
 .vmsg .vhelp{color:var(--mut);font-size:12px}
