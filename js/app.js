@@ -74,7 +74,7 @@
   }
   function proofsFor(code) {
     var has = function (x) { return (x.competences || []).indexOf(code) > -1; };
-    return { p: real(D.projets).filter(has), m: real(D.missions).filter(has), d: real(D.docs).filter(has), ex: ((D.competences || {}).preuves || {})[code] || [] };
+    return { p: real(D.projets).filter(has), t: real((D.formation || {}).travauxPratiques).filter(has), m: real(D.missions).filter(has), d: real(D.docs).filter(has), ex: ((D.competences || {}).preuves || {})[code] || [] };
   }
 
   /* ------------------------- rubriques ------------------------- */
@@ -401,7 +401,7 @@
     var blocs = ref.blocs.map(function (b) {
       return '<details class="fiche"><summary><span class="tag c">' + esc(b.id) + '</span><span class="sum-title">' + esc(b.titre) + '</span><span>' + b.competences.length + ' compétences</span></summary><div class="body"><ul>' +
         b.competences.map(function (c) {
-          var n = proofsFor(c.id), k = n.p.length + n.m.length + n.d.length + n.ex.length;
+          var n = proofsFor(c.id), k = n.p.length + n.t.length + n.m.length + n.d.length + n.ex.length;
           return '<li><b>' + esc(c.id) + '</b> ' + esc(c.libelle) + ' <a class="tag ' + (k ? 'c' : '') + '" href="#/competences">' + (k ? k + ' preuve' + (k > 1 ? 's' : '') : 'aucune preuve') + '</a></li>';
         }).join('') + '</ul></div></details>';
     }).join('');
@@ -419,7 +419,8 @@
         panel('Le site de l’école', '<div class="photo">' + img(f.photoSite, 'Site de l’école', 'photo du site de l’école') + '</div>') +
       '</div>' +
       panel('Travaux pratiques réalisés', '<ul>' + (f.travauxPratiques || []).map(function (p) {
-        return '<li><b>' + t(p.titre) + '</b> — ' + t(p.description) + (p.lien ? ' <a href="' + esc(p.lien) + '">ouvrir</a>' : '') + '</li>';
+        return '<li' + (p.id ? ' id="' + esc(p.id) + '"' : '') + '><b>' + t(p.titre) + '</b> — ' + t(p.description) + (p.lien ? ' <a href="' + esc(p.lien) + '">ouvrir</a>' : '') +
+          ((p.competences && p.competences.length) ? '<br><span class="hint">Compétences travaillées : </span>' + compTags(p.competences) : '') + '</li>';
       }).join('') + '</ul>') +
       panel('Épreuve E5 — pièce jointe', '<p>' + t((f.epreuveE5 || {}).description) + '</p><p>' +
         fileBtn((f.epreuveE5 || {}).fichier, 'Consulter mon document E5') +
@@ -680,7 +681,7 @@
   }
   function links(items, base, quiet) {
     if (!items.length) return quiet ? '' : '<span style="color:var(--mut)">—</span>';
-    return items.map(function (x) { return '<a class="tag c" href="#/' + base + (base === 'realisations' ? '' : '/' + enc(x.id)) + '">' + esc(x.titre) + '</a>'; }).join('');
+    return items.map(function (x) { return '<a class="tag c" href="#/' + base + (base === 'realisations' ? '' : '/' + enc(x.id)) + '">' + esc(base === 'formation' ? String(x.titre).replace(/^COMPLET\s*—\s*/, '') : x.titre) + '</a>'; }).join('');
   }
   function competences() {
     var C = D.competences || {}, niv = C.niveaux || {}, ref = D.referentiel || { blocs: [] };
@@ -688,13 +689,13 @@
     var rows = ref.blocs.map(function (b) {
       var prov = 0;
       var inner = b.competences.map(function (c) {
-        var pr = proofsFor(c.id), has = pr.p.length || pr.m.length || pr.d.length || pr.ex.length;
+        var pr = proofsFor(c.id), has = pr.p.length || pr.t.length || pr.m.length || pr.d.length || pr.ex.length;
         if (has) { proved++; prov++; }
-        return '<tr data-bloc="' + esc(b.id) + '" data-proof="' + (has ? 1 : 0) + '"><td><b>' + esc(c.id) + '</b></td><td>' + esc(c.libelle) + '</td><td class="c-lv">' + lvl(niv[c.id]) + '</td><td>' + links(pr.p, 'projets') + '</td><td>' + ((pr.m.length || pr.d.length) ? links(pr.m, 'realisations', true) + links(pr.d, 'documentation', true) : '<span style="color:var(--mut)">—</span>') +
+        return '<tr data-bloc="' + esc(b.id) + '" data-proof="' + (has ? 1 : 0) + '"><td><b>' + esc(c.id) + '</b></td><td>' + esc(c.libelle) + '</td><td class="c-lv">' + lvl(niv[c.id]) + '</td><td>' + links(pr.p, 'projets') + '</td><td>' + links(pr.t, 'formation') + '</td><td>' + ((pr.m.length || pr.d.length) ? links(pr.m, 'realisations', true) + links(pr.d, 'documentation', true) : '<span style="color:var(--mut)">—</span>') +
           '</td><td>' + (pr.ex.length ? pr.ex.map(function (e) { return '<a class="tag" href="' + esc(e.lien || '#') + '" target="_blank" rel="noopener">' + esc(e.titre) + '</a>'; }).join('') : '<span style="color:var(--mut)">—</span>') + '</td></tr>';
       }).join('');
       cov += '<div class="cov"><span>' + esc(b.id) + '</span><div class="meter"><i data-w="' + Math.round(prov / b.competences.length * 100) + '"></i></div><b>' + prov + '/' + b.competences.length + '</b></div>';
-      return '<tr class="bloc" data-bloc="' + esc(b.id) + '"><td colspan="6">' + esc(b.id) + ' — ' + esc(b.titre) + '</td></tr>' + inner;
+      return '<tr class="bloc" data-bloc="' + esc(b.id) + '"><td colspan="7">' + esc(b.id) + ' — ' + esc(b.titre) + '</td></tr>' + inner;
     }).join('');
     var tech = '<div class="skill-groups">' + (C.techniques || []).map(function (gr) {
       return '<section class="skill-group"><h3 class="skill-group-title">' + esc(gr.categorie) + '</h3><div class="skill-group-items">' +
@@ -704,11 +705,11 @@
     var chips = '<button type="button" class="chip" data-cfilter="" aria-pressed="true">Tous les blocs</button>' + ref.blocs.map(function (b) {
       return '<button type="button" class="chip" data-cfilter="' + esc(b.id) + '" aria-pressed="false">' + esc(b.id) + '</button>';
     }).join('');
-    return '<div class="page">' + head('competences', 'Compétences & matrice de suivi', 'Lien entre le référentiel, mes projets, mes missions, mes documentations et les preuves.') +
+    return '<div class="page">' + head('competences', 'Compétences & matrice de suivi', 'Lien entre le référentiel, mes projets, mes travaux pratiques, mes missions, mes documentations et les preuves.') +
       panel('Suivi des compétences', '<div class="coverage-summary"><b>' + proved + ' / ' + all.length + '</b><span>compétences avec au moins une preuve dans le portfolio</span></div><div class="coverage-bars">' + cov + '</div><p class="coverage-levels">Niveaux : ' + LEVELS.map(function (l, i) { return i + ' = ' + l; }).join(' · ') + '</p>') +
       panel('Compétences techniques', tech) +
       panel('Matrice de compétences', '<p class="hint">' + esc(ref.note || '') + '</p><div class="toolbar"><div class="chips" role="group" aria-label="Filtrer par bloc">' + chips + '</div><label class="chk"><input type="checkbox" id="onlyProof"> Avec preuve uniquement</label></div>' +
-        '<div class="table-wrap" tabindex="0" role="region" aria-label="Matrice de compétences"><table class="grid matrix" id="matrix"><thead><tr><th class="c-code">Code</th><th>Compétence</th><th class="c-lvl">Niveau</th><th>Projets</th><th>Missions / docs</th><th>Autres preuves</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="tbd" id="noComp" hidden>Aucune compétence ne correspond.</p>') + '</div>';
+        '<div class="table-wrap" tabindex="0" role="region" aria-label="Matrice de compétences"><table class="grid matrix" id="matrix"><thead><tr><th class="c-code">Code</th><th>Compétence</th><th class="c-lvl">Niveau</th><th>Projets</th><th>TP</th><th>Missions / docs</th><th>Autres preuves</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="tbd" id="noComp" hidden>Aucune compétence ne correspond.</p>') + '</div>';
   }
 
   /* ------------------------- Contact ------------------------- */
@@ -787,7 +788,12 @@
       if (cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     nav.classList.remove('open');
-    window.scrollTo(0, 0);
+    var anchor = r.name === 'formation' && r.param ? document.getElementById(r.param) : null;   /* lien depuis la matrice : #/formation/tp-ec1 */
+    if (anchor) {
+      /* défilement instantané (le CSS est en smooth) ; second passage car les images différées décalent la mise en page */
+      var goTo = function () { anchor.scrollIntoView({ block: 'center', behavior: 'instant' }); };
+      goTo(); setTimeout(goTo, 350);
+    } else window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
     if (!r.name) bindTopology();
     enhance();

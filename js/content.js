@@ -95,10 +95,12 @@ globalThis.PORTFOLIO = {
     photoSite: "assets/ecole.photoSite.jpg",
     technologies: ["Cisco Packet Tracer, Hyperviseur VMware Workstation Pro : Debian et Windows"],
     travauxPratiques: [
-      { titre: "COMPLET — TP DNS & DHCP", description: "l'adressage IP de toutes les cartes réseau des serveurs, la création de la ZRD et ZRI du DNS principal, la présence de la ZRD et ZRI dans le serveur DNS secondaire, la configuration du routage et de l'agent de relais dhcp, la présence de toutes les machines dans la zone de recherche directe et inversée, la configuration de LS1 et LS2 dans la DHCP principal, la configuration du basculement du DHCP, la preuve que le client ping www.google.fr à partir de LS1, la preuve que le client ping www.wikipedia.org à partir de LS2", lien: "assets/TP-EC1.pdf" },
-      { titre: "COMPLET — TP DHCP", description: "La configuration IP complète des serveur(IP, MSR, passerelle, DNS...), La configuration les étendues LS1 et LS3(nom, ip de début et de fin, bail, passerelle, DNS...), La configuration complète du routage( NAT, agent de relais DHCP...), La preuve que le serveur DHCP-1 ai accès à internet, La preuve que le client reçois bien les adresses IP avec les options dans chaque Lan segment, La preuve que le client ai accès à internet", lien: "assets/TP-EC2.pdf" },
-      { titre: "COMPLET — TP CISCO/ROUTAGE RIP", description: "Voici un TP justifiant une architecture virtuelle sur Cisco Packet Tracer représentant un routage RIP", lien: "assets/TP-EC3.pdf" },
-     /* { titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC4.pdf" } */
+      { id: "tp-ec1", competences: ["B2.2", "B1.5"], titre: "COMPLET — TP DNS & DHCP", description: "l'adressage IP de toutes les cartes réseau des serveurs, la création de la ZRD et ZRI du DNS principal, la présence de la ZRD et ZRI dans le serveur DNS secondaire, la configuration du routage et de l'agent de relais dhcp, la présence de toutes les machines dans la zone de recherche directe et inversée, la configuration de LS1 et LS2 dans la DHCP principal, la configuration du basculement du DHCP, la preuve que le client ping www.google.fr à partir de LS1, la preuve que le client ping www.wikipedia.org à partir de LS2", lien: "assets/TP-EC1.pdf" },
+      { id: "tp-ec2", competences: ["B2.1", "B2.2", "B1.5"], titre: "COMPLET — TP DHCP", description: "La configuration IP complète des serveur(IP, MSR, passerelle, DNS...), La configuration les étendues LS1 et LS3(nom, ip de début et de fin, bail, passerelle, DNS...), La configuration complète du routage( NAT, agent de relais DHCP...), La preuve que le serveur DHCP-1 ai accès à internet, La preuve que le client reçois bien les adresses IP avec les options dans chaque Lan segment, La preuve que le client ai accès à internet", lien: "assets/TP-EC2.pdf" },
+     /* Pour un nouveau TP : ajoute un bloc avec un "id" unique et les codes du référentiel dans "competences" ;
+        il apparaît alors dans la matrice de compétences (colonne TP) et dans le décompte des preuves.
+     { id: "tp-ec3", competences: ["À compléter"], titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC3.pdf" },
+      { id: "tp-ec4", competences: ["À compléter"], titre: "À compléter — TP réalisé", description: "À compléter", lien: "assets/TP-EC4.pdf" } */
     ],
     // Dépose ton dossier E5 au format PDF dans assets/ puis indique son chemin ici.
     // Exemple : fichier: "assets/epreuve-e5.pdf"
@@ -250,7 +252,7 @@ projets: [
        solution: "Réaliser un rapprochement systématique des deux inventaires et documenter les écarts constatés."}
     ],
 
-    competences: ["B1.1"],
+    competences: ["B2.1", "B2.2"],
 
     resultat: "Le projet a pour objectif d'obtenir un inventaire informatique plus fiable et cohérent avec la réalité du stock. Le rapprochement des données physiques et logiques permet d'identifier les anomalies, de faciliter leur correction et d'améliorer le suivi des équipements informatiques.",
 
@@ -377,7 +379,7 @@ projets: [
   difficulte: "Facile",
   solution: "Remplacement complet du PC portable par un modèle conforme aux critères de sécurité du parc.",
   resultat: "Poste opérationnel et sécurisé",
-  competences: ["B1.2","B1.1","B1.5","B3.3"],
+  competences: ["B1.2","B1.1","B1.5","B3.4"],
   preuves: [{ titre: "INC0109785", lien: "assets/preuve.inc0109785.png" }]
 },
     {
@@ -399,7 +401,7 @@ projets: [
   difficulte: "Moyen",
   solution: "Réinitialisation du mot de passe utilisateur et raccordement filaire du poste au réseau local sur site pour valider l'authentification au domaine.",
   resultat: "Poste rattaché au domaine et session utilisateur opérationnelle",
-  competences: ["B1.2","B1.1","B2.3"],
+  competences: ["B1.2","B2.1","B3.1"],
   preuves: [{ titre: "INC0112654", lien: "assets/preuve.inc0112654.png" }]
 },
 {
@@ -419,7 +421,7 @@ projets: [
   difficulte: "Moyen",
   solution: "Ouverture d'une session via un compte administrateur local puis connexion au VPN pour joindre le domaine et authentifier le compte utilisateur.",
   resultat: "Poste rattaché au domaine et session utilisateur opérationnelle",
-  competences: ["B1.2", "B1.5", "B2.2"],
+  competences: ["B1.2", "B1.5", "B2.1"],
   preuves: [{ titre: "INC0112855", lien: "assets/preuve.inc0112855.png" }]
 },
 
@@ -440,12 +442,10 @@ projets: [
     presentation: "La directive (UE) 2022/2555, dite NIS 2, remplace la directive NIS de 2016. Elle élargit le nombre de secteurs et d'entités concernés, impose des mesures minimales de gestion des risques, un délai strict de déclaration des incidents et engage la responsabilité des dirigeants. Pour un technicien SISR, elle se traduit concrètement dans l'infrastructure : annuaire Active Directory, droits d'accès, réseau, sauvegardes, supervision et gestion des vulnérabilités.",
     objectifs: [
       "Suivre l'avancement de NIS 2 et de sa transposition en droit français.",
-      "Relier chaque exigence réglementaire à une mesure technique que je peux mettre en œuvre ou auditer.",
-      "Repérer les vulnérabilités et incidents qui illustrent les obligations de la directive.",
-      "Savoir formuler une recommandation argumentée à un responsable ou à un dirigeant."
+      "Relier chaque exigence réglementaire à une mesure technique qui pourrait se reporter à un contexte professionnel"
     ],
     methodes: [
-      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
+      "Flux RSS d'organismes officiels (ANSSI, CERT-FR, CNIL, ENISA) et d'une source de presse spécialisée, agrégés par le lecteur de cette page.",
       "Tri automatique par catégorie, détection des doublons entre sources et filtres (source, thématique, mots-clés).",
       "Lecture des textes officiels (EUR-Lex, sites de l'ANSSI et de la CNIL) pour vérifier chaque information importante.",
       "Rédaction d'analyses structurées : contexte, information, enjeux techniques et juridiques, conséquences, recommandations."
@@ -455,7 +455,6 @@ projets: [
         "Sécurisation des infrastructures et Active Directory (administration, durcissement)",
         "Gestion des habilitations et des comptes à privilèges",
         "Segmentation réseau et filtrage",
-        "Sauvegardes (règle 3-2-1, tests de restauration)",
         "Authentification multifacteur",
         "Supervision et journalisation",
         "Gestion des vulnérabilités et des correctifs",
@@ -499,7 +498,7 @@ projets: [
         url: "https://www.cnil.fr/fr/rss.xml", urlsSecours: [], categorie: "Réglementation", actif: true },
       { id: "enisa", nom: "ENISA", site: "https://www.enisa.europa.eu/", type: "Agence européenne",
         url: "https://www.enisa.europa.eu/resolveuid/db2b76c88ed899fa6686a5a4a16d7ef5/RSS",
-        urlsSecours: ["https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS"], categorie: "Réglementation", actif: false },
+        urlsSecours: ["https://www.enisa.europa.eu/resolveuid/67ae856777742cbaffa839d438e0b59f/RSS"], categorie: "Réglementation", actif: true },
       { id: "lmi", nom: "LeMondeInformatique — Sécurité", site: "https://www.lemondeinformatique.fr/securite/", type: "Presse spécialisée",
         url: "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml", urlsSecours: [], categorie: "Cybersécurité", actif: true }
     ],
@@ -511,7 +510,7 @@ projets: [
     analyses: [
       {
         id: "nis2-vue-ensemble",
-       
+        brouillon: true,   // ← analyse de départ rédigée à partir des textes officiels : à relire, vérifier et reformuler. Supprime cette ligne ensuite.
         date: "2026-12-05",
         titre: "NIS 2 : ce que la directive change pour la cybersécurité d'une entreprise",
         source: "Directive (UE) 2022/2555 (EUR-Lex) et page NIS 2 de l'ANSSI",
@@ -634,7 +633,7 @@ projets: [
         { titre: "etape 3", texte: "Vérifier la configuration et la connectivité", commande: "", capture: "" },
       ],
       resultat: "Obtenir une adresse statique",
-      competences: ["B2.2","B1.5"],
+      competences: ["B2.2","B1.5","B3.3"],
       pdf: "assets/PROCEDURE - RES1.pdf",
     },
      /* {
