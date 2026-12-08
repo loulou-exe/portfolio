@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:30:36.015Z",
+ "generatedAt": "2026-12-08T16:18:12.369Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -169,6 +169,55 @@
    "source": "anssi"
   },
   {
+   "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+   "date": "2026-12-08T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
    "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
    "date": "2026-12-07T00:00:00.000Z",
@@ -327,55 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
    "date": "2026-12-03T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans les produits HPE Aruba Networking (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
-   "date": "2026-12-03T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-   "date": "2026-12-03T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-   "date": "2026-12-03T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
-   "date": "2026-12-03T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à…",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-   "date": "2026-12-02T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
    "source": "certfr"
   },
   {
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+   "date": "2026-12-08T14:47:50.000Z",
+   "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas d’ordinateur…",
+   "source": "lmi"
+  },
+  {
    "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
    "date": "2026-12-08T10:09:28.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
    "date": "2026-11-27T14:50:50.000Z",
    "summary": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales…",
-   "source": "lmi"
-  },
-  {
-   "title": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-   "date": "2026-11-27T14:39:12.000Z",
-   "summary": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures…",
    "source": "lmi"
   }
  ]
