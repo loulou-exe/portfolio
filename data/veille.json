@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:33:33.588Z",
+ "generatedAt": "2026-12-08T10:20:52.567Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -29,8 +29,15 @@
  },
  "items": [
   {
-   "title": "Retour sur la journée scientifique de l’INESIA",
-   "link": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-scientifique-de-linesia/",
+   "title": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
+   "link": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+   "date": "2026-12-08T15:34:00.000Z",
+   "summary": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "source": "anssi"
+  },
+  {
+   "title": "Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’INESIA",
+   "link": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/",
    "date": "2026-12-07T17:40:00.000Z",
    "summary": "Retour sur la journée scientifique de l'INESIA au cours de laquelle l'institut a présenté ses travaux sur l'impact de l'IA sur la sécurité des systèmes d'information critiques.",
    "source": "anssi"
@@ -159,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/publication-dun-nouveau-r%C3%A9f%C3%A9rentiel-de-formation-d%C3%A9di%C3%A9-au-pilotage-de-la-rem%C3%A9diation/",
    "date": "2026-06-17T09:16:00.000Z",
    "summary": "La formation au cœur des missions de l’ANSSI A l’heure où le secteur du numérique en général et particulièrement celui […]",
-   "source": "anssi"
-  },
-  {
-   "title": "Appel à manifestation d‘intérêt – Sécurité des écosystèmes de cybersécurité",
-   "link": "https://cyber.gouv.fr/actualites/appel-a-manifestation-dinteret-securite-des-ecosystemes-de-cybersecurite/",
-   "date": "2026-06-16T07:53:00.000Z",
-   "summary": "L'ANSSI ouvre un appel à manifestation d‘intérêt pour le soutien à la création et le développement d’entités chargées de l’accompagnement […]",
    "source": "anssi"
   },
   {
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "link": "https://www.cnil.fr/fr/paname",
+   "date": "2026-12-08T12:00:00.000Z",
+   "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données…",
+   "source": "cnil"
+  },
+  {
    "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
    "date": "2026-12-04T12:00:00.000Z",
@@ -652,11 +659,18 @@
    "source": "cnil"
   },
   {
-   "title": "IA et éducation : une résolution mondiale pour la protection des données",
-   "link": "https://www.cnil.fr/fr/gpa-ia-education",
-   "date": "2026-11-20T12:00:00.000Z",
-   "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
-   "source": "cnil"
+   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+   "date": "2026-12-08T10:09:28.000Z",
+   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+   "date": "2026-12-08T09:43:14.000Z",
+   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la…",
+   "source": "lmi"
   },
   {
    "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
    "date": "2026-11-27T14:39:12.000Z",
    "summary": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
-   "date": "2026-11-27T09:56:54.000Z",
-   "summary": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-   "date": "2026-11-27T09:08:03.000Z",
-   "summary": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code…",
    "source": "lmi"
   }
  ]
