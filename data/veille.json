@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T04:43:28.094Z",
+ "generatedAt": "2026-12-09T08:00:10.842Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+   "date": "2026-12-09T07:44:36.000Z",
+   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+   "source": "lmi"
+  },
+  {
    "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
    "date": "2026-12-08T14:47:50.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
    "date": "2026-11-30T07:30:00.000Z",
    "summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé…",
-   "source": "lmi"
-  },
-  {
-   "title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-   "date": "2026-11-27T14:50:50.000Z",
-   "summary": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales…",
    "source": "lmi"
   }
  ]
