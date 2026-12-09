@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:54:38.060Z",
+ "generatedAt": "2026-12-09T19:16:41.965Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+   "date": "2026-12-09T17:38:45.000Z",
+   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que…",
+   "source": "lmi"
+  },
+  {
    "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
    "date": "2026-12-09T14:33:38.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
    "date": "2026-11-30T12:52:19.000Z",
    "summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-   "source": "lmi"
-  },
-  {
-   "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
-   "date": "2026-11-30T08:00:00.000Z",
-   "summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des…",
    "source": "lmi"
   }
  ]
