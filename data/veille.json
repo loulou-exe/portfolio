@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-10T04:58:53.465Z",
+ "generatedAt": "2026-12-10T08:09:09.138Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -589,6 +590,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+   "date": "2026-12-10T12:00:00.000Z",
+   "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+   "source": "cnil"
+  },
+  {
    "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
    "link": "https://www.cnil.fr/fr/paname",
    "date": "2026-12-08T12:00:00.000Z",
@@ -652,11 +660,11 @@
    "source": "cnil"
   },
   {
-   "title": "Contrôles de la CNIL : une charte pour tout comprendre",
-   "link": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-   "date": "2026-11-23T12:00:00.000Z",
-   "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des…",
-   "source": "cnil"
+   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+   "date": "2026-12-10T06:42:44.000Z",
+   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute…",
+   "source": "lmi"
   },
   {
    "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
@@ -859,13 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
    "date": "2026-11-30T14:09:17.000Z",
    "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-   "source": "lmi"
-  },
-  {
-   "title": "Identité numérique : Docaposte lance Wallet Ready",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-   "date": "2026-11-30T12:52:19.000Z",
-   "summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
    "source": "lmi"
   }
  ]
