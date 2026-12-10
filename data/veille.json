@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-10T14:00:21.195Z",
+ "generatedAt": "2026-12-10T16:48:45.371Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -169,6 +170,76 @@
    "source": "anssi"
   },
   {
+   "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+   "date": "2026-12-10T00:00:00.000Z",
+   "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve…",
+   "source": "certfr"
+  },
+  {
    "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
    "date": "2026-12-09T00:00:00.000Z",
@@ -306,76 +377,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
    "date": "2026-12-09T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon…",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes…",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-   "date": "2026-12-08T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "source": "certfr"
-  },
-  {
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
-   "date": "2026-12-07T00:00:00.000Z",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques…",
    "source": "certfr"
   },
   {
@@ -589,6 +590,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+   "date": "2026-12-10T12:00:00.000Z",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "source": "cnil"
+  },
+  {
    "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
    "date": "2026-12-10T12:00:00.000Z",
@@ -652,11 +660,11 @@
    "source": "cnil"
   },
   {
-   "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-   "link": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-   "date": "2026-11-23T12:00:00.000Z",
-   "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des « Trophées des classes », un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-   "source": "cnil"
+   "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+   "date": "2026-12-10T15:18:32.000Z",
+   "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
+   "source": "lmi"
   },
   {
    "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
@@ -859,13 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
    "date": "2026-11-30T14:28:18.000Z",
    "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-   "date": "2026-11-30T14:09:17.000Z",
-   "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
    "source": "lmi"
   }
  ]
