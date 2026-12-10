@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-10T08:09:09.138Z",
+ "generatedAt": "2026-12-10T10:54:24.691Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -29,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "G7 : Bilan du groupe de travail sur la cybersécurité sous la présidence de l’ANSSI",
+   "link": "https://cyber.gouv.fr/actualites/g7-bilan-du-groupe-de-travail/",
+   "date": "2026-12-09T10:50:00.000Z",
+   "summary": "Le 3 décembre 2026 s'est tenue une séance plénière qui a permis de faire le bilan de la présidence française du groupe de cybersécurité du G7.",
+   "source": "anssi"
+  },
   {
    "title": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
    "link": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
@@ -160,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/lanssi-publie-un-kit-dexercice-de-crise-pour-le-secteur-agroalimentaire/",
    "date": "2026-06-25T09:55:00.000Z",
    "summary": "A l’heure où la menace cyber est omniprésente, les organisations et les entreprises doivent se préparer et réagir rapidement en […]",
-   "source": "anssi"
-  },
-  {
-   "title": "Publication d’un nouveau référentiel de formation dédié au pilotage de la remédiation",
-   "link": "https://cyber.gouv.fr/actualites/publication-dun-nouveau-r%C3%A9f%C3%A9rentiel-de-formation-d%C3%A9di%C3%A9-au-pilotage-de-la-rem%C3%A9diation/",
-   "date": "2026-06-17T09:16:00.000Z",
-   "summary": "La formation au cœur des missions de l’ANSSI A l’heure où le secteur du numérique en général et particulièrement celui […]",
    "source": "anssi"
   },
   {
