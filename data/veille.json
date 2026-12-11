@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:52:20.074Z",
+ "generatedAt": "2026-12-11T13:54:00.167Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+   "date": "2026-12-11T13:52:02.000Z",
+   "summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans authentification…",
+   "source": "lmi"
+  },
+  {
    "title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
    "date": "2026-12-11T10:14:15.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
    "date": "2026-12-01T09:49:16.000Z",
    "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit…",
-   "source": "lmi"
-  },
-  {
-   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
-   "date": "2026-12-01T07:30:00.000Z",
-   "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En…",
    "source": "lmi"
   }
  ]
