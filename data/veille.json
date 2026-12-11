@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T13:54:00.167Z",
+ "generatedAt": "2026-12-11T16:42:54.173Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -169,10 +169,108 @@
    "source": "anssi"
   },
   {
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Samba. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits IBM (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
    "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
    "date": "2026-12-11T00:00:00.000Z",
    "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Microsoft indique que la vulnérabilité CVE-2026-105519 est activement exploitée.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans PostgreSQL (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans PostgreSQL. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+   "date": "2026-12-11T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
    "source": "certfr"
   },
   {
@@ -260,13 +358,6 @@
    "source": "certfr"
   },
   {
-   "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr"
-  },
-  {
    "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
    "date": "2026-12-09T00:00:00.000Z",
@@ -285,97 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
    "date": "2026-12-09T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans GitLab (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données…",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft .Net. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Mattermost (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mattermost. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Office. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Google Pixel. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
    "source": "certfr"
   },
   {
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+   "date": "2026-12-11T14:58:19.000Z",
+   "summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le dispositif NIS 2.",
+   "source": "lmi"
+  },
+  {
    "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
    "date": "2026-12-11T13:52:02.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
    "date": "2026-12-01T10:39:25.000Z",
    "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-   "date": "2026-12-01T09:49:16.000Z",
-   "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit…",
    "source": "lmi"
   }
  ]
