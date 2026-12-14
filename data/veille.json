@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-14T11:04:41.308Z",
+ "generatedAt": "2026-12-14T14:02:58.930Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -168,6 +167,20 @@
    "date": "2026-06-25T09:55:00.000Z",
    "summary": "A l’heure où la menace cyber est omniprésente, les organisations et les entreprises doivent se préparer et réagir rapidement en […]",
    "source": "anssi"
+  },
+  {
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse…",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+   "date": "2026-12-14T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+   "source": "certfr"
   },
   {
    "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
@@ -345,13 +358,6 @@
    "source": "certfr"
   },
   {
-   "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
    "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
    "date": "2026-12-09T00:00:00.000Z",
@@ -370,13 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
    "date": "2026-12-09T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
    "source": "certfr"
   },
   {
