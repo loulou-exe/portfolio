@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-14T08:36:07.076Z",
+ "generatedAt": "2026-12-14T11:04:41.308Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -589,6 +590,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+   "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+   "date": "2026-12-14T12:00:00.000Z",
+   "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu…",
+   "source": "cnil"
+  },
+  {
    "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
    "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
    "date": "2026-12-11T12:00:00.000Z",
@@ -649,13 +657,6 @@
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
    "date": "2026-11-26T12:00:00.000Z",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "source": "cnil"
-  },
-  {
-   "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-   "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-   "date": "2026-11-24T12:00:00.000Z",
-   "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment…",
    "source": "cnil"
   },
   {
