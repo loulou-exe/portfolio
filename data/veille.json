@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T04:58:59.171Z",
+ "generatedAt": "2026-12-14T08:36:07.076Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -603,7 +603,7 @@
    "source": "cnil"
   },
   {
-   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
    "date": "2026-12-10T12:00:00.000Z",
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
@@ -657,6 +657,27 @@
    "date": "2026-11-24T12:00:00.000Z",
    "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas systématique. Comment…",
    "source": "cnil"
+  },
+  {
+   "title": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
+   "date": "2026-12-14T08:15:01.000Z",
+   "summary": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et implantée au Campus Cyber, cette structure pourra mobiliser plus de 600…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
+   "date": "2026-12-14T07:30:00.000Z",
+   "summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être submergées par la…",
+   "source": "lmi"
+  },
+  {
+   "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
+   "date": "2026-12-14T07:15:00.000Z",
+   "summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours du week-end des 12 et…",
+   "source": "lmi"
   },
   {
    "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
@@ -845,27 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
    "date": "2026-12-04T09:43:39.000Z",
    "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à accélérer la…",
-   "source": "lmi"
-  },
-  {
-   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-   "date": "2026-12-03T16:52:52.000Z",
-   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels…",
-   "source": "lmi"
-  },
-  {
-   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-   "date": "2026-12-03T13:17:04.000Z",
-   "summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la…",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-   "date": "2026-12-01T10:39:25.000Z",
-   "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement…",
    "source": "lmi"
   }
  ]
