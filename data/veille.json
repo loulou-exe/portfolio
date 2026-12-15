@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-15T13:54:06.053Z",
+ "generatedAt": "2026-12-15T16:49:40.276Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -29,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques",
+   "link": "https://cyber.gouv.fr/actualites/appel-a-projets-technologies-cyber-critiques/",
+   "date": "2026-12-15T11:40:00.000Z",
+   "summary": "L'ANSSI lance le 5ᵉ volet de l’appel à projets dédié aux technologies cyber critiques est ouvert",
+   "source": "anssi"
+  },
   {
    "title": "Cybersécurité des PME : le groupe de travail sur la cybersécurité du G7 renforce son engagement",
    "link": "https://cyber.gouv.fr/actualites/g7-renforce-son-engagement-en-faveur-de-la-cybersecurite-tpe-pme/",
@@ -160,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/ciblage-et-compromission-dentites-francaises-par-le-fsb/",
    "date": "2026-07-13T07:16:00.000Z",
    "summary": "Depuis 2010, le Centre de coordination des Crises Cyber (C4) a observé le ciblage et la compromission d’entités françaises au […]",
-   "source": "anssi"
-  },
-  {
-   "title": "L’ANSSI, l’ACPR et la Banque de France signent un accord de coopération",
-   "link": "https://cyber.gouv.fr/actualites/lanssi-lacpr-et-la-banque-de-france-signe-un-accord-de-cooperation/",
-   "date": "2026-07-06T07:56:00.000Z",
-   "summary": "Les entités du secteur financier sont des cibles privilégiées en raison de la sensibilité des données qu’elles gèrent et des […]",
    "source": "anssi"
   },
   {
