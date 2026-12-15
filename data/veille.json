@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:08:14.572Z",
+ "generatedAt": "2026-12-15T10:55:58.107Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Rapport social unique",
+   "link": "https://www.cnil.fr/fr/rapport-social-unique",
+   "date": "2026-12-15T12:00:00.000Z",
+   "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+   "source": "cnil"
+  },
+  {
    "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
    "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
    "date": "2026-12-14T12:00:00.000Z",
@@ -652,11 +659,18 @@
    "source": "cnil"
   },
   {
-   "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-   "date": "2026-11-26T12:00:00.000Z",
-   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "source": "cnil"
+   "title": "iLovePDF victime d'une fuite de données après une intrusion",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+   "date": "2026-12-15T10:17:02.000Z",
+   "summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques. Les noms, prénoms et adresses e-mail d'un nombre limité d'utilisateurs ont pu être copiés, tandis que les documents et les données…",
+   "source": "lmi"
+  },
+  {
+   "title": "La cybersécurité reste un point faible des TPE-PME françaises",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+   "date": "2026-12-15T09:24:39.000Z",
+   "summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et…",
+   "source": "lmi"
   },
   {
    "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
    "date": "2026-12-04T16:31:15.000Z",
    "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus…",
-   "source": "lmi"
-  },
-  {
-   "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
-   "date": "2026-12-04T16:17:56.000Z",
-   "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par des entreprises…",
-   "source": "lmi"
-  },
-  {
-   "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
-   "date": "2026-12-04T15:05:04.000Z",
-   "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements bretons concernés par…",
    "source": "lmi"
   }
  ]
