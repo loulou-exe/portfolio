@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-15T10:55:58.107Z",
+ "generatedAt": "2026-12-15T13:54:06.053Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -659,6 +660,13 @@
    "source": "cnil"
   },
   {
+   "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+   "date": "2026-12-15T12:00:00.000Z",
+   "summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique. Bruxelles attribue…",
+   "source": "lmi"
+  },
+  {
    "title": "iLovePDF victime d'une fuite de données après une intrusion",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
    "date": "2026-12-15T10:17:02.000Z",
@@ -859,13 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
    "date": "2026-12-04T18:04:33.000Z",
    "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques en série, les systèmes IT sous pression",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
-   "date": "2026-12-04T16:31:15.000Z",
-   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus…",
    "source": "lmi"
   }
  ]
