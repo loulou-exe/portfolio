@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:08:18.277Z",
+ "generatedAt": "2026-12-16T09:59:47.841Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "Mise à jour du référentiel d’exigences PRIS en version 3.3",
+   "link": "https://cyber.gouv.fr/actualites/mise-a-jour-referentiel-pris/",
+   "date": "2026-12-15T13:39:00.000Z",
+   "summary": "Le référentiel d'exigences applicables aux prestataires de réponse aux incidents de sécurité cyber (PRIS) est mis à jour et intégrera le pilotage et la coordination de la remédiation.",
+   "source": "anssi"
+  },
   {
    "title": "France 2030 : ouverture de l’appel à projets sur les technologies cyber critiques",
    "link": "https://cyber.gouv.fr/actualites/appel-a-projets-technologies-cyber-critiques/",
@@ -162,17 +169,17 @@
    "source": "anssi"
   },
   {
-   "title": "Ciblage et compromission d’entités françaises par le Centre du service fédéral de sécurité de la fédération de Russie (FSB)",
-   "link": "https://cyber.gouv.fr/actualites/ciblage-et-compromission-dentites-francaises-par-le-fsb/",
-   "date": "2026-07-13T07:16:00.000Z",
-   "summary": "Depuis 2010, le Centre de coordination des Crises Cyber (C4) a observé le ciblage et la compromission d’entités françaises au […]",
-   "source": "anssi"
+   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   "date": "2026-12-15T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "certfr"
   },
   {
    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
    "date": "2026-12-14T00:00:00.000Z",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse…",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques…",
    "source": "certfr"
   },
   {
@@ -355,13 +362,6 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
    "date": "2026-12-10T00:00:00.000Z",
    "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve…",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-   "date": "2026-12-09T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
    "source": "certfr"
   },
   {
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+   "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+   "date": "2026-12-16T12:00:00.000Z",
+   "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit…",
+   "source": "cnil"
+  },
+  {
    "title": "Rapport social unique",
    "link": "https://www.cnil.fr/fr/rapport-social-unique",
    "date": "2026-12-15T12:00:00.000Z",
@@ -652,11 +659,11 @@
    "source": "cnil"
   },
   {
-   "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-   "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-   "date": "2026-11-27T12:00:00.000Z",
-   "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les règles et les bonnes…",
-   "source": "cnil"
+   "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+   "date": "2026-12-16T07:30:00.000Z",
+   "summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes…",
+   "source": "lmi"
   },
   {
    "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
    "date": "2026-12-07T07:00:01.000Z",
    "summary": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne…",
-   "source": "lmi"
-  },
-  {
-   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
-   "date": "2026-12-04T18:04:33.000Z",
-   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins les organisations à…",
    "source": "lmi"
   }
  ]
