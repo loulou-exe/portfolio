@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:05:36.743Z",
+ "generatedAt": "2026-12-16T15:50:36.107Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "Déclaration d'entente : L'ANSSI et l'ACN renforce leur coopération",
+   "link": "https://cyber.gouv.fr/actualites/declaration-anssi-acn/",
+   "date": "2026-12-16T11:16:00.000Z",
+   "summary": "L’Agence nationale pour la cybersécurité de la République d’Italie (ACN) et l’Agence nationale de la sécurité des systèmes [...]",
+   "source": "anssi"
+  },
   {
    "title": "Mise à jour du référentiel d’exigences PRIS en version 3.3",
    "link": "https://cyber.gouv.fr/actualites/mise-a-jour-referentiel-pris/",
@@ -159,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/lanssi-renforce-son-engagement-dans-le-pacifique-aux-cotes-du-reseau-pacson/",
    "date": "2026-08-05T09:00:00.000Z",
    "summary": "Du 27 au 29 juillet 2026, l’ANSSI a participé à l’assemblée générale du réseau PaCSON (Pacific Cyber Security Operational Network) […]",
-   "source": "anssi"
-  },
-  {
-   "title": "Exigences du CRA : processus de notification pour les organismes notifiés",
-   "link": "https://cyber.gouv.fr/actualites/exigences-du-cra-processus-de-notification-pour-les-organismes-notifies/",
-   "date": "2026-07-21T10:00:00.000Z",
-   "summary": "Dans un contexte marqué par l’exploitation croissante de vulnérabilités affectant des produits numériques ayant un niveau de cybersécurité insuffisant, le […]",
    "source": "anssi"
   },
   {
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+   "date": "2026-12-16T15:18:47.000Z",
+   "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de…",
+   "source": "lmi"
+  },
+  {
    "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
    "date": "2026-12-16T07:30:00.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
    "date": "2026-12-07T07:20:00.000Z",
    "summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de l'Agriculture. Initialement…",
-   "source": "lmi"
-  },
-  {
-   "title": "Binance engage 10 Md$ pour préparer les cryptomonnaies au risque quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
-   "date": "2026-12-07T07:00:01.000Z",
-   "summary": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses portefeuilles hors ligne…",
    "source": "lmi"
   }
  ]
