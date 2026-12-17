@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-17T09:56:38.406Z",
+ "generatedAt": "2026-12-17T13:01:41.489Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -660,6 +659,27 @@
    "source": "cnil"
   },
   {
+   "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+   "date": "2026-12-17T12:30:00.000Z",
+   "summary": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un attaquant distant non authentifié d'exécuter du code avec les privilèges root. Si…",
+   "source": "lmi"
+  },
+  {
+   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "date": "2026-12-17T12:08:37.000Z",
+   "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles…",
+   "source": "lmi"
+  },
+  {
+   "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "date": "2026-12-17T10:55:11.000Z",
+   "summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage…",
+   "source": "lmi"
+  },
+  {
    "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
    "date": "2026-12-17T07:15:00.000Z",
@@ -846,27 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
    "date": "2026-12-07T09:12:29.000Z",
    "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de…",
-   "source": "lmi"
-  },
-  {
-   "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
-   "date": "2026-12-07T08:15:00.000Z",
-   "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant sur des autorités de…",
-   "source": "lmi"
-  },
-  {
-   "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
-   "date": "2026-12-07T08:00:00.000Z",
-   "summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les deux entreprises…",
-   "source": "lmi"
-  },
-  {
-   "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
-   "date": "2026-12-07T07:45:00.000Z",
-   "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est…",
    "source": "lmi"
   }
  ]
