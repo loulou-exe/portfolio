@@ -295,6 +295,90 @@ projets: [
     ],
 
     docsLies: []
+  },
+    {
+    id: "projet-fil-rouge",
+    titre: "INVENTAIRE DU PARC",
+    type: "Projet fil rouge",
+    periode: "2026/2027",
+
+    contexte: "Dans le cadre de la gestion du parc informatique, certains équipements sont indiqués comme étant en stock dans l'inventaire alors qu'ils ne sont pas retrouvés lors de l'inventaire physique. Le croisement des informations physiques et logiques permet de détecter des anomalies, des erreurs de référencement et des écarts entre les données enregistrées et la situation réelle.",
+
+    objectifs: [
+      "Réaliser un inventaire physique et logique du parc informatique.",
+      "Identifier les équipements présents, absents ou mal référencés.",
+      "Comparer les données de l'inventaire avec le matériel réellement disponible.",
+      "Détecter et corriger les anomalies constatées.",
+      "Fiabiliser les informations relatives au parc informatique.",
+      "Améliorer le suivi et la gestion du matériel informatique."
+    ],
+
+    problematique: "Comment garantir la fiabilité de l'inventaire du parc informatique en identifiant les écarts entre les équipements enregistrés dans le système et le matériel réellement présent dans le stock ?",
+
+    environnement: "Entreprise d'IT composée d'un parc de postes de travail et de périphériques informatiques. Le projet repose sur le rapprochement des données d'inventaire logique avec les vérifications réalisées physiquement sur les équipements disponibles en stock.",
+
+    materiel: [
+      "Laptop/Desktop",
+      "Étiquettes d'identification du matériel",
+      "Accès au parc informatique",
+      "Papier/crayon"
+    ],
+
+    logiciels: [
+      "Tableur pour le traitement et la comparaison des données (EXCEL)",
+      "Outil de gestion de l'inventaire informatique (ServiceNow, Intune, SCCM)",
+    ],
+
+    etapes: [
+    {titre: "Analyse de l'inventaire existant",
+       texte: "Consultation des données de l'inventaire informatique afin d'identifier les équipements enregistrés, leurs références, leurs numéros de série, leurs affectations et leur statut de disponibilité."},
+    {titre: "Réalisation de l'inventaire physique",
+       texte: "Vérification physique des équipements présents dans le stock. Relevé des références, numéros de série et caractéristiques permettant d'identifier chaque matériel."},
+    {titre: "Croisement des données",
+       texte: "Comparaison entre l'inventaire logique et l'inventaire physique afin de repérer les différences entre les informations enregistrées et les équipements réellement présents."},
+    {titre: "Identification des anomalies",
+       texte: "Repérage des équipements indiqués en stock mais introuvables physiquement, des matériels présents mais non enregistrés et des éventuelles erreurs de référencement ou d'affectation."},
+    {titre: "Mise à jour de l'inventaire",
+       texte: "Correction des informations après vérification des anomalies et actualisation des données de suivi du parc informatique, selon les procédures de gestion en vigueur."},
+    {titre: "Vérification et bilan",
+       texte: "Contrôle de la cohérence des données mises à jour et réalisation d'un bilan des anomalies identifiées afin d'améliorer la fiabilité de l'inventaire."}
+    ],
+
+    difficultes: [
+      {probleme: "Certains équipements sont déclarés disponibles dans l'inventaire mais ne sont pas retrouvés physiquement.",
+       solution: "Effectuer une vérification complémentaire des références, numéros de série, affectations et historiques de mouvements avant toute modification."},
+      {probleme: "Des équipements peuvent être difficiles à identifier en raison d'informations manquantes ou incorrectes.",
+       solution: "Utiliser les caractéristiques matérielles, les étiquettes et les numéros de série pour retrouver leur identification."},
+      {probleme: "Les informations de l'inventaire logique ne correspondent pas toujours à la situation réelle du stock.",
+       solution: "Réaliser un rapprochement systématique des deux inventaires et documenter les écarts constatés."}
+    ],
+
+    competences: ["B2.1", "B2.2","B1.1"],
+
+    resultat: "Le projet a pour objectif d'obtenir un inventaire informatique plus fiable et cohérent avec la réalité du stock. Le rapprochement des données physiques et logiques permet d'identifier les anomalies, de faciliter leur correction et d'améliorer le suivi des équipements informatiques.",
+
+    captures: [
+      {src: "",
+      legende: "Capture de l'inventaire logique du parc informatique."},
+      {src: "",
+       legende: "Photographie ou capture de l'inventaire physique des équipements."},
+      {src: "",
+       legende: "Tableau comparatif des écarts et des anomalies détectées."}
+    ],
+
+    schemas: [
+      {src: "",
+       legende: "Schéma du processus de rapprochement entre inventaire physique et logique."}
+    ],
+
+    documents: [
+      {titre: "Tableau de suivi de l'inventaire du parc informatique",
+       fichier: ""},
+      {titre: "Compte rendu des anomalies détectées",
+       fichier: ""}
+    ],
+
+    docsLies: []
   }
 ],
 
