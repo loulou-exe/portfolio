@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:50:12.444Z",
+ "generatedAt": "2026-12-17T18:54:48.471Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+   "date": "2026-12-17T16:53:48.000Z",
+   "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environnements Apache, le…",
+   "source": "lmi"
+  },
+  {
+   "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+   "date": "2026-12-17T16:11:48.000Z",
+   "summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions logicielles disponibles, les…",
+   "source": "lmi"
+  },
+  {
    "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
    "date": "2026-12-17T13:15:00.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
    "date": "2026-12-08T10:09:28.000Z",
    "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-   "date": "2026-12-08T09:43:14.000Z",
-   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le développement de la…",
-   "source": "lmi"
-  },
-  {
-   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-   "date": "2026-12-07T13:18:58.000Z",
-   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les…",
    "source": "lmi"
   }
  ]
