@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-17T07:10:16.068Z",
+ "generatedAt": "2026-12-17T09:56:38.406Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -659,6 +660,13 @@
    "source": "cnil"
   },
   {
+   "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+   "date": "2026-12-17T07:15:00.000Z",
+   "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilégiés par le…",
+   "source": "lmi"
+  },
+  {
    "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
    "date": "2026-12-17T07:00:00.000Z",
@@ -859,13 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
    "date": "2026-12-07T07:45:00.000Z",
    "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement des plateformes est…",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
-   "date": "2026-12-07T07:30:00.000Z",
-   "summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305 organisations. Particularité de…",
    "source": "lmi"
   }
  ]
