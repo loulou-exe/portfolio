@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:01:41.489Z",
+ "generatedAt": "2026-12-17T15:50:12.444Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -167,6 +167,34 @@
    "date": "2026-08-05T09:00:00.000Z",
    "summary": "Du 27 au 29 juillet 2026, l’ANSSI a participé à l’assemblée générale du réseau PaCSON (Pacific Cyber Security Operational Network) […]",
    "source": "anssi"
+  },
+  {
+   "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de…",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD). Elle permet à…",
+   "source": "certfr"
   },
   {
    "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
@@ -348,34 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
    "date": "2026-12-10T00:00:00.000Z",
    "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un…",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve…",
    "source": "certfr"
   },
   {
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+   "date": "2026-12-17T12:00:00.000Z",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "source": "cnil"
+  },
+  {
    "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
    "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
    "date": "2026-12-16T12:00:00.000Z",
@@ -652,11 +659,11 @@
    "source": "cnil"
   },
   {
-   "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-   "link": "https://www.cnil.fr/fr/air2026",
-   "date": "2026-12-03T12:00:00.000Z",
-   "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
-   "source": "cnil"
+   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+   "date": "2026-12-17T13:15:00.000Z",
+   "summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour des scanners…",
+   "source": "lmi"
   },
   {
    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
    "date": "2026-12-07T13:18:58.000Z",
    "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities a dévoilé les…",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
-   "date": "2026-12-07T09:12:29.000Z",
-   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant dans la session de…",
    "source": "lmi"
   }
  ]
