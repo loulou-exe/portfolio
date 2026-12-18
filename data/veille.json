@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:12:39.389Z",
+ "generatedAt": "2026-12-18T09:55:45.598Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -169,7 +169,7 @@
    "source": "anssi"
   },
   {
-   "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+   "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
    "date": "2026-12-17T00:00:00.000Z",
    "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de…",
@@ -183,10 +183,24 @@
    "source": "certfr"
   },
   {
+   "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
    "date": "2026-12-17T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "date": "2026-12-17T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
    "source": "certfr"
   },
   {
@@ -362,20 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
    "date": "2026-12-10T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet…",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "source": "certfr"
-  },
-  {
-   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un…",
    "source": "certfr"
   },
   {
