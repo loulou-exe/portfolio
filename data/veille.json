@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:46:54.957Z",
+ "generatedAt": "2026-12-18T18:57:03.897Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+   "date": "2026-12-18T15:54:19.000Z",
+   "summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à…",
+   "source": "lmi"
+  },
+  {
    "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
    "date": "2026-12-18T13:34:46.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
    "date": "2026-12-09T14:33:38.000Z",
    "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
-   "source": "lmi"
-  },
-  {
-   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-   "date": "2026-12-09T07:44:36.000Z",
-   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
    "source": "lmi"
   }
  ]
