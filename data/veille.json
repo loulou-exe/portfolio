@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:55:45.598Z",
+ "generatedAt": "2026-12-18T13:02:19.396Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -28,6 +28,13 @@
   }
  },
  "items": [
+  {
+   "title": "Courbes elliptiques et transition post-quantique",
+   "link": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+   "date": "2026-12-18T10:01:00.000Z",
+   "summary": "Depuis la publication du précédent avis de l’ANSSI au début du mois de décembre 2026 [1], les annonces de la NSA [2], de grands [...]",
+   "source": "anssi"
+  },
   {
    "title": "Déclaration d'entente : L'ANSSI et l'ACN renforce leur coopération",
    "link": "https://cyber.gouv.fr/actualites/declaration-anssi-acn/",
@@ -159,13 +166,6 @@
    "link": "https://cyber.gouv.fr/actualites/transition-post-quantique-lanssi-et-ses-partenaires-du-g7-publient-un-appel-a-action/",
    "date": "2026-09-03T07:19:00.000Z",
    "summary": "Dans le cadre de la Présidence française du G7 (PFG7) en 2026 , l’ ANSSI a pris la tête du […]",
-   "source": "anssi"
-  },
-  {
-   "title": "L’ANSSI renforce son engagement dans le Pacifique aux côtés du réseau PaCSON",
-   "link": "https://cyber.gouv.fr/actualites/lanssi-renforce-son-engagement-dans-le-pacifique-aux-cotes-du-reseau-pacson/",
-   "date": "2026-08-05T09:00:00.000Z",
-   "summary": "Du 27 au 29 juillet 2026, l’ANSSI a participé à l’assemblée générale du réseau PaCSON (Pacific Cyber Security Operational Network) […]",
    "source": "anssi"
   },
   {
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+   "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+   "date": "2026-12-18T12:00:00.000Z",
+   "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification « sous-traitant »…",
+   "source": "cnil"
+  },
+  {
    "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
    "date": "2026-12-17T12:00:00.000Z",
@@ -652,11 +659,11 @@
    "source": "cnil"
   },
   {
-   "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
-   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
-   "date": "2026-12-03T12:00:00.000Z",
-   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "source": "cnil"
+   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+   "date": "2026-12-18T12:03:45.000Z",
+   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette…",
+   "source": "lmi"
   },
   {
    "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
    "date": "2026-12-08T14:47:50.000Z",
    "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas d’ordinateur…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "date": "2026-12-08T10:09:28.000Z",
-   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux correctifs, une exploitation…",
    "source": "lmi"
   }
  ]
