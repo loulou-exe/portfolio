@@ -495,7 +495,7 @@
       var tpl = p.statut === 'a-completer';
       return '<a class="dossier' + (tpl ? ' tpl' : '') + '" data-type="' + esc(p.type) + '" href="#/projets/' + enc(p.id) + '" data-ref="DOSSIER-' + String(i + 1).padStart(3, '0') + (tpl ? ' · MODÈLE' : '') + '">' +
         '<h3>' + t(p.titre) + '</h3><p>' + t(p.type) + ' · ' + t(p.periode) + '</p><p>' + t((p.contexte || '').slice(0, 140)) + '</p>' +
-        '<div class="dossier-foot">' + compTags(p.competences) + '</div></a>';
+        '<div class="dossier-foot">' + ((p.competences && p.competences.length) ? p.competences.map(function (c) { return '<span class="tag c" title="' + esc(compLabel(c)) + '">' + esc(c) + '</span>'; }).join('') : '<span class="tbd">À compléter</span>') + '</div></a>';
     }).join('');
     return '<div class="toolbar">' + searchBox('#projList .dossier', 'noProj', 'Rechercher un projet…') + '<div class="chips" role="group" aria-label="Filtrer par type">' + chips + '</div></div>' +
       '<div class="dossiers" id="projList">' + (cards || '<p class="tbd">Aucun projet</p>') + '</div><p class="tbd" id="noProj" hidden>Aucun projet ne correspond.</p>' + aclPanel();
