@@ -428,3 +428,5 @@ footer .copyright{display:block;margin-top:8px;padding-top:8px;border-top:1px so
 /* alignement : un bouton avec icône (LinkedIn) ne doit pas décaler sa ligne de base par rapport aux boutons voisins */
 .btn{vertical-align:middle}
 .btn .ico{display:block}
+
+.dossiers{margin-bottom:28px}
