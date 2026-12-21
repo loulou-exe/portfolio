@@ -296,90 +296,158 @@ projets: [
 
     docsLies: []
   },
-    {
-    id: "projet-fil-rouge",
-    titre: "INVENTAIRE DU PARC",
+    
+{
+    id: "projet-cycle-vie-laptop",
+    titre: "GESTION DU CYCLE DE VIE DES LAPTOPS",
     type: "Projet fil rouge",
     periode: "2026/2027",
 
-    contexte: "Dans le cadre de la gestion du parc informatique, certains équipements sont indiqués comme étant en stock dans l'inventaire alors qu'ils ne sont pas retrouvés lors de l'inventaire physique. Le croisement des informations physiques et logiques permet de détecter des anomalies, des erreurs de référencement et des écarts entre les données enregistrées et la situation réelle.",
+    contexte: "Dans le cadre de la gestion du parc informatique, les laptops suivent un processus de vie composé de plusieurs étapes, depuis leur commande auprès des fournisseurs jusqu'à leur sortie définitive du parc. Chaque équipement doit être réceptionné, enregistré, préparé, affecté à un collaborateur puis suivi tout au long de son utilisation. Lorsqu'un matériel devient obsolète ou n'est plus utilisé, il doit faire l'objet d'une procédure de récupération et de traitement adaptée, pouvant aboutir à son blanchiment, à un don ou à une sortie du parc pour BROKE (matériel cassé ou irréparable). Une gestion rigoureuse de ce processus permet d'assurer la traçabilité des équipements, la sécurité des données et l'optimisation du parc informatique.",
 
     objectifs: [
-      "Réaliser un inventaire physique et logique du parc informatique.",
-      "Identifier les équipements présents, absents ou mal référencés.",
-      "Comparer les données de l'inventaire avec le matériel réellement disponible.",
-      "Détecter et corriger les anomalies constatées.",
-      "Fiabiliser les informations relatives au parc informatique.",
-      "Améliorer le suivi et la gestion du matériel informatique."
+      "Comprendre et suivre les différentes étapes du cycle de vie d'un laptop.",
+      "Assurer le suivi des commandes et de la réception des équipements.",
+      "Enregistrer les nouveaux laptops dans l'inventaire informatique (Master).",
+      "Préparer et configurer les équipements avant leur mise à disposition.",
+      "Assurer l'affectation des laptops aux collaborateurs.",
+      "Suivre l'état du matériel et identifier les équipements obsolètes.",
+      "Organiser la récupération des laptops en fin d'utilisation.",
+      "Effectuer le blanchiment des données conformément aux procédures de sécurité.",
+      "Identifier les équipements pouvant faire l'objet d'un don.",
+      "Gérer la sortie du parc des équipements cassés ou irréparables (BROKE).",
+      "Garantir la traçabilité des équipements de leur entrée à leur sortie du parc."
     ],
 
-    problematique: "Comment garantir la fiabilité de l'inventaire du parc informatique en identifiant les écarts entre les équipements enregistrés dans le système et le matériel réellement présent dans le stock ?",
+    problematique: "Comment assurer une gestion efficace et une traçabilité complète du cycle de vie des laptops, de leur commande jusqu'à leur sortie du parc, tout en garantissant la sécurité des données et une gestion adaptée des équipements obsolètes ?",
 
-    environnement: "Entreprise d'IT composée d'un parc de postes de travail et de périphériques informatiques. Le projet repose sur le rapprochement des données d'inventaire logique avec les vérifications réalisées physiquement sur les équipements disponibles en stock.",
+    environnement: "Entreprise disposant d'un parc informatique composé de laptops destinés aux collaborateurs. Le projet concerne le processus de gestion des équipements informatiques et implique les équipes chargées des commandes, de la réception, de l'enregistrement dans le Master, de la préparation, de l'affectation, du renouvellement et du traitement des équipements en fin de vie.",
 
     materiel: [
-      "Laptop/Desktop",
-      "Étiquettes d'identification du matériel",
-      "Accès au parc informatique",
-      "Papier/crayon"
+      "Laptops neufs ou reconditionnés",
+      "Chargeurs et accessoires informatiques",
+      "Étiquettes d'identification des équipements",
+      "Matériel de préparation et de configuration",
+      "Supports de stockage si nécessaires aux procédures de traitement",
+      "Équipements récupérés en fin d'utilisation"
     ],
 
     logiciels: [
-      "Tableur pour le traitement et la comparaison des données (EXCEL)",
-      "Outil de gestion de l'inventaire informatique (ServiceNow, Intune, SCCM)",
+      "Excel pour le suivi des commandes et des équipements",
+      "Outil de gestion de l'inventaire informatique (ServiceNow)",
+      "Microsoft Intune pour l'enregistrement et la gestion des équipements",
+      "SCCM / MECM pour le déploiement et la configuration des postes",
+      "Active Directory / Entra ID pour la gestion des équipements et des utilisateurs",
+      "Outil de blanchiment sécurisé des données selon les procédures de l'entreprise"
     ],
 
     etapes: [
-    {titre: "Analyse de l'inventaire existant",
-       texte: "Consultation des données de l'inventaire informatique afin d'identifier les équipements enregistrés, leurs références, leurs numéros de série, leurs affectations et leur statut de disponibilité."},
-    {titre: "Réalisation de l'inventaire physique",
-       texte: "Vérification physique des équipements présents dans le stock. Relevé des références, numéros de série et caractéristiques permettant d'identifier chaque matériel."},
-    {titre: "Croisement des données",
-       texte: "Comparaison entre l'inventaire logique et l'inventaire physique afin de repérer les différences entre les informations enregistrées et les équipements réellement présents."},
-    {titre: "Identification des anomalies",
-       texte: "Repérage des équipements indiqués en stock mais introuvables physiquement, des matériels présents mais non enregistrés et des éventuelles erreurs de référencement ou d'affectation."},
-    {titre: "Mise à jour de l'inventaire",
-       texte: "Correction des informations après vérification des anomalies et actualisation des données de suivi du parc informatique, selon les procédures de gestion en vigueur."},
-    {titre: "Vérification et bilan",
-       texte: "Contrôle de la cohérence des données mises à jour et réalisation d'un bilan des anomalies identifiées afin d'améliorer la fiabilité de l'inventaire."}
+      {
+        titre: "Commande des laptops",
+        texte: "Identification des besoins en équipements informatiques en fonction des demandes des collaborateurs, des nouveaux arrivants et des renouvellements prévus. Réalisation des commandes auprès des fournisseurs en précisant les modèles, les caractéristiques techniques et les quantités nécessaires. Suivi des commandes et des délais de livraison."
+      },
+      {
+        titre: "Réception des équipements",
+        texte: "Réception des laptops commandés et vérification de leur conformité avec la commande initiale. Contrôle des quantités, des références, des modèles et des numéros de série. Vérification de l'état physique des équipements et signalement des éventuelles anomalies ou erreurs de livraison."
+      },
+      {
+        titre: "Enregistrement dans le Master",
+        texte: "Enregistrement des nouveaux équipements dans le Master ou l'outil de gestion du parc informatique. Renseignement des informations nécessaires à leur identification : marque, modèle, numéro de série, référence, date de réception et caractéristiques techniques. Attribution d'un identifiant interne et mise à jour du stock afin de garantir la traçabilité du matériel."
+      },
+      {
+        titre: "Préparation des laptops",
+        texte: "Préparation technique des équipements avant leur affectation. Installation ou déploiement de l'image système de référence (Master), configuration du système d'exploitation, installation des logiciels professionnels, des pilotes et des mises à jour. Intégration dans l'environnement informatique de l'entreprise, application des politiques de sécurité et réalisation de tests de fonctionnement."
+      },
+      {
+        titre: "Affectation aux collaborateurs",
+        texte: "Attribution des laptops aux utilisateurs en fonction de leurs besoins professionnels. Association du numéro de série et de l'identifiant du matériel au collaborateur concerné dans l'outil de gestion du parc. Mise à jour du statut, de la localisation et de la date d'affectation. Remise de l'équipement et de ses accessoires à l'utilisateur."
+      },
+      {
+        titre: "Suivi de l'utilisation et de l'obsolescence",
+        texte: "Suivi régulier des équipements affectés afin d'évaluer leur ancienneté, leur état physique, leurs performances et leur conformité aux exigences techniques et de sécurité. Identification des laptops devenus obsolètes, trop anciens ou ne répondant plus aux besoins de l'entreprise. Planification de leur remplacement et organisation de leur récupération."
+      },
+      {
+        titre: "Récupération des équipements",
+        texte: "Récupération des laptops lors du départ d'un collaborateur, d'un changement de poste ou du renouvellement de son matériel. Vérification de la présence du laptop et de ses accessoires, contrôle de son état physique et mise à jour de son affectation dans l'inventaire. Orientation du matériel vers la procédure de traitement adaptée."
+      },
+      {
+        titre: "Blanchiment des données",
+        texte: "Réalisation d'une procédure d'effacement sécurisé des données présentes sur les laptops récupérés, conformément aux règles de sécurité et aux procédures internes de l'entreprise. Vérification de la bonne exécution du blanchiment et conservation d'une preuve ou d'une traçabilité de l'opération. Cette étape permet de protéger les données professionnelles et personnelles avant toute réutilisation, réaffectation ou sortie du parc."
+      },
+      {
+        titre: "Gestion des dons",
+        texte: "Identification des laptops encore fonctionnels et pouvant être valorisés par une procédure de don. Vérification de leur état matériel, de leur conformité aux critères définis par l'entreprise et de la réalisation du blanchiment des données. Préparation des équipements destinés au don et mise à jour de leur statut dans l'inventaire afin de tracer leur sortie du parc."
+      },
+      {
+        titre: "Gestion des équipements BROKE",
+        texte: "Identification des laptops cassés, défectueux ou irréparables après récupération et diagnostic. Évaluation de leur état afin de confirmer leur impossibilité de réutilisation. Enregistrement de leur statut BROKE dans l'outil de gestion du parc et réalisation des démarches de sortie, de réforme ou de recyclage conformément aux procédures de l'entreprise."
+      },
+      {
+        titre: "Mise à jour et clôture du cycle de vie",
+        texte: "Mise à jour définitive de l'inventaire informatique après le traitement du laptop. Vérification de la cohérence entre son statut, son affectation et son historique. Archivage des informations relatives à son parcours et clôture de son cycle de vie dans le parc informatique."}
     ],
 
     difficultes: [
-      {probleme: "Certains équipements sont déclarés disponibles dans l'inventaire mais ne sont pas retrouvés physiquement.",
-       solution: "Effectuer une vérification complémentaire des références, numéros de série, affectations et historiques de mouvements avant toute modification."},
-      {probleme: "Des équipements peuvent être difficiles à identifier en raison d'informations manquantes ou incorrectes.",
-       solution: "Utiliser les caractéristiques matérielles, les étiquettes et les numéros de série pour retrouver leur identification."},
-      {probleme: "Les informations de l'inventaire logique ne correspondent pas toujours à la situation réelle du stock.",
-       solution: "Réaliser un rapprochement systématique des deux inventaires et documenter les écarts constatés."}
+      {probleme: "Les délais de livraison peuvent varier ou certains équipements peuvent être livrés avec des références incorrectes.",
+        solution: "Effectuer un suivi des commandes et contrôler systématiquement les références, les quantités et les numéros de série à la réception."},
+      {probleme: "Des informations peuvent être manquantes lors de l'enregistrement des laptops dans le Master.",
+        solution: "Vérifier les étiquettes, les numéros de série et les caractéristiques techniques avant de valider l'enregistrement."},
+      {probleme: "La préparation des laptops peut rencontrer des erreurs lors du déploiement du Master ou de l'installation des logiciels.",
+        solution: "Utiliser une procédure de préparation standardisée et réaliser des tests de fonctionnement avant chaque affectation."},
+      {probleme: "Les affectations peuvent ne pas être actualisées après le départ d'un collaborateur ou un changement de matériel.",
+        solution: "Mettre à jour systématiquement l'inventaire lors de chaque mouvement et vérifier l'association entre le matériel et son utilisateur."},
+      {probleme: "Certains laptops peuvent devenir obsolètes sans être identifiés à temps.",
+        solution: "Mettre en place un suivi de l'ancienneté, des performances et de l'état des équipements afin d'anticiper leur renouvellement."},
+      {probleme: "Les équipements récupérés peuvent contenir des données professionnelles ou personnelles.",
+        solution: "Appliquer une procédure de blanchiment sécurisé et vérifier sa réalisation avant toute réutilisation ou sortie du parc."},
+      {probleme: "Certains équipements récupérés peuvent être difficiles à orienter vers un don ou une sortie BROKE.",
+        solution: "Réaliser un diagnostic matériel afin de déterminer si le laptop est réutilisable, éligible au don ou définitivement hors service."}
     ],
 
-    competences: ["B2.1", "B2.2","B1.1"],
+    competences: ["B2.1", "B2.2", "B1.1"],
 
-    resultat: "Le projet a pour objectif d'obtenir un inventaire informatique plus fiable et cohérent avec la réalité du stock. Le rapprochement des données physiques et logiques permet d'identifier les anomalies, de faciliter leur correction et d'améliorer le suivi des équipements informatiques.",
+    resultat: "Le projet a pour objectif de mettre en place un suivi complet et structuré du cycle de vie des laptops au sein de l'entreprise. De la commande à la sortie du parc, chaque étape permet d'assurer la traçabilité des équipements, de fiabiliser les informations de l'inventaire, d'améliorer la gestion des stocks et de garantir la sécurité des données. Le suivi de l'obsolescence et la mise en place de procédures de blanchiment, de don ou de sortie BROKE permettent également d'optimiser la gestion et la valorisation du matériel informatique.",
 
     captures: [
       {src: "",
-      legende: "Capture de l'inventaire logique du parc informatique."},
+        legende: "Capture du suivi des commandes et de la réception des laptops."},
       {src: "",
-       legende: "Photographie ou capture de l'inventaire physique des équipements."},
+        legende: "Capture de l'enregistrement d'un laptop dans le Master."},
       {src: "",
-       legende: "Tableau comparatif des écarts et des anomalies détectées."}
+        legende: "Capture de la préparation et du déploiement du Master sur un laptop."},
+      {src: "",
+        legende: "Capture de l'affectation d'un laptop à un collaborateur."},
+      {src: "",
+        legende: "Capture du suivi des équipements obsolètes."},
+      {src: "",
+        legende: "Capture de la procédure de blanchiment des données."},
+      {src: "",
+        legende: "Capture du suivi des laptops destinés au don ou déclarés BROKE."}
     ],
 
     schemas: [
       {src: "",
-       legende: "Schéma du processus de rapprochement entre inventaire physique et logique."}
+        legende: "Schéma global du cycle de vie d'un laptop, de la commande jusqu'au don ou à la sortie BROKE."}
     ],
 
     documents: [
-      {titre: "Tableau de suivi de l'inventaire du parc informatique",
-       fichier: ""},
-      {titre: "Compte rendu des anomalies détectées",
-       fichier: ""}
+      {titre: "Tableau de suivi des commandes et des réceptions",
+        fichier: ""},
+      {titre: "Tableau de suivi des laptops dans le Master",
+        fichier: ""},
+      {titre: "Procédure de préparation et d'affectation des laptops",
+        fichier: ""},
+      {titre: "Tableau de suivi de l'obsolescence des équipements",
+        fichier: ""},
+      {titre: "Procédure de blanchiment sécurisé des données",
+        fichier: ""},
+      {titre: "Fiche de suivi des dons et des équipements BROKE",
+        fichier: ""}
     ],
 
     docsLies: []
   }
+
 ],
 
 
