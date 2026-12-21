@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-21T07:34:40.766Z",
+ "generatedAt": "2026-12-21T10:09:28.254Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -660,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Microsoft avance de deux ans son calendrier post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+   "date": "2026-12-21T08:05:01.000Z",
+   "summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie…",
+   "source": "lmi"
+  },
+  {
    "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
    "date": "2026-12-18T15:54:19.000Z",
@@ -860,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
    "date": "2026-12-09T17:38:45.000Z",
    "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que…",
-   "source": "lmi"
-  },
-  {
-   "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
-   "date": "2026-12-09T14:33:38.000Z",
-   "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur consentement.",
    "source": "lmi"
   }
  ]
