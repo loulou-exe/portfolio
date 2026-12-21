@@ -78,18 +78,37 @@
   }
 
   /* ------------------------- rubriques ------------------------- */
+  /* Chaque équipement de la topologie reste une « rubrique » (LED, console, supervision) ;
+     `page` + `anchor` donnent sa destination : une page regroupée et l'encart précis à atteindre. */
   var SECTIONS = [
-    { id: 'apropos', slug: 'a-propos', label: 'À propos', host: 'SRV-PRINCIPAL', device: 'Serveur principal', desc: 'Présentation, parcours, motivations et objectifs.' },
-    { id: 'cv', slug: 'cv', label: 'CV', host: 'PC-CLIENT01', device: 'Poste client', desc: 'Curriculum vitae : formation, expériences, compétences.' },
-    { id: 'formation', slug: 'formation', label: 'Formation', host: 'SW-CORE', device: 'Switch principal', desc: 'BTS SIO option SISR : contenu, technologies, travaux pratiques.' },
-    { id: 'alternance', slug: 'alternance', label: 'Alternance', host: 'FW-01', device: 'Pare-feu', desc: "L'entreprise d'accueil, l'environnement technique, les problèmes résolus." },
-    { id: 'projets', slug: 'projets', label: 'Projets', host: 'SRV-WEB01', device: 'Serveur Web (DMZ)', desc: 'Dossiers techniques et projet fil rouge.' },
-    { id: 'realisations', slug: 'realisations', label: 'Réalisations', host: 'SRV-BACKUP', device: 'Serveur de sauvegarde', desc: 'Fiches techniques des missions et situations professionnelles.' },
-    { id: 'docs', slug: 'documentation', label: 'Documentation', host: 'NAS-01', device: 'NAS', desc: 'Procédures, tutoriels et documentations techniques.' },
-    { id: 'competences', slug: 'competences', label: 'Compétences', host: 'SRV-AD01', device: 'Serveur AD / DNS / DHCP', desc: 'Matrice de compétences du référentiel et preuves associées.' },
-    { id: 'veille', slug: 'veille', label: 'Veille', host: 'SRV-SUPERV', device: 'Serveur de supervision', desc: 'Veille NIS 2 : flux RSS en direct, analyses et ressources réglementaires.' },
-    { id: 'contact', slug: 'contact', label: 'Contact', host: 'RTR-01', device: 'Routeur / passerelle', desc: 'Coordonnées, formulaire de contact et CV.' }
+    { id: 'apropos', slug: 'a-propos', page: 'a-propos', anchor: '', label: 'À propos', host: 'SRV-PRINCIPAL', device: 'Serveur principal', desc: 'Présentation, parcours, motivations et objectifs.' },
+    { id: 'cv', slug: 'cv', page: 'cv', anchor: '', label: 'CV', host: 'PC-CLIENT01', device: 'Poste client', desc: 'Curriculum vitae : formation, expériences, compétences.' },
+    { id: 'formation', slug: 'formation', page: 'formation-alternance', anchor: 'formation', label: 'Formation', host: 'SW-CORE', device: 'Switch principal', desc: 'BTS SIO option SISR : contenu, technologies, travaux pratiques.' },
+    { id: 'alternance', slug: 'alternance', page: 'formation-alternance', anchor: 'alternance', label: 'Alternance', host: 'FW-01', device: 'Pare-feu', desc: "L'entreprise d'accueil, l'environnement technique, les problèmes résolus." },
+    { id: 'projets', slug: 'projets', page: 'realisations-projets', anchor: 'projets', label: 'Projets', host: 'SRV-WEB01', device: 'Serveur Web (DMZ)', desc: 'Dossiers techniques et projet fil rouge.' },
+    { id: 'realisations', slug: 'realisations', page: 'realisations-projets', anchor: 'realisations', label: 'Réalisations', host: 'SRV-BACKUP', device: 'Serveur de sauvegarde', desc: 'Fiches techniques des missions et situations professionnelles.' },
+    { id: 'docs', slug: 'documentation', page: 'realisations-projets', anchor: 'documentation', label: 'Documentation', host: 'NAS-01', device: 'NAS', desc: 'Procédures, tutoriels et documentations techniques.' },
+    { id: 'competences', slug: 'tableau-e5', page: 'formation-alternance', anchor: 'e5', label: 'Tableau E5', host: 'SRV-AD01', device: 'Serveur AD / DNS / DHCP', desc: 'Tableau de synthèse des compétences E5 : matrice du référentiel et preuves associées.' },
+    { id: 'veille', slug: 'veille', page: 'veille', anchor: '', label: 'Veille', host: 'SRV-SUPERV', device: 'Serveur de supervision', desc: 'Veille NIS 2 : flux RSS en direct, analyses et ressources réglementaires.' },
+    { id: 'contact', slug: 'contact', page: 'contact', anchor: '', label: 'Contact', host: 'RTR-01', device: 'Routeur / passerelle', desc: 'Coordonnées, LinkedIn, formulaire de contact et CV.' }
   ];
+  /* Pages de la navigation principale (les pages regroupées portent plusieurs rubriques) */
+  var PAGES = {
+    'a-propos': 'À propos', 'cv': 'CV', 'formation-alternance': 'Formation & Alternance',
+    'realisations-projets': 'Réalisations & Projets', 'veille': 'Veille', 'contact': 'Contact'
+  };
+  var NAV = ['', 'a-propos', 'cv', 'formation-alternance', 'realisations-projets', 'veille', 'contact'];
+  var MULTI = { 'formation-alternance': 1, 'realisations-projets': 1 };
+  function routeOf(s) { return '#/' + s.page + (s.anchor ? '/' + s.anchor : ''); }
+  /* Anciennes adresses (liens existants, favoris) -> nouvelles pages + encart. Retourne null si rien à rediriger. */
+  var LEGACY = { formation: ['formation-alternance', 'formation'], alternance: ['formation-alternance', 'alternance'], competences: ['formation-alternance', 'e5'],
+    'tableau-e5': ['formation-alternance', 'e5'], realisations: ['realisations-projets', 'realisations'], projets: ['realisations-projets', 'projets'], documentation: ['realisations-projets', 'documentation'] };
+  function canonical(hash) {
+    var r = parse(hash), L = LEGACY[r.name];
+    if (!L) return null;
+    if ((r.name === 'projets' || r.name === 'documentation') && r.param) return null;   /* fiche détaillée : on garde l'adresse */
+    return '#/' + L[0] + '/' + enc(r.name === 'formation' && r.param ? r.param : L[1]);   /* #/formation/tp-ec1 -> ancre du TP */
+  }
   function sec(id) { return SECTIONS.filter(function (s) { return s.id === id; })[0]; }
 
   var LEVELS = ['Non évalué', 'Découverte', 'Application guidée', 'Autonomie', 'Maîtrise'];
@@ -223,7 +242,7 @@
     var pos = 'style="transform:translate(' + n.x + 'px,' + n.y + 'px);--tx:' + n.x + 'px;--ty:' + n.y + 'px"';
     var hit = '<rect class="hit" x="' + (-hw) + '" y="' + (-hh - 30) + '" width="' + (n.w + 16) + '" height="' + (n.h + 60) + '"/>';
     if (!s) return '<g class="node deco" aria-hidden="true" ' + pos + '>' + hit + draw(n, st) + labels + '</g>';
-    return '<g class="node" ' + pos + ' tabindex="0" role="link" data-id="' + s.id + '" data-led="' + st + '" data-route="#/' + s.slug + '" aria-label="' + esc(host + ' — ' + s.device + ' : ' + s.label) + '">' +
+    return '<g class="node" ' + pos + ' tabindex="0" role="link" data-id="' + s.id + '" data-led="' + st + '" data-route="' + routeOf(s) + '" aria-label="' + esc(host + ' — ' + s.device + ' : ' + s.label) + '">' +
       hit + draw(n, st) + labels + '</g>';
   }
   function topologySvg() {
@@ -252,11 +271,8 @@
     var misReal = real(D.missions).length, docReal = real(D.docs).length, vReal = real((D.veille || {}).analyses).length;
     var net = okCount === SECTIONS.length ? 'NOMINAL' : 'CONTENU INCOMPLET';
     var netCls = okCount === SECTIONS.length ? 'green' : 'orange';
-    var rows = stats.map(function (x) {
-      return '<tr data-node="' + x.s.id + '" data-go="#/' + x.s.slug + '"><td><span class="led-dot ' + x.st.level + '"></span> ' + esc(x.s.host) + '</td><td class="st-' + x.st.level + '">' + x.st.label + '</td></tr>';
-    }).join('');
     var inv = stats.map(function (x) {
-      return '<tr data-node="' + x.s.id + '"><td>' + esc(x.s.host) + '</td><td>' + esc(x.s.device) + '</td><td><a href="#/' + x.s.slug + '">' + esc(x.s.label) + '</a></td><td><span class="led-dot ' + x.st.level + '"></span> <span class="st-' + x.st.level + '">' + x.st.label + '</span></td></tr>';
+      return '<tr data-node="' + x.s.id + '"><td>' + esc(x.s.host) + '</td><td>' + esc(x.s.device) + '</td><td><a href="' + routeOf(x.s) + '">' + esc(x.s.label) + '</a>' + (x.s.anchor ? ' <small class="in-page">dans ' + esc(PAGES[x.s.page]) + '</small>' : '') + '</td><td><span class="led-dot ' + x.st.level + '"></span> <span class="st-' + x.st.level + '">' + x.st.label + '</span></td></tr>';
     }).join('');
     return '<div class="page home">' +
       '<div class="home-head"><p class="prompt">root@portfolio:~# ./explore --network</p><h1>' + t(M.nom) + '</h1>' +
@@ -273,10 +289,10 @@
       '<tr><td>Projets publiés</td><td>' + projReal + (projTpl ? ' <small>(+' + projTpl + ' modèle)</small>' : '') + '</td></tr>' +
       '<tr><td>Missions / docs / veille</td><td>' + misReal + ' / ' + docReal + ' / ' + vReal + '</td></tr>' +
       '<tr><td>Dernière MAJ</td><td>' + (M.derniereMiseAJour ? esc(M.derniereMiseAJour) : '<span class="tbd">À compléter</span>') + '</td></tr>' +
-      '</tbody></table><h3 style="margin-top:14px">Statut des serveurs</h3><table><tbody>' + rows + '</tbody></table>' +
+      '</tbody></table>' +
       '<p class="sub">Les voyants reflètent l\'état réel du contenu (rien d\'inventé).</p></div></aside></div>' +
-      consolePanel() + panel('Inventaire des équipements', '<div class="table-wrap"><table class="grid"><thead><tr><th>Hôte</th><th>Équipement</th><th>Rubrique</th><th>État</th></tr></thead><tbody>' + inv + '</tbody></table></div>') +
-      '</div>';
+      panel('Accès aux rubriques — inventaire des équipements', '<div class="table-wrap"><table class="grid"><thead><tr><th>Hôte</th><th>Équipement</th><th>Rubrique</th><th>État</th></tr></thead><tbody>' + inv + '</tbody></table></div>') +
+      consolePanel() + '</div>';
   }
 
 
@@ -308,13 +324,32 @@
   /* ------------------------- en-tête de page ------------------------- */
   function head(id, title, lead) {
     var s = sec(id), st = statusOf(id);
-    return '<header class="page-head"><p class="crumb"><a href="#/">~</a> / <span>' + s.slug + '</span></p><h1>' + title + '</h1>' +
+    var crumb = s.anchor ? '<a href="#/' + s.page + '">' + s.page + '</a> / <span>' + s.anchor + '</span>' : '<span>' + s.page + '</span>';
+    return '<header class="page-head"><p class="crumb"><a href="#/">~</a> / ' + crumb + '</p><h1>' + title + '</h1>' +
       (lead ? '<p class="lead">' + lead + '</p>' : '') +
       '<p class="hosttag"><span class="led-dot ' + st.level + '"></span>' + esc(s.host) + ' · ' + esc(s.device) + ' · <span class="st-' + st.level + '">' + st.label + '</span></p></header>';
   }
+  /* ---- pages regroupées : en-tête, sections ancrées, sous-navigation ---- */
+  function headMulti(page, title, lead, ids, cta) {
+    var tags = ids.map(function (id) {
+      var s = sec(id), st = statusOf(id);
+      return '<span class="hostitem"><span class="led-dot ' + st.level + '"></span>' + esc(s.host) + ' · <span class="st-' + st.level + '">' + st.label + '</span></span>';
+    }).join('');
+    return '<header class="page-head"><p class="crumb"><a href="#/">~</a> / <span>' + page + '</span></p><h1>' + title + '</h1><p class="lead">' + lead + '</p>' +
+      (cta ? '<div class="head-cta">' + cta + '</div>' : '') + '<p class="hosttag multi">' + tags + '</p></header>';
+  }
+  function zone(id, n, title, intro, body, cls) {
+    return '<section class="zone-block' + (cls ? ' ' + cls : '') + '" id="' + id + '" aria-labelledby="' + id + '-t"><h2 class="zone-h" id="' + id + '-t"><span class="zone-n">' + n + '</span>' + title + '</h2>' +
+      (intro ? '<p class="zone-i">' + intro + '</p>' : '') + body + '</section>';
+  }
+  function subnav(page, items) {
+    return '<nav class="toc subnav" aria-label="Sections de la page">' + items.map(function (it) {
+      return '<a class="chip' + (it.star ? ' star' : '') + '" href="#/' + page + '/' + it.id + '" data-sec="' + it.id + '">' + it.label + '</a>';
+    }).join('') + '</nav>';
+  }
   function compTags(list) {
     if (!list || !list.length) return '<span class="tbd">À compléter</span>';
-    return list.map(function (c) { return '<a class="tag c" href="#/competences" title="' + esc(compLabel(c)) + '">' + esc(c) + '</a>'; }).join('');
+    return list.map(function (c) { return '<a class="tag c" href="#/formation-alternance/e5" title="' + esc(compLabel(c)) + '">' + esc(c) + '</a>'; }).join('');
   }
   function compLabel(code) {
     var f = allCompetences().filter(function (c) { return c.id === code; })[0];
@@ -345,7 +380,7 @@
     var v = D.cv || {}, c = D.contact || {}, id = v.identite || {}, M = D.meta || {};
     var btns = (c.cvPdf ? '<a class="btn" href="' + esc(c.cvPdf) + '" target="_blank" rel="noopener">Consulter le CV (PDF)</a> <a class="btn" href="' + esc(c.cvPdf) + '" download>Télécharger</a> ' :
       '<span class="btn disabled" aria-disabled="true">CV PDF — à ajouter (contact.cvPdf)</span> ') + '<button type="button" class="btn" data-print>Imprimer cette page</button>' +
-      (c.linkedin ? ' <a class="btn" href="' + esc(c.linkedin) + '" target="_blank" rel="noopener noreferrer">LinkedIn</a>' : '');
+      (c.linkedin ? ' ' + linkedinBtn(c.linkedin) : '');
     var comp = ((D.competences || {}).techniques || []).map(function (gr) {
       var visibles = (gr.items || []).filter(function (i) { return Number(i.niveau) > 0; });
       if (!visibles.length) return '';
@@ -396,38 +431,23 @@
   }
 
   /* ------------------------- Formation ------------------------- */
-  function formation() {
-    var f = D.formation || {}, ref = D.referentiel || { blocs: [] };
-    var blocs = ref.blocs.map(function (b) {
-      return '<details class="fiche"><summary><span class="tag c">' + esc(b.id) + '</span><span class="sum-title">' + esc(b.titre) + '</span><span>' + b.competences.length + ' compétences</span></summary><div class="body"><ul>' +
-        b.competences.map(function (c) {
-          var n = proofsFor(c.id), k = n.p.length + n.t.length + n.m.length + n.d.length + n.ex.length;
-          return '<li><b>' + esc(c.id) + '</b> ' + esc(c.libelle) + ' <a class="tag ' + (k ? 'c' : '') + '" href="#/competences">' + (k ? k + ' preuve' + (k > 1 ? 's' : '') : 'aucune preuve') + '</a></li>';
-        }).join('') + '</ul></div></details>';
-    }).join('');
+  function formationBody() {
+    var f = D.formation || {};
     var diplome = tabs('fo', [
       { label: 'Le BTS SIO', html: '<p>Le BTS Services informatiques aux organisations (SIO) est un diplôme national de niveau 5 (bac+2) préparé en deux ans. Il propose deux options : <b>SISR</b> (Solutions d\'infrastructure, systèmes et réseaux) et <b>SLAM</b> (Solutions logicielles et applications métiers).</p>' },
-      { label: 'L\'option SISR', html: '<p>L\'option SISR forme à la conception, au déploiement, à l\'exploitation et à la sécurisation d\'infrastructures systèmes et réseaux : serveurs, réseau, virtualisation, supervision, sauvegarde et cybersécurité.</p>' },
-      { label: 'Mon cursus', html: '<dl class="kv"><dt>Établissement</dt><dd>' + t(f.etablissement) + '</dd><dt>Promotion</dt><dd>' + t(f.promotion) + '</dd></dl>' }]);
-    return '<div class="page">' + head('formation', 'BTS SIO — option SISR', 'Le diplôme, l\'option et ce que j\'y ai concrètement pratiqué.') +
-      panel('Le diplôme', diplome) +
-      panel('Compétences visées (référentiel)', '<p class="hint">' + esc(ref.note || '') + '</p><p><button type="button" class="chip" data-fold="open" data-target="#blocs">Tout déplier</button> <button type="button" class="chip" data-fold="close" data-target="#blocs">Tout replier</button></p><div id="blocs">' + blocs + '</div><p><a class="btn" href="#/competences">Voir ma matrice de compétences</a></p>') +
-      subnetPanel() +
-      '<div class="cols">' + panel('Technologies étudiées', tags(f.technologies, 'c')) + '</div>' +
-      '<div class="cols photos">' +
-        panel('Logo de l’école', '<div class="photo">' + img(f.logoEcole, 'Logo de l’école', 'logo de l’école') + '</div>') +
-        panel('Le site de l’école', '<div class="photo">' + img(f.photoSite, 'Site de l’école', 'photo du site de l’école') + '</div>') +
-      '</div>' +
+      { label: 'L\'option SISR', html: '<p>L\'option SISR forme à la conception, au déploiement, à l\'exploitation et à la sécurisation d\'infrastructures systèmes et réseaux : serveurs, réseau, virtualisation, supervision, sauvegarde et cybersécurité.</p>' }]);
+    var etab = '<div class="org"><div><dl class="kv"><dt>Établissement</dt><dd>' + t(f.etablissement) + '</dd><dt>Promotion</dt><dd>' + t(f.promotion) + '</dd></dl></div>' +
+      '<div class="photo">' + img(f.logoEcole, 'Logo de l’école', 'logo de l’école') + '</div>' +
+      '<div class="photo">' + img(f.photoSite, 'Site de l’école', 'photo du site de l’école') + '</div></div>';
+    return panel('Le diplôme', diplome) +
+      panel('Mon établissement', etab) +
+      panel('Technologies étudiées', tags(f.technologies, 'c')) +
       panel('Travaux pratiques réalisés', '<ul>' + (f.travauxPratiques || []).map(function (p) {
         return '<li' + (p.id ? ' id="' + esc(p.id) + '"' : '') + '><b>' + t(p.titre) + '</b> — ' + t(p.description) + (p.lien ? ' <a href="' + esc(p.lien) + '">ouvrir</a>' : '') +
           ((p.competences && p.competences.length) ? '<br><span class="hint">Compétences travaillées : </span>' + compTags(p.competences) : '') + '</li>';
       }).join('') + '</ul>') +
-      panel('Épreuve E5 — pièce jointe', '<p>' + t((f.epreuveE5 || {}).description) + '</p><p>' +
-        fileBtn((f.epreuveE5 || {}).fichier, 'Consulter mon document E5') +
-        '') +
-      '</div>';
+      subnetPanel();
   }
-
 
   /* ---- simulateur de pare-feu (ACL) ---- */
   var ACL = [
@@ -465,8 +485,7 @@
   }
 
   /* ------------------------- Projets ------------------------- */
-  function projets(id) {
-    if (id) return projetDetail(id);
+  function projetsBody() {
     var list = D.projets || [], types = [];
     list.forEach(function (p) { if (p.type && types.indexOf(p.type) < 0) types.push(p.type); });
     var chips = '<button type="button" class="chip" data-pfilter="" aria-pressed="true">Tous (' + list.length + ')</button>' + types.map(function (ty) {
@@ -478,9 +497,8 @@
         '<h3>' + t(p.titre) + '</h3><p>' + t(p.type) + ' · ' + t(p.periode) + '</p><p>' + t((p.contexte || '').slice(0, 140)) + '</p>' +
         '<div class="dossier-foot">' + compTags(p.competences) + '</div></a>';
     }).join('');
-    return '<div class="page">' + head('projets', 'Projets informatiques', 'Dossiers techniques : contexte, réalisation, difficultés et preuves. Le projet fil rouge est signalé dans chaque dossier.') +
-      '<div class="toolbar">' + searchBox('#projList .dossier', 'noProj', 'Rechercher un projet…') + '<div class="chips" role="group" aria-label="Filtrer par type">' + chips + '</div></div>' +
-      '<div class="dossiers" id="projList">' + (cards || '<p class="tbd">Aucun projet</p>') + '</div><p class="tbd" id="noProj" hidden>Aucun projet ne correspond.</p>' + aclPanel() + '</div>';
+    return '<div class="toolbar">' + searchBox('#projList .dossier', 'noProj', 'Rechercher un projet…') + '<div class="chips" role="group" aria-label="Filtrer par type">' + chips + '</div></div>' +
+      '<div class="dossiers" id="projList">' + (cards || '<p class="tbd">Aucun projet</p>') + '</div><p class="tbd" id="noProj" hidden>Aucun projet ne correspond.</p>' + aclPanel();
   }
   function projetDetail(id) {
     var p = byId(D.projets, id);
@@ -488,7 +506,7 @@
     var docs = (p.docsLies || []).map(function (d) { var x = byId(D.docs, d); return x ? '<li><a href="#/documentation/' + enc(x.id) + '">' + t(x.titre) + '</a></li>' : ''; }).join('');
     var fich = (p.documents || []).map(function (d) { return '<li>' + t(d.titre) + (d.fichier ? ' — <a href="' + esc(d.fichier) + '" target="_blank" rel="noopener">ouvrir</a>' : '') + '</li>'; }).join('');
     return '<div class="page">' + head('projets', t(p.titre), t(p.type) + ' · ' + t(p.periode)) +
-      '<p><a href="#/projets">← Tous les projets</a></p>' +
+      '<p><a href="#/realisations-projets/projets">← Tous les projets</a></p>' +
       '<div class="cols">' + panel('1. Contexte', '<p>' + t(p.contexte) + '</p>') + panel('2. Problématique', '<p>' + t(p.problematique) + '</p>') + '</div>' +
       panel('3. Objectifs', ul(p.objectifs)) +
       '<div class="cols">' + panel('4. Environnement technique', '<p>' + t(p.environnement) + '</p>') +
@@ -503,9 +521,9 @@
   }
 
   /* ------------------------- Missions ------------------------- */
-  function missionFiche(m, open) {
+  function missionFiche(m, open, idx) {
     var tpl = m.statut === 'a-completer';
-    return '<details class="fiche" data-cat="' + esc(m.categorie) + '"' + (open ? ' open' : '') + '><summary><span class="tag ' + (tpl ? 'o' : 'c') + '">' + (tpl ? 'MODÈLE' : 'FICHE') + '</span>' +
+    return '<details class="fiche"' + (idx != null ? ' id="mission-' + (idx + 1) + '"' : '') + ' data-cat="' + esc(m.categorie) + '"' + (open ? ' open' : '') + '><summary><span class="tag ' + (tpl ? 'o' : 'c') + '">' + (tpl ? 'MODÈLE' : 'FICHE') + '</span>' +
       '<span class="sum-title">' + t(m.titre) + '</span><span class="tag">' + esc(m.categorie) + '</span><span>' + t(m.date) + '</span></summary><div class="body">' +
       '<dl class="kv"><dt>Contexte</dt><dd>' + t(m.contexte) + '</dd><dt>Demande</dt><dd>' + t(m.demande) + '</dd><dt>Actions</dt><dd>' + ul(m.actions) +
       '</dd><dt>Outils</dt><dd>' + tags(m.outils) + '</dd><dt>Difficulté</dt><dd>' + t(m.difficulte) + '</dd><dt>Solution</dt><dd>' + t(m.solution) +
@@ -513,7 +531,16 @@
       ((m.preuves && m.preuves.length) ? '<ul>' + m.preuves.map(function (p) { return '<li>' + t(p.titre) + (p.lien ? ' — <a href="' + esc(p.lien) + '" target="_blank" rel="noopener">ouvrir</a>' : '') + '</li>'; }).join('') + '</ul>' : '<span class="tbd">À compléter</span>') +
       '</dd></dl></div></details>';
   }
-  function realisations() {
+  function preuvesPanel() {
+    var items = [];
+    (D.missions || []).forEach(function (m) {
+      (m.preuves || []).forEach(function (p) { if (p.lien && /\.(png|jpe?g|gif|webp)$/i.test(p.lien)) items.push({ src: p.lien, cap: (p.titre ? p.titre + ' — ' : '') + (m.titre || '') }); });
+    });
+    if (!items.length) return '';
+    return panel('Preuves & captures d\'écran (' + items.length + ')', '<p class="hint">Captures des tickets associés aux fiches ci-dessus. Cliquez sur une image pour l\'agrandir.</p><div class="gallery proofs">' +
+      items.map(function (x) { return img(x.src, x.cap, 'preuve'); }).join('') + '</div>');
+  }
+  function realisationsBody() {
     var cats = D.categoriesMissions || [], ms = D.missions || [];
     var chips = '<button type="button" class="chip" data-filter="" aria-pressed="true">Toutes (' + ms.length + ')</button>' + cats.map(function (c) {
       var n = ms.filter(function (m) { return m.categorie === c; }).length;
@@ -524,11 +551,10 @@
       var n = ms.filter(function (m) { return m.categorie === c; }).length;
       return '<button type="button" class="bar" data-chartcat="' + esc(c) + '" title="Filtrer sur cette catégorie"><span>' + esc(c) + '</span><span><i data-w="' + Math.round(n / max * 100) + '"></i></span><b>' + n + '</b></button>';
     }).join('');
-    return '<div class="page">' + head('realisations', 'Missions réalisées — fiches techniques', 'Chaque intervention documentée sous forme de fiche.') +
-      panel('Répartition par catégorie', '<div class="bars">' + bars + '</div>') +
+    return panel('Répartition par catégorie', '<div class="bars">' + bars + '</div>') +
       '<div class="toolbar">' + searchBox('#fiches .fiche', 'noFiche', 'Rechercher une mission…') + '<button type="button" class="chip" data-fold="open" data-target="#fiches">Tout déplier</button><button type="button" class="chip" data-fold="close" data-target="#fiches">Tout replier</button></div>' +
-      '<div class="chips" role="group" aria-label="Filtrer par catégorie">' + chips + '</div><div id="fiches">' + ms.map(function (m) { return missionFiche(m, false); }).join('') +
-      '</div><p class="tbd" id="noFiche" hidden>Aucune fiche ne correspond.</p></div>';
+      '<div class="chips" role="group" aria-label="Filtrer par catégorie">' + chips + '</div><div id="fiches">' + ms.map(function (m, i) { return missionFiche(m, false, i); }).join('') +
+      '</div><p class="tbd" id="noFiche" hidden>Aucune fiche ne correspond.</p>' + preuvesPanel();
   }
 
 
@@ -546,23 +572,25 @@
   }
 
   /* ------------------------- Alternance ------------------------- */
-  function alternance() {
-    var a = D.alternance || {}, e = a.entreprise || {}, s = a.service || {}, env = a.environnement || {};
-    var latest = (D.missions || []).slice(0, 3).map(function (m) { return missionFiche(m, false); }).join('');
+  function alternanceBody() {
+    var a = D.alternance || {}, e = a.entreprise || {}, s = a.service || {}, env = a.environnement || {}, ms = D.missions || [];
     var pb = (a.problemes || []).map(function (p) {
       return '<details class="fiche"><summary><span class="tag c">INCIDENT</span><span class="sum-title">' + t(p.probleme) + '</span></summary><div class="body"><p><b>Solution :</b> ' + t(p.solution) + '</p></div></details>';
     }).join('');
-    return '<div class="page">' + head('alternance', 'Alternance & expérience professionnelle', 'Mon travail concret en entreprise, période : ' + t(a.periode)) +
-      '<div class="cols photos">' + panel('Logo de l\'entreprise', '<div class="photo">' + img(a.logo, 'Logo ' + (e.nom || ''), 'logo (alternance.logo)') + '</div>') +
-      panel('Le site de l\'entreprise', '<div class="photo">' + img(a.photoSite, 'Site de l\'entreprise', 'photo du site (alternance.photoSite)') + '</div>') + '</div>' +
-      '<div class="cols">' + panel('Présentation de l\'entreprise', '<dl class="kv"><dt>Entreprise</dt><dd>' + t(e.nom) + '</dd><dt>Secteur</dt><dd>' + t(e.secteur) +
-        '</dd><dt>Taille</dt><dd>' + t(e.taille) + '</dd>' + (e.site ? '<dt>Site</dt><dd>' + esc(e.site) + '</dd>' : '') + '</dl><p>' + t(e.presentation) + '</p>') +
-      panel('Service informatique', '<p>' + t(s.organisation) + '</p><p><b>Tuteur :</b> ' + t(s.tuteur) + '</p>') + '</div>' +
-      panel('Environnement technique', '<p>' + t(env.infrastructure) + '</p><h3>Matériel</h3><p>' + tags(env.materiel) + '</p><h3>Logiciels</h3><p>' + tags(env.logiciels, 'c') + '</p>') +
+    var entreprise = '<div class="org org-wide"><div><dl class="kv"><dt>Entreprise</dt><dd>' + t(e.nom) + '</dd><dt>Secteur</dt><dd>' + t(e.secteur) +
+      '</dd><dt>Taille</dt><dd>' + t(e.taille) + '</dd>' + (e.site ? '<dt>Site</dt><dd>' + esc(e.site) + '</dd>' : '') + '<dt>Période</dt><dd>' + t(a.periode) + '</dd></dl><p style="margin-top:12px">' + t(e.presentation) + '</p></div>' +
+      '<div class="photo">' + img(a.logo, 'Logo ' + (e.nom || ''), 'logo (alternance.logo)') + '</div>' +
+      '<div class="photo">' + img(a.photoSite, 'Site de l\'entreprise', 'photo du site (alternance.photoSite)') + '</div></div>';
+    var missions = '<div class="table-wrap"><table class="grid"><thead><tr><th>Catégorie</th><th>Mission</th><th>Date</th></tr></thead><tbody>' + ms.map(function (m, i) {
+      return '<tr><td><span class="tag c">' + esc(m.categorie) + '</span></td><td><a href="#/realisations-projets/mission-' + (i + 1) + '">' + t(m.titre) + '</a></td><td>' + t(m.date) + '</td></tr>';
+    }).join('') + '</tbody></table></div><p style="margin-top:12px"><a class="btn" href="#/realisations-projets/realisations">Voir les fiches techniques détaillées</a></p>';
+    return panel('Entreprise d\'accueil', entreprise) +
+      '<div class="cols">' + panel('Service informatique', '<p>' + t(s.organisation) + '</p><p><b>Tuteur :</b> ' + t(s.tuteur) + '</p>') +
+      panel('Environnement technique', '<p>' + t(env.infrastructure) + '</p><h3>Matériel</h3><p>' + tags(env.materiel) + '</p><h3>Logiciels</h3><p>' + tags(env.logiciels, 'c') + '</p>') + '</div>' +
+      panel('Missions réalisées en entreprise (' + ms.length + ')', missions) +
       panel('Problèmes rencontrés et solutions (clique pour voir la solution)', pb || '<p class="tbd">À compléter</p>') +
       prioPanel() +
-      panel('Missions réalisées (aperçu)', latest + '<p><a class="btn" href="#/realisations">Toutes les fiches techniques</a></p>') +
-      '<div class="cols">' + panel('Compétences acquises', tags(a.competencesAcquises, 'c')) + panel('Bilan de l\'expérience', '<p>' + t(a.bilan) + '</p>') + '</div></div>';
+      '<div class="cols">' + panel('Compétences acquises', tags(a.competencesAcquises, 'c')) + panel('Bilan de l\'expérience', '<p>' + t(a.bilan) + '</p>') + '</div>';
   }
 
 
@@ -642,8 +670,7 @@
   }
 
   /* ------------------------- Documentation ------------------------- */
-  function docs(id) {
-    if (id) return docDetail(id);
+  function docsBody() {
     var cats = D.categoriesDocs || [], list = D.docs || [];
     var chips = '<button type="button" class="chip" data-dfilter="" aria-pressed="true">Toutes (' + list.length + ')</button>' + cats.map(function (c) {
       return '<button type="button" class="chip" data-dfilter="' + esc(c) + '" aria-pressed="false">' + esc(c) + ' (' + list.filter(function (d) { return d.categorie === c; }).length + ')</button>';
@@ -653,9 +680,8 @@
       return '<a class="dossier' + (tpl ? ' tpl' : '') + '" data-cat="' + esc(d.categorie) + '" href="#/documentation/' + enc(d.id) + '" data-ref="DOC-' + String(i + 1).padStart(3, '0') + (tpl ? ' · MODÈLE' : '') + '">' +
         '<h3>' + t(d.titre) + '</h3><p>' + t(d.description) + '</p><div class="dossier-foot"><span class="tag c">' + esc(d.categorie) + '</span>' + (d.pdf ? '<span class="tag">PDF</span>' : '') + '</div></a>';
     }).join('');
-    return '<div class="page">' + head('docs', 'Documentation technique', 'Procédures, tutoriels et documentations classés par catégorie.') +
-      '<div class="toolbar">' + searchBox('#docList .dossier', 'noDoc', 'Rechercher une procédure…') + '<div class="chips" role="group" aria-label="Filtrer par catégorie">' + chips + '</div></div>' +
-      '<div class="dossiers" id="docList">' + cards + '</div><p class="tbd" id="noDoc" hidden>Aucune documentation ne correspond.</p>' + portsPanel() + '</div>';
+    return '<div class="toolbar">' + searchBox('#docList .dossier', 'noDoc', 'Rechercher une procédure…') + '<div class="chips" role="group" aria-label="Filtrer par catégorie">' + chips + '</div></div>' +
+      '<div class="dossiers" id="docList">' + cards + '</div><p class="tbd" id="noDoc" hidden>Aucune documentation ne correspond.</p>' + portsPanel();
   }
   function docDetail(id) {
     var d = byId(D.docs, id);
@@ -666,7 +692,7 @@
         (e.capture ? img(e.capture, e.titre, 'capture') : '') +
         '<label class="chk"><input type="checkbox"> Étape réalisée</label></li>';
     }).join('');
-    return '<div class="page">' + head('docs', t(d.titre), '<span class="tag c">' + esc(d.categorie) + '</span>') + '<p><a href="#/documentation">← Toutes les documentations</a></p>' +
+    return '<div class="page">' + head('docs', t(d.titre), '<span class="tag c">' + esc(d.categorie) + '</span>') + '<p><a href="#/realisations-projets/documentation">← Toutes les documentations</a></p>' +
       '<div class="cols">' + panel('Description', '<p>' + t(d.description) + '</p>') + panel('Objectif', '<p>' + t(d.objectif) + '</p>') + '</div>' +
       '<div class="cols">' + panel('Prérequis', ul(d.prerequis)) + panel('Compétences liées', '<p>' + compTags(d.competences) + '</p>') + '</div>' +
       panel('Étapes de réalisation', '<div data-docprog="' + esc(d.id) + '"><div class="meter" aria-hidden="true"><i id="docBar"></i></div><p class="hint" id="docPct" role="status">0 / 0 étapes réalisées</p><ol class="steps">' + steps + '</ol></div>') +
@@ -681,21 +707,25 @@
   }
   function links(items, base, quiet) {
     if (!items.length) return quiet ? '' : '<span style="color:var(--mut)">—</span>';
-    return items.map(function (x) { return '<a class="tag c" href="#/' + base + (base === 'realisations' ? '' : '/' + enc(x.id)) + '">' + esc(base === 'formation' ? String(x.titre).replace(/^COMPLET\s*—\s*/, '') : x.titre) + '</a>'; }).join('');
+    return items.map(function (x) {
+      var href = base === 'projets' ? '#/projets/' + enc(x.id) : base === 'documentation' ? '#/documentation/' + enc(x.id) :
+        base === 'formation' ? '#/formation-alternance/' + enc(x.id) : '#/realisations-projets/mission-' + ((D.missions || []).indexOf(x) + 1);
+      return '<a class="tag c" href="' + href + '">' + esc(base === 'formation' ? String(x.titre).replace(/^COMPLET\s*—\s*/, '') : x.titre) + '</a>';
+    }).join('');
   }
-  function competences() {
-    var C = D.competences || {}, niv = C.niveaux || {}, ref = D.referentiel || { blocs: [] };
+  function e5Body() {
+    var C = D.competences || {}, niv = C.niveaux || {}, ref = D.referentiel || { blocs: [] }, e5 = (D.formation || {}).epreuveE5 || {};
     var all = allCompetences(), proved = 0, cov = '';
     var rows = ref.blocs.map(function (b) {
       var prov = 0;
       var inner = b.competences.map(function (c) {
         var pr = proofsFor(c.id), has = pr.p.length || pr.t.length || pr.m.length || pr.d.length || pr.ex.length;
         if (has) { proved++; prov++; }
-        return '<tr data-bloc="' + esc(b.id) + '" data-proof="' + (has ? 1 : 0) + '"><td><b>' + esc(c.id) + '</b></td><td>' + esc(c.libelle) + '</td><td class="c-lv">' + lvl(niv[c.id]) + '</td><td>' + links(pr.p, 'projets') + '</td><td>' + links(pr.t, 'formation') + '</td><td>' + ((pr.m.length || pr.d.length) ? links(pr.m, 'realisations', true) + links(pr.d, 'documentation', true) : '<span style="color:var(--mut)">—</span>') +
-          '</td><td>' + (pr.ex.length ? pr.ex.map(function (e) { return '<a class="tag" href="' + esc(e.lien || '#') + '" target="_blank" rel="noopener">' + esc(e.titre) + '</a>'; }).join('') : '<span style="color:var(--mut)">—</span>') + '</td></tr>';
+        return '<tr data-bloc="' + esc(b.id) + '" data-proof="' + (has ? 1 : 0) + '"><td><b>' + esc(c.id) + '</b></td><td>' + esc(c.libelle) + '</td><td class="c-lv">' + lvl(niv[c.id]) + '</td><td>' + links(pr.p, 'projets') + '</td><td>' + ((pr.m.length || pr.d.length) ? links(pr.m, 'realisations', true) + links(pr.d, 'documentation', true) : '<span style="color:var(--mut)">—</span>') +
+          '</td><td>' + ((pr.t.length || pr.ex.length) ? links(pr.t, 'formation', true) + pr.ex.map(function (e) { return '<a class="tag" href="' + esc(e.lien || '#') + '" target="_blank" rel="noopener">' + esc(e.titre) + '</a>'; }).join('') : '<span style="color:var(--mut)">—</span>') + '</td></tr>';
       }).join('');
       cov += '<div class="cov"><span>' + esc(b.id) + '</span><div class="meter"><i data-w="' + Math.round(prov / b.competences.length * 100) + '"></i></div><b>' + prov + '/' + b.competences.length + '</b></div>';
-      return '<tr class="bloc" data-bloc="' + esc(b.id) + '"><td colspan="7">' + esc(b.id) + ' — ' + esc(b.titre) + '</td></tr>' + inner;
+      return '<tr class="bloc" data-bloc="' + esc(b.id) + '"><td colspan="6">' + esc(b.id) + ' — ' + esc(b.titre) + '</td></tr>' + inner;
     }).join('');
     var tech = '<div class="skill-groups">' + (C.techniques || []).map(function (gr) {
       return '<section class="skill-group"><h3 class="skill-group-title">' + esc(gr.categorie) + '</h3><div class="skill-group-items">' +
@@ -705,12 +735,14 @@
     var chips = '<button type="button" class="chip" data-cfilter="" aria-pressed="true">Tous les blocs</button>' + ref.blocs.map(function (b) {
       return '<button type="button" class="chip" data-cfilter="' + esc(b.id) + '" aria-pressed="false">' + esc(b.id) + '</button>';
     }).join('');
-    return '<div class="page">' + head('competences', 'Compétences & matrice de suivi', 'Lien entre le référentiel, mes projets, mes travaux pratiques, mes missions, mes documentations et les preuves.') +
-      panel('Suivi des compétences', '<div class="coverage-summary"><b>' + proved + ' / ' + all.length + '</b><span>compétences avec au moins une preuve dans le portfolio</span></div><div class="coverage-bars">' + cov + '</div><p class="coverage-levels">Niveaux : ' + LEVELS.map(function (l, i) { return i + ' = ' + l; }).join(' · ') + '</p>') +
-      panel('Compétences techniques', tech) +
-      panel('Matrice de compétences', '<p class="hint">' + esc(ref.note || '') + '</p><div class="toolbar"><div class="chips" role="group" aria-label="Filtrer par bloc">' + chips + '</div><label class="chk"><input type="checkbox" id="onlyProof"> Avec preuve uniquement</label></div>' +
-        '<div class="table-wrap" tabindex="0" role="region" aria-label="Matrice de compétences"><table class="grid matrix" id="matrix"><thead><tr><th class="c-code">Code</th><th>Compétence</th><th class="c-lvl">Niveau</th><th>Projets</th><th>TP</th><th>Missions / docs</th><th>Autres preuves</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="tbd" id="noComp" hidden>Aucune compétence ne correspond.</p>') + '</div>';
+    var docE5 = panel('Épreuve E5 — document de synthèse', '<p>' + t(e5.description) + '</p><p>' + fileBtn(e5.fichier, 'Consulter mon document E5') +
+      (e5.fichier ? ' <a class="btn" href="' + esc(e5.fichier) + '" download>Télécharger</a>' : '') + '</p>');
+    var suivi = panel('Suivi des compétences', '<div class="coverage-summary"><b>' + proved + ' / ' + all.length + '</b><span>compétences avec au moins une preuve dans le portfolio</span></div><div class="coverage-bars">' + cov + '</div><p class="coverage-levels">Niveaux : ' + LEVELS.map(function (l, i) { return i + ' = ' + l; }).join(' · ') + '</p>');
+    var matrice = panel('Matrice de compétences — tableau de synthèse E5', '<p class="hint">' + esc(ref.note || '') + '</p><div class="toolbar"><div class="chips" role="group" aria-label="Filtrer par bloc">' + chips + '</div><label class="chk"><input type="checkbox" id="onlyProof"> Avec preuve uniquement</label></div>' +
+      '<div class="table-wrap" tabindex="0" role="region" aria-label="Matrice de compétences"><table class="grid matrix" id="matrix"><thead><tr><th class="c-code">Code</th><th>Compétence</th><th class="c-lvl">Niveau</th><th>Projets</th><th>Missions / docs</th><th>Autres preuves</th></tr></thead><tbody>' + rows + '</tbody></table></div><p class="tbd" id="noComp" hidden>Aucune compétence ne correspond.</p>');
+    return '<div class="cols">' + docE5 + suivi + '</div>' + matrice + panel('Compétences techniques', tech);
   }
+
 
   /* ------------------------- Contact ------------------------- */
   var MAILS = [
@@ -726,15 +758,50 @@
       return '<div class="mail" id="mail' + i + '"><div class="from">De : ' + esc(m.from) + '</div><h3>' + esc(m.subj) + '</h3><p>' + esc(m.body) + '</p><div class="chips"><button type="button" class="chip" data-q="' + i + '" data-a="phish">Phishing</button><button type="button" class="chip" data-q="' + i + '" data-a="ok">Légitime</button></div><div class="res" id="qr' + i + '" role="status"></div></div>';
     }).join(''));
   }
+  var IN_ICON = '<svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>';
+  function linkedinBtn(url) {
+    if (!url) return '<span class="btn disabled" aria-disabled="true">' + IN_ICON + 'LinkedIn — URL à renseigner (contact.linkedin)</span>';
+    return '<a class="btn btn-in" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="Mon profil LinkedIn (s\'ouvre dans un nouvel onglet)">' + IN_ICON + 'LinkedIn</a>';
+  }
   function contact() {
-    return '<div class="page">' + head('contact', 'Contact', 'Une question, une opportunité ? Écrivez-moi via le formulaire.') +
-      '<div class="narrow">' + panel('Formulaire de contact', '<form id="contact-form" novalidate><label for="f-name">Nom</label><input id="f-name" name="nom" autocomplete="name" required>' +
+    var c = D.contact || {};
+    var moyens = '<div class="contact-btns">' +
+      (c.email ? '<a class="btn" href="mailto:' + esc(c.email) + '">✉ ' + esc(c.email) + '</a>' : '<span class="btn disabled" aria-disabled="true">✉ E-mail — à renseigner (contact.email)</span>') +
+      linkedinBtn(c.linkedin) +
+      (c.cvPdf ? '<a class="btn" href="' + esc(c.cvPdf) + '" target="_blank" rel="noopener">⇩ Consulter le CV (PDF)</a>' : '') + '</div>';
+    return '<div class="page">' + head('contact', 'Contact', 'Une question, une opportunité ? Écrivez-moi par e-mail, retrouvez-moi sur LinkedIn ou utilisez le formulaire.') +
+      '<div class="narrow">' + panel('Me contacter', moyens) + panel('Formulaire de contact', '<form id="contact-form" novalidate><label for="f-name">Nom</label><input id="f-name" name="nom" autocomplete="name" required>' +
         '<label for="f-mail">Votre e-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required>' +
         '<label for="f-subj">Objet</label><input id="f-subj" name="objet" required>' +
         '<label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="6" maxlength="1000" required></textarea><div class="cnt"><span id="cnt">0 / 1000</span></div>' +
         '<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<p style="margin-top:12px"><button class="btn" type="submit">Envoyer</button></p><div class="form-msg" id="formMsg" role="status"></div></form>') + quizPanel() + '</div></div>';
   }
+
+  /* ------------------------- Formation & Alternance ------------------------- */
+  function formationAlternance() {
+    var e5 = (D.formation || {}).epreuveE5 || {};
+    var cta = '<a class="btn primary" href="#/formation-alternance/e5">★ Accéder au tableau E5</a>' +
+      (e5.fichier ? '<a class="btn" href="' + esc(e5.fichier) + '" target="_blank" rel="noopener">Document E5 (PDF)</a>' : '');
+    return '<div class="page multi">' +
+      headMulti('formation-alternance', 'Formation & Alternance', 'Mon parcours BTS SIO SISR, mon alternance en entreprise, les missions réalisées et la synthèse des compétences développées.', ['formation', 'alternance', 'competences'], cta) +
+      subnav('formation-alternance', [{ id: 'formation', label: 'Formation' }, { id: 'alternance', label: 'Alternance' }, { id: 'e5', label: 'Tableau E5', star: true }]) +
+      zone('formation', '01', 'Formation', 'Le diplôme, l\'établissement, les technologies étudiées et les travaux pratiques.', formationBody()) +
+      zone('alternance', '02', 'Alternance', 'L\'entreprise d\'accueil, l\'environnement technique, les missions réalisées et les compétences acquises.', alternanceBody()) +
+      zone('e5', '03', 'Tableau E5', 'Synthèse des compétences du référentiel, reliées à leurs preuves : projets, travaux pratiques, missions et documentations.', e5Body(), 'featured') + '</div>';
+  }
+
+  /* ------------------------- Réalisations & Projets ------------------------- */
+  function realisationsProjets() {
+    var nm = (D.missions || []).length, np = (D.projets || []).length, nd = (D.docs || []).length;
+    return '<div class="page multi">' +
+      headMulti('realisations-projets', 'Réalisations & Projets', 'Toutes les preuves de mes compétences au même endroit : missions en entreprise, projets, documentations techniques, captures d\'écran et justificatifs.', ['realisations', 'projets', 'docs']) +
+      subnav('realisations-projets', [{ id: 'realisations', label: 'Réalisations (' + nm + ')' }, { id: 'projets', label: 'Projets (' + np + ')' }, { id: 'documentation', label: 'Documentation (' + nd + ')' }]) +
+      zone('realisations', '01', 'Réalisations', 'Missions et situations professionnelles, documentées sous forme de fiches techniques avec leurs preuves.', realisationsBody()) +
+      zone('projets', '02', 'Projets', 'Dossiers techniques : contexte, réalisation, difficultés et preuves. Le projet fil rouge est signalé dans chaque dossier.', projetsBody()) +
+      zone('documentation', '03', 'Documentation', 'Procédures, tutoriels et documentations techniques classés par catégorie.', docsBody()) + '</div>';
+  }
+
 
   function notFound() {
     return '<div class="page"><header class="page-head"><p class="crumb">~ / <span>404</span></p><h1>404 — hôte inconnu</h1><p class="lead">Cette adresse ne répond pas sur le réseau.</p></header><p><a class="btn" href="#/">Retour à la topologie</a></p></div>';
@@ -745,13 +812,11 @@
     '': function () { return { html: home(), title: 'Portfolio BTS SIO SISR — topologie réseau' }; },
     'a-propos': function () { return { html: apropos(), title: 'À propos' }; },
     'cv': function () { return { html: cv(), title: 'CV' }; },
-    'formation': function () { return { html: formation(), title: 'Formation BTS SIO SISR' }; },
-    'projets': function (p) { return { html: projets(p), title: 'Projets informatiques' }; },
-    'alternance': function () { return { html: alternance(), title: 'Alternance' }; },
-    'realisations': function () { return { html: realisations(), title: 'Missions réalisées' }; },
+    'formation-alternance': function () { return { html: formationAlternance(), title: 'Formation & Alternance' }; },
+    'realisations-projets': function () { return { html: realisationsProjets(), title: 'Réalisations & Projets' }; },
+    'projets': function (p) { return { html: projetDetail(p), title: 'Projets informatiques' }; },       /* fiche détaillée (la liste est dans Réalisations & Projets) */
+    'documentation': function (p) { return { html: docDetail(p), title: 'Documentation technique' }; },  /* fiche détaillée */
     'veille': function () { return { html: veille(), title: 'Veille technologique' }; },
-    'documentation': function (p) { return { html: docs(p), title: 'Documentation technique' }; },
-    'competences': function () { return { html: competences(), title: 'Compétences' }; },
     'contact': function () { return { html: contact(), title: 'Contact' }; }
   };
   function parse(hash) {
@@ -759,6 +824,7 @@
     return { name: p[0] || '', param: p[1] ? decodeURIComponent(p[1]) : '' };
   }
   function render(hash) {
+    hash = canonical(hash) || hash;
     var r = parse(hash), fn = ROUTES[r.name];
     if (!fn) return { html: notFound(), title: '404' };
     return fn(r.param);
@@ -772,31 +838,62 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var metaDesc = document.querySelector('meta[name="description"]');
 
-  nav.innerHTML = '<a href="#/">Accueil</a>' + SECTIONS.map(function (s) { return '<a href="#/' + s.slug + '">' + esc(s.label) + '</a>'; }).join('');
+  nav.innerHTML = NAV.map(function (pg) { return '<a href="#/' + pg + '">' + esc(pg ? PAGES[pg] : 'Accueil') + '</a>'; }).join('');
   document.getElementById('navToggle').addEventListener('click', function () {
     var open = nav.classList.toggle('open'); this.setAttribute('aria-expanded', String(open));
   });
 
-  function show() {
-    var res = render(location.hash), name = (D.meta || {}).nom;
-    main.innerHTML = res.html;
-    document.title = res.title + (name && !isTbd(name) ? ' — ' + name : ' — Portfolio BTS SIO');
-    if (metaDesc && (D.meta || {}).description) metaDesc.setAttribute('content', D.meta.description);
-    var r = parse(location.hash);
+  var lastPage = null, userMoved = false;
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, function () { userMoved = true; }, { passive: true }); });
+
+  /* Rend visible l'encart visé : déplie le panneau / la fiche qui le contient, puis fait défiler jusqu'à lui. */
+  function openAnchor(el) {
+    var pn = el.closest('.panel.collapsed');
+    if (pn) { pn.classList.remove('collapsed'); var ph = pn.querySelector(':scope > .panel-h'); if (ph) ph.setAttribute('aria-expanded', 'true'); }
+    if (el.tagName === 'DETAILS') el.open = true;
+    var dt = el.closest('details'); if (dt) dt.open = true;
+  }
+  function scrollToAnchor(id, smooth) {
+    var el = id ? document.getElementById(id) : null;
+    if (!el) { window.scrollTo({ top: 0, behavior: smooth && !reduce ? 'smooth' : 'auto' }); return false; }
+    openAnchor(el);
+    var go = function (b) { el.scrollIntoView({ block: el.matches('li, details') ? 'center' : 'start', behavior: b }); };
+    if (smooth && !reduce) { go('smooth'); return true; }
+    /* arrivée directe : défilement instantané, puis recalage tant que les images différées décalent la mise en page */
+    userMoved = false;
+    go('instant');
+    var again = function () { if (!userMoved) go('instant'); };
+    setTimeout(again, 350); setTimeout(again, 1000);
+    main.addEventListener('load', again, true);
+    setTimeout(function () { main.removeEventListener('load', again, true); }, 2500);
+    return true;
+  }
+  function markNav(r) {
+    var cur = ({ projets: 'realisations-projets', documentation: 'realisations-projets' })[r.name] || r.name;
     Array.prototype.forEach.call(nav.querySelectorAll('a'), function (a) {
-      var cur = a.getAttribute('href') === '#/' + r.name || (!r.name && a.getAttribute('href') === '#/');
-      if (cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      if (a.getAttribute('href') === '#/' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     nav.classList.remove('open');
-    var anchor = r.name === 'formation' && r.param ? document.getElementById(r.param) : null;   /* lien depuis la matrice : #/formation/tp-ec1 */
-    if (anchor) {
-      /* défilement instantané (le CSS est en smooth) ; second passage car les images différées décalent la mise en page */
-      var goTo = function () { anchor.scrollIntoView({ block: 'center', behavior: 'instant' }); };
-      goTo(); setTimeout(goTo, 350);
-    } else window.scrollTo(0, 0);
+  }
+  function show() {
+    var canon = canonical(location.hash);
+    if (canon) { try { history.replaceState(null, '', canon); } catch (e) { location.replace(canon); return; } }
+    var h = canon || location.hash, r = parse(h);
+    /* clic sur un lien interne à la même page regroupée : on défile sans tout re-générer (l'état des filtres est conservé) */
+    if (MULTI[r.name] && r.name === lastPage && main.querySelector('.page.multi')) { markNav(r); scrollToAnchor(r.param, true); return; }
+    var res = render(h), name = (D.meta || {}).nom;
+    main.innerHTML = res.html;
+    lastPage = r.name;
+    document.title = res.title + (name && !isTbd(name) ? ' — ' + name : ' — Portfolio BTS SIO');
+    if (metaDesc && (D.meta || {}).description) metaDesc.setAttribute('content', D.meta.description);
+    markNav(r);
+    /* lien vers un encart : #/formation-alternance/alternance, #/realisations-projets/mission-2, #/formation-alternance/tp-ec1… */
+    var anchored = MULTI[r.name] && r.param && document.getElementById(r.param);
+    enhance();
+    if (anchored) scrollToAnchor(r.param, false); else window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
     if (!r.name) bindTopology();
-    enhance();
+    onScroll();
   }
   window.addEventListener('hashchange', show);
 
@@ -815,7 +912,7 @@
     var box = wrap.parentNode;
     function showTip(node) {
       var s = sec(node.getAttribute('data-id')), st = statusOf(s.id);
-      tip.innerHTML = '<b>' + esc(s.host) + '</b> · ' + esc(s.device) + '<br>' + esc(s.desc) + '<small><span class="st-' + st.level + '">● ' + st.label + '</span> — clic : ' + esc(s.label) + '</small>';
+      tip.innerHTML = '<b>' + esc(s.host) + '</b> · ' + esc(s.device) + '<br>' + esc(s.desc) + '<small><span class="st-' + st.level + '">● ' + st.label + '</span> — clic : ' + esc(s.label) + (s.anchor ? ' (' + esc(PAGES[s.page]) + ')' : '') + '</small>';
       var nr = node.getBoundingClientRect(), br = box.getBoundingClientRect();
       var left = nr.left - br.left + nr.width / 2 - 130, top = nr.bottom - br.top + 10;
       left = Math.max(6, Math.min(left, br.width - 266));
@@ -926,7 +1023,7 @@
       case 'goto':
         tgt = SECTIONS.filter(function (x) { var q = (parts[1] || '').toLowerCase(); return x.slug === q || x.id === q; })[0];
         if (!tgt) { res = 'goto : rubrique inconnue (essaie « ls »)'; break; }
-        res = 'Connexion à ' + tgt.host + '…'; setTimeout(function () { location.hash = '#/' + tgt.slug; }, 500); break;
+        res = 'Connexion à ' + tgt.host + '…'; setTimeout(function () { location.hash = routeOf(tgt); }, 500); break;
       case 'clear': out.textContent = ''; return;
       default: res = cmd + ' : commande introuvable (tape « help »)';
     }
@@ -935,6 +1032,14 @@
 
   /* barre de progression, retour en haut, sommaire */
   function spy() {
+    var sub = document.querySelector('.subnav');
+    if (sub) {
+      var on = null;
+      qa('#main .zone-block').forEach(function (z) { if (z.getBoundingClientRect().top < 170) on = z.id; });
+      if (!on) { var z0 = document.querySelector('#main .zone-block'); on = z0 && z0.getBoundingClientRect().top < window.innerHeight * 0.5 ? z0.id : null; }
+      qa('a[data-sec]', sub).forEach(function (a) { var is = a.getAttribute('data-sec') === on; a.classList.toggle('on', is); if (is) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      return;
+    }
     var toc = document.querySelector('.toc'); if (!toc) return;
     var cur = null;
     qa('#main .panel[id^="sec-"]').forEach(function (p) { if (p.getBoundingClientRect().top < 160) cur = p.id; });
@@ -951,7 +1056,7 @@
   function enhance() {
     if (io) { io.disconnect(); io = null; }
     var ps = qa('.panel', main), page = main.querySelector('.page:not(.home)'), headEl = page && page.querySelector('.page-head');
-    if (headEl && ps.length >= 4) {
+    if (headEl && ps.length >= 4 && !page.classList.contains('multi')) {
       ps.forEach(function (p, i) { p.id = 'sec-' + i; });
       var nv = document.createElement('nav'); nv.className = 'toc'; nv.setAttribute('aria-label', 'Sommaire de la page');
       nv.innerHTML = ps.map(function (p, i) { return '<button type="button" class="chip" data-to="sec-' + i + '">' + esc(p.querySelector('.panel-h').textContent.trim()) + '</button>'; }).join('');
