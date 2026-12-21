@@ -424,3 +424,7 @@ footer .copyright{display:block;margin-top:8px;padding-top:8px;border-top:1px so
 @media(max-width:460px){.org,.org.org-wide{grid-template-columns:1fr}}
 @media(max-width:560px){.zone-block.featured{padding:14px 12px 2px}.zone-block{scroll-margin-top:104px}.head-cta .btn{flex:1 1 100%;justify-content:center}}
 @media print{.head-cta{display:none}.zone-block.featured{box-shadow:none;background:none}}
+
+/* alignement : un bouton avec icône (LinkedIn) ne doit pas décaler sa ligne de base par rapport aux boutons voisins */
+.btn{vertical-align:middle}
+.btn .ico{display:block}
