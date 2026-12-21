@@ -33,23 +33,31 @@ Ouvre `js/content.js`. Chaque texte « À compléter » s'affiche en orange sur 
 | Lier une compétence | Ajoute son code dans `competences: ["B2.1", …]` (codes dans `referentiel`) |
 | Indiquer un niveau de maîtrise | `competences.niveaux: { "B2.1": 2 }` (0 à 4) |
 | Adapter au référentiel officiel | Modifie `referentiel.blocs` (libellés à vérifier sur Éduscol) |
+| Changer le lien LinkedIn | `contact.linkedin` (bouton de la page Contact et du CV) |
 
 La matrice de compétences se remplit **toute seule** : elle relie chaque compétence aux projets, missions et documentations qui la citent (les modèles « À compléter » ne comptent pas comme preuves).
 
-## Correspondance topologie → rubriques
+## Architecture des pages et correspondance topologie → rubriques
 
-| Équipement | Rubrique |
-|---|---|
-| Serveur principal | À propos |
-| Serveur AD / DNS / DHCP | Compétences |
-| Serveur Web (DMZ) | Projets |
-| NAS | Documentation |
-| Pare-feu | Alternance |
-| Switch principal | Formation |
-| Poste client | CV |
-| Serveur de supervision | Veille |
-| Serveur de sauvegarde | Réalisations (missions) |
-| Routeur / passerelle | Contact |
+Le menu compte 7 entrées : **Accueil · À propos · CV · Formation & Alternance · Réalisations & Projets · Veille · Contact**.
+Chaque équipement de la topologie ouvre directement l'**encart** correspondant (ancre dans l'URL) :
+
+| Équipement | Rubrique | Destination |
+|---|---|---|
+| Switch principal | Formation | `#/formation-alternance/formation` |
+| Pare-feu | Alternance | `#/formation-alternance/alternance` |
+| Serveur AD / DNS / DHCP | Tableau E5 | `#/formation-alternance/e5` |
+| Serveur de sauvegarde | Réalisations | `#/realisations-projets/realisations` |
+| Serveur Web (DMZ) | Projets | `#/realisations-projets/projets` |
+| NAS | Documentation | `#/realisations-projets/documentation` |
+| Serveur de supervision | Veille | `#/veille` (inchangée) |
+| Routeur / passerelle | Contact | `#/contact` |
+| Serveur principal | À propos | `#/a-propos` |
+| Poste client | CV | `#/cv` |
+
+Les anciennes adresses (`#/formation`, `#/alternance`, `#/competences`, `#/realisations`, `#/projets`, `#/documentation`, `#/formation/tp-ec1`…) sont redirigées automatiquement vers le bon encart. Les fiches détaillées `#/projets/<id>` et `#/documentation/<id>` sont conservées.
+
+Autres ancres utiles : `#/formation-alternance/tp-ec1` (un TP), `#/realisations-projets/mission-2` (ouvre la fiche n°2). Pour ajouter une rubrique à une page regroupée : `SECTIONS` (`page` + `anchor`) et `formationAlternance()` / `realisationsProjets()` dans `js/app.js`.
 
 ## Formulaire de contact
 
@@ -72,7 +80,7 @@ Dépose le dossier tel quel sur GitHub Pages, Netlify, Cloudflare Pages ou l'hé
 1. Exporte ton document E5 en PDF.
 2. Dépose-le dans `assets/`, par exemple `assets/epreuve-e5.pdf`.
 3. Dans `js/content.js`, retrouve `formation.epreuveE5` et remplace `fichier: ""` par `fichier: "assets/epreuve-e5.pdf"`.
-4. Remets en ligne le dossier du portfolio. Le bouton « Consulter mon document E5 » apparaîtra dans la rubrique **Formation**.
+4. Remets en ligne le dossier du portfolio. Le bouton « Document E5 (PDF) » apparaîtra en haut de **Formation & Alternance** et dans l'encart **Tableau E5**.
 
 
 ## Rubrique Veille (NIS 2)
