@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:09:28.254Z",
+ "generatedAt": "2026-12-21T13:12:27.630Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -589,6 +589,13 @@
    "source": "certfr-cti"
   },
   {
+   "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+   "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+   "date": "2026-12-21T12:00:00.000Z",
+   "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au…",
+   "source": "cnil"
+  },
+  {
    "title": "Revoir le webinaire - La procédure de sanction simplifiée",
    "link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
    "date": "2026-12-18T12:00:00.000Z",
@@ -652,11 +659,18 @@
    "source": "cnil"
   },
   {
-   "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-   "link": "https://www.cnil.fr/fr/paname",
-   "date": "2026-12-08T12:00:00.000Z",
-   "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données…",
-   "source": "cnil"
+   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+   "date": "2026-12-21T12:59:07.000Z",
+   "summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+   "date": "2026-12-21T10:41:09.000Z",
+   "summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des…",
+   "source": "lmi"
   },
   {
    "title": "Microsoft avance de deux ans son calendrier post-quantique",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
    "date": "2026-12-10T15:18:32.000Z",
    "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-   "date": "2026-12-10T06:42:44.000Z",
-   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute…",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-   "date": "2026-12-09T17:38:45.000Z",
-   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que…",
    "source": "lmi"
   }
  ]
