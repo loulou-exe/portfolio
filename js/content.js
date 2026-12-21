@@ -25,7 +25,7 @@ globalThis.PORTFOLIO = {
     nom: "Louise GUERRERO",
     titre: "Étudiante en BTS SIO option SISR",
     accroche: "Je suis actuellement en Alternance chez Helpline !",
-    derniereMiseAJour: "2026-12-5",         
+    derniereMiseAJour: "2026-12-21",         
     description: "Voici le Portfolio de mon BTS SIO option SISR : projets, alternance, veille et documentation techniques."
   },
 
