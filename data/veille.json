@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-21T13:12:27.630Z",
+ "generatedAt": "2026-12-21T15:57:11.319Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -167,6 +168,13 @@
    "date": "2026-09-03T07:19:00.000Z",
    "summary": "Dans le cadre de la Présidence française du G7 (PFG7) en 2026 , l’ ANSSI a pris la tête du […]",
    "source": "anssi"
+  },
+  {
+   "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026…",
+   "source": "certfr"
   },
   {
    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
@@ -372,11 +380,11 @@
    "source": "certfr"
   },
   {
-   "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-   "date": "2026-12-10T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "source": "certfr"
+   "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "date": "2026-12-21T00:00:00.000Z",
+   "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026…",
+   "source": "certfr-cti"
   },
   {
    "title": "Point de situation de l’opération REACTIV – octobre 2026 (12 novembre 2026)",
@@ -449,17 +457,17 @@
    "source": "certfr-cti"
   },
   {
-   "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
-   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
-   "date": "2025-11-26T00:00:00.000Z",
-   "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement…",
-   "source": "certfr-cti"
-  },
-  {
    "title": "🇬🇧 Mobile phones : Threat landscape since 2015 (26 novembre 2025)",
    "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/",
    "date": "2025-11-26T00:00:00.000Z",
    "summary": "Version française: 🇫🇷 Mobile phones are an integral part of everyday life. Their use in every aspect of life, personal as well as professional, makes them a prime target for malicious actors. Mobile phones actually offer unique opportunities for attackers…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "Téléphones mobiles : État de la menace depuis 2015 (26 novembre 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/",
+   "date": "2025-11-26T00:00:00.000Z",
+   "summary": "English version : 🇬🇧 Les téléphones mobiles font aujourd'hui partie du quotidien. L'augmentation croissante des usages, aussi bien liés à la vie personnelle que professionnelle, en font une cible de choix pour les attaquants. Comme tout équipement…",
    "source": "certfr-cti"
   },
   {
@@ -512,17 +520,17 @@
    "source": "certfr-cti"
   },
   {
-   "title": "🇬🇧 Cyber Threat Overview 2024 (11 mars 2025)",
-   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
-   "date": "2025-03-11T00:00:00.000Z",
-   "summary": "Version française: 🇫🇷 In this fourth edition of the Cyber Threat Overview, The French Cybersecurity Agency (ANSSI) addresses prevalent cybersecurity threats and the pivotal incidents which occurred in 2024. In line with the previous years, ANSSI estimates…",
-   "source": "certfr-cti"
-  },
-  {
    "title": "Panorama de la cybermenace 2024 (11 mars 2025)",
    "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-003/",
    "date": "2025-03-11T00:00:00.000Z",
    "summary": "English version : 🇬🇧 Dans cette quatrième édition du panorama de la menace, l’Agence nationale de la sécurité des systèmes d’information (ANSSI) revient sur les grandes tendances de la menace informatique ainsi que sur les éléments et incidents marquants…",
+   "source": "certfr-cti"
+  },
+  {
+   "title": "🇬🇧 Cyber Threat Overview 2024 (11 mars 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/",
+   "date": "2025-03-11T00:00:00.000Z",
+   "summary": "Version française: 🇫🇷 In this fourth edition of the Cyber Threat Overview, The French Cybersecurity Agency (ANSSI) addresses prevalent cybersecurity threats and the pivotal incidents which occurred in 2024. In line with the previous years, ANSSI estimates…",
    "source": "certfr-cti"
   },
   {
@@ -579,13 +587,6 @@
    "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-006/",
    "date": "2024-06-19T00:00:00.000Z",
    "summary": "Several cyberattacks against French diplomatic entities can be linked to the Nobelium intrusion set. Nobelium is an intrusion set active since at least October 2020, used against high-value targets, most likely for espionage purposes. Western diplomatic…",
-   "source": "certfr-cti"
-  },
-  {
-   "title": "Failles sur les équipements de sécurité - Retour d'expérience du CERT-FR (12 juin 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-005/",
-   "date": "2024-06-12T00:00:00.000Z",
-   "summary": "L'année 2023 et le début de l'année 2024 ont été marqués par de nombreux incidents concernant des équipements de sécurité présents notamment en bordure de réseau. Ces incidents ont pour origine l'exploitation d'une ou plusieurs vulnérabilités critiques dans…",
    "source": "certfr-cti"
   },
   {
@@ -657,6 +658,13 @@
    "date": "2026-12-10T12:00:00.000Z",
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
    "source": "cnil"
+  },
+  {
+   "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+   "date": "2026-12-21T15:31:28.000Z",
+   "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+   "source": "lmi"
   },
   {
    "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
@@ -859,13 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
    "date": "2026-12-11T08:12:30.000Z",
    "summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves persistantes sur la…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-   "date": "2026-12-10T15:18:32.000Z",
-   "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
    "source": "lmi"
   }
  ]
