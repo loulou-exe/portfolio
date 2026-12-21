@@ -336,55 +336,43 @@ projets: [
       "Excel pour le suivi des commandes et des équipements",
       "Outil de gestion de l'inventaire informatique (ServiceNow)",
       "Microsoft Intune pour l'enregistrement et la gestion des équipements",
-      "SCCM / MECM pour le déploiement et la configuration des postes",
+      "SCCM pour le déploiement et la configuration des postes",
       "Active Directory / Entra ID pour la gestion des équipements et des utilisateurs",
       "Outil de blanchiment sécurisé des données selon les procédures de l'entreprise"
     ],
 
     etapes: [
-      {
-        titre: "Commande des laptops",
+      {titre: "Commande des laptops",
         texte: "Identification des besoins en équipements informatiques en fonction des demandes des collaborateurs, des nouveaux arrivants et des renouvellements prévus. Réalisation des commandes auprès des fournisseurs en précisant les modèles, les caractéristiques techniques et les quantités nécessaires. Suivi des commandes et des délais de livraison."
       },
-      {
-        titre: "Réception des équipements",
+      {titre: "Réception des équipements",
         texte: "Réception des laptops commandés et vérification de leur conformité avec la commande initiale. Contrôle des quantités, des références, des modèles et des numéros de série. Vérification de l'état physique des équipements et signalement des éventuelles anomalies ou erreurs de livraison."
       },
-      {
-        titre: "Enregistrement dans le Master",
+      {titre: "Enregistrement dans le Master",
         texte: "Enregistrement des nouveaux équipements dans le Master ou l'outil de gestion du parc informatique. Renseignement des informations nécessaires à leur identification : marque, modèle, numéro de série, référence, date de réception et caractéristiques techniques. Attribution d'un identifiant interne et mise à jour du stock afin de garantir la traçabilité du matériel."
       },
-      {
-        titre: "Préparation des laptops",
+      {titre: "Préparation des laptops",
         texte: "Préparation technique des équipements avant leur affectation. Installation ou déploiement de l'image système de référence (Master), configuration du système d'exploitation, installation des logiciels professionnels, des pilotes et des mises à jour. Intégration dans l'environnement informatique de l'entreprise, application des politiques de sécurité et réalisation de tests de fonctionnement."
       },
-      {
-        titre: "Affectation aux collaborateurs",
+      {titre: "Affectation aux collaborateurs",
         texte: "Attribution des laptops aux utilisateurs en fonction de leurs besoins professionnels. Association du numéro de série et de l'identifiant du matériel au collaborateur concerné dans l'outil de gestion du parc. Mise à jour du statut, de la localisation et de la date d'affectation. Remise de l'équipement et de ses accessoires à l'utilisateur."
       },
-      {
-        titre: "Suivi de l'utilisation et de l'obsolescence",
+      {titre: "Suivi de l'utilisation et de l'obsolescence",
         texte: "Suivi régulier des équipements affectés afin d'évaluer leur ancienneté, leur état physique, leurs performances et leur conformité aux exigences techniques et de sécurité. Identification des laptops devenus obsolètes, trop anciens ou ne répondant plus aux besoins de l'entreprise. Planification de leur remplacement et organisation de leur récupération."
       },
-      {
-        titre: "Récupération des équipements",
+      {titre: "Récupération des équipements",
         texte: "Récupération des laptops lors du départ d'un collaborateur, d'un changement de poste ou du renouvellement de son matériel. Vérification de la présence du laptop et de ses accessoires, contrôle de son état physique et mise à jour de son affectation dans l'inventaire. Orientation du matériel vers la procédure de traitement adaptée."
       },
-      {
-        titre: "Blanchiment des données",
+      {titre: "Blanchiment des données",
         texte: "Réalisation d'une procédure d'effacement sécurisé des données présentes sur les laptops récupérés, conformément aux règles de sécurité et aux procédures internes de l'entreprise. Vérification de la bonne exécution du blanchiment et conservation d'une preuve ou d'une traçabilité de l'opération. Cette étape permet de protéger les données professionnelles et personnelles avant toute réutilisation, réaffectation ou sortie du parc."
       },
-      {
-        titre: "Gestion des dons",
+      {titre: "Gestion des dons",
         texte: "Identification des laptops encore fonctionnels et pouvant être valorisés par une procédure de don. Vérification de leur état matériel, de leur conformité aux critères définis par l'entreprise et de la réalisation du blanchiment des données. Préparation des équipements destinés au don et mise à jour de leur statut dans l'inventaire afin de tracer leur sortie du parc."
       },
-      {
-        titre: "Gestion des équipements BROKE",
-        texte: "Identification des laptops cassés, défectueux ou irréparables après récupération et diagnostic. Évaluation de leur état afin de confirmer leur impossibilité de réutilisation. Enregistrement de leur statut BROKE dans l'outil de gestion du parc et réalisation des démarches de sortie, de réforme ou de recyclage conformément aux procédures de l'entreprise."
-      },
-      {
-        titre: "Mise à jour et clôture du cycle de vie",
-        texte: "Mise à jour définitive de l'inventaire informatique après le traitement du laptop. Vérification de la cohérence entre son statut, son affectation et son historique. Archivage des informations relatives à son parcours et clôture de son cycle de vie dans le parc informatique."}
+      {titre: "Gestion des équipements BROKE",
+        texte: "Identification des laptops cassés, défectueux ou irréparables après récupération et diagnostic. Évaluation de leur état afin de confirmer leur impossibilité de réutilisation. Enregistrement de leur statut BROKE dans l'outil de gestion du parc et réalisation des démarches de sortie, de réforme ou de recyclage conformément aux procédures de l'entreprise."},
+      {titre: "Mise à jour et clôture du cycle de vie",
+       texte: "Mise à jour définitive de l'inventaire informatique après le traitement du laptop. Vérification de la cohérence entre son statut, son affectation et son historique. Archivage des informations relatives à son parcours et clôture de son cycle de vie dans le parc informatique."}
     ],
 
     difficultes: [
