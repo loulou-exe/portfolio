@@ -392,7 +392,7 @@ projets: [
         solution: "Réaliser un diagnostic matériel afin de déterminer si le laptop est réutilisable, éligible au don ou définitivement hors service."}
     ],
 
-    competences: ["B2.1", "B2.2", "B1.1"],
+    competences: ["B1.1", "B1.4", "B1.5", "B2.2"],
 
     resultat: "Le projet a pour objectif de mettre en place un suivi complet et structuré du cycle de vie des laptops au sein de l'entreprise. De la commande à la sortie du parc, chaque étape permet d'assurer la traçabilité des équipements, de fiabiliser les informations de l'inventaire, d'améliorer la gestion des stocks et de garantir la sécurité des données. Le suivi de l'obsolescence et la mise en place de procédures de blanchiment, de don ou de sortie BROKE permettent également d'optimiser la gestion et la valorisation du matériel informatique.",
 
