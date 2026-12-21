@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-21T15:57:11.319Z",
+ "generatedAt": "2026-12-21T18:58:06.324Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -660,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+   "date": "2026-12-21T16:00:57.000Z",
+   "summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des entreprises, tout en…",
+   "source": "lmi"
+  },
+  {
    "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
    "date": "2026-12-21T15:31:28.000Z",
@@ -860,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
    "date": "2026-12-11T10:14:15.000Z",
    "summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677 enregistreurs…",
-   "source": "lmi"
-  },
-  {
-   "title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
-   "date": "2026-12-11T08:12:30.000Z",
-   "summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves persistantes sur la…",
    "source": "lmi"
   }
  ]
