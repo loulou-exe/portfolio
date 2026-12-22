@@ -25,7 +25,7 @@ globalThis.PORTFOLIO = {
     nom: "Louise GUERRERO",
     titre: "Étudiante en BTS SIO option SISR",
     accroche: "Je suis actuellement en Alternance chez Helpline !",
-    derniereMiseAJour: "2026-12-21",         
+    derniereMiseAJour: "2026-12-22",         
     description: "Voici le Portfolio de mon BTS SIO option SISR : projets, alternance, veille et documentation techniques."
   },
 
@@ -38,7 +38,7 @@ globalThis.PORTFOLIO = {
     formEndpoint: "https://formspree.io/f/xeagyboo"                // URL Formspree/Getform… (optionnel) ; sinon le formulaire ouvre ton client mail
   },
 
-  /* ---------------- À propos ---------------- */
+  /* ---------------- Profil (affiché sur la page CV) ---------------- */
   apropos: {
     presentation: "Je suis Louise GUERRERO ! Après avoir eu quelques experiences professionnelles, j’ai choisi de reprendre mes études chez INGETIS pour préparer un BTS SIO option SISR en alternance. Mon intérêt pour l’informatique s’est confirmé autour de l’infrastructure, des réseaux et de la cybersécurité : j’aime comprendre comment un système d’information fonctionne, puis le déployer et le sécuriser. Au sein d'Helpline, je suis Technicienne de proximité : ces missions m'ont permises de voir une multitude de domaines informatiques, et en formation j’ai réalisé plusieurs travaux sur un hyperviseur (Windows & Linux) et sur Cisco. À terme, je souhaite poursuivre mes études dans l'audit voire même mêler le droit et cette technicité.",
     parcours: [
@@ -84,7 +84,12 @@ globalThis.PORTFOLIO = {
               "En tant que manager, supervision des équipes, gestion des priorités, résolution des incidents opérationnels, suivi des performances et coordination des activités."] }
     ],
     langues: [{ langue: "ANGLAIS & ESPAGNOL", niveau: "C1" }],
-    interets: ["Litterature, Jujitsu brésilien, Jeux vidéos"]
+    interets: ["Litterature, Jujitsu brésilien, Jeux vidéos"],
+    /* Badges et certifications : un bloc par élément, dans les crochets. Exemple à copier :
+       { titre: "Nom de la certification", organisme: "Organisme", date: "2027", statut: "Obtenue",
+         badge: "assets/badge.png", lien: "https://..." }
+       statut, badge et lien sont facultatifs. */
+    certifications: []
   },
 
   /* ---------------- Formation ---------------- */

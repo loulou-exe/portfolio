@@ -37,7 +37,7 @@
     return '<span class="btn disabled" aria-disabled="true">' + esc(label) + ' — fichier à ajouter</span>';
   }
   function panel(title, body, cls) {
-    return '<section class="panel ' + (cls || '') + '"><h2 class="panel-h"><span class="screws" aria-hidden="true"></span>' + title +
+    return '<section class="panel ' + (cls || '') + '"><h2 class="panel-h">' + title +
       '</h2><div class="panel-b">' + body + '</div></section>';
   }
   function scan(o, acc) {
@@ -81,7 +81,7 @@
   /* Chaque équipement de la topologie reste une « rubrique » (LED, console, supervision) ;
      `page` + `anchor` donnent sa destination : une page regroupée et l'encart précis à atteindre. */
   var SECTIONS = [
-    { id: 'apropos', slug: 'a-propos', page: 'a-propos', anchor: '', label: 'À propos', host: 'SRV-PRINCIPAL', device: 'Serveur principal', desc: 'Présentation, parcours, motivations et objectifs.' },
+    { id: 'apropos', slug: 'presentation', page: 'cv', anchor: '', label: 'Présentation', host: 'SRV-PRINCIPAL', device: 'Serveur principal', desc: 'Présentation, motivations et objectifs.' },
     { id: 'cv', slug: 'cv', page: 'cv', anchor: '', label: 'CV', host: 'PC-CLIENT01', device: 'Poste client', desc: 'Curriculum vitae : formation, expériences, compétences.' },
     { id: 'formation', slug: 'formation', page: 'formation-alternance', anchor: 'formation', label: 'Formation', host: 'SW-CORE', device: 'Switch principal', desc: 'BTS SIO option SISR : contenu, technologies, travaux pratiques.' },
     { id: 'alternance', slug: 'alternance', page: 'formation-alternance', anchor: 'alternance', label: 'Alternance', host: 'FW-01', device: 'Pare-feu', desc: "L'entreprise d'accueil, l'environnement technique, les problèmes résolus." },
@@ -94,19 +94,20 @@
   ];
   /* Pages de la navigation principale (les pages regroupées portent plusieurs rubriques) */
   var PAGES = {
-    'a-propos': 'À propos', 'cv': 'CV', 'formation-alternance': 'Formation & Alternance',
+    'cv': 'CV', 'formation-alternance': 'Formation & Alternance',
     'realisations-projets': 'Réalisations & Projets', 'veille': 'Veille', 'contact': 'Contact'
   };
-  var NAV = ['', 'a-propos', 'cv', 'formation-alternance', 'realisations-projets', 'veille', 'contact'];
+  var NAV = ['', 'cv', 'formation-alternance', 'realisations-projets', 'veille', 'contact'];
   var MULTI = { 'formation-alternance': 1, 'realisations-projets': 1 };
   function routeOf(s) { return '#/' + s.page + (s.anchor ? '/' + s.anchor : ''); }
   /* Anciennes adresses (liens existants, favoris) -> nouvelles pages + encart. Retourne null si rien à rediriger. */
-  var LEGACY = { formation: ['formation-alternance', 'formation'], alternance: ['formation-alternance', 'alternance'], competences: ['formation-alternance', 'e5'],
+  var LEGACY = { 'a-propos': ['cv', ''], formation: ['formation-alternance', 'formation'], alternance: ['formation-alternance', 'alternance'], competences: ['formation-alternance', 'e5'],
     'tableau-e5': ['formation-alternance', 'e5'], realisations: ['realisations-projets', 'realisations'], projets: ['realisations-projets', 'projets'], documentation: ['realisations-projets', 'documentation'] };
   function canonical(hash) {
     var r = parse(hash), L = LEGACY[r.name];
     if (!L) return null;
     if ((r.name === 'projets' || r.name === 'documentation') && r.param) return null;   /* fiche détaillée : on garde l'adresse */
+    if (!L[1]) return '#/' + L[0];
     return '#/' + L[0] + '/' + enc(r.name === 'formation' && r.param ? r.param : L[1]);   /* #/formation/tp-ec1 -> ancre du TP */
   }
   function sec(id) { return SECTIONS.filter(function (s) { return s.id === id; })[0]; }
@@ -251,7 +252,7 @@
     var pk = PACKETS.map(function (p) {
       return '<circle class="pkt" r="2.4"><animateMotion dur="' + p[1] + 's" begin="' + p[2] + 's" repeatCount="indefinite" path="' + p[0] + '"/></circle>';
     }).join('');
-    var junctions = [100, 210, 320, 650, 760, 870, 980].map(function (x) {
+    var junctions = [210, 320, 650, 760, 870, 980].map(function (x) {
       return '<circle class="junction" cx="' + x + '" cy="320" r="3.5"/>';
     }).join('');
     return '<svg class="topo" viewBox="0 0 1340 630" role="group" aria-label="Topologie du réseau : chaque équipement ouvre une rubrique du portfolio">' +
@@ -276,13 +277,13 @@
     }).join('');
     return '<div class="page home">' +
       '<div class="home-head"><p class="prompt">root@portfolio:~# ./explore --network</p><h1>' + t(M.nom) + '</h1>' +
-      '<p class="lead">' + t(M.titre) + ' — ' + t(M.accroche) + '</p>' +
+      '<p class="hero-role">' + t(M.titre) + '</p><p class="hero-status"><span class="led-dot green"></span>' + t(M.accroche) + '</p>' +
       '<p class="hint">// Cliquez sur un équipement pour ouvrir la rubrique (clavier : Tab puis Entrée). Survolez une ligne des tableaux pour le repérer sur le schéma.</p></div>' +
       '<div class="home-grid">' +
-      '<section class="panel topo-panel"><h2 class="panel-h"><span class="screws"></span>Topologie — vue logique</h2><div class="panel-b">' +
+      '<section class="panel topo-panel"><h2 class="panel-h">Topologie — vue logique</h2><div class="panel-b">' +
       '<div class="topo-scroll" id="topoScroll">' + topologySvg() + '</div><div class="tip" id="tip" role="status"></div>' +
       '<div class="legend"><span>Filtrer :</span><button type="button" data-ledf="green" aria-pressed="false"><i class="led-dot green"></i> complète</button><button type="button" data-ledf="orange" aria-pressed="false"><i class="led-dot orange"></i> à compléter</button><button type="button" data-ledf="red" aria-pressed="false"><i class="led-dot red"></i> vide</button><span>traits orange : WAN / DMZ</span></div></div></section>' +
-      '<aside class="panel nms" aria-label="Panneau de supervision"><h2 class="panel-h"><span class="screws"></span>Supervision</h2><div class="panel-b"><table><tbody>' +
+      '<aside class="panel nms" aria-label="Panneau de supervision"><h2 class="panel-h">Supervision</h2><div class="panel-b"><table><tbody>' +
       '<tr><td>Équipements</td><td>' + nodesCount + '</td></tr>' +
       '<tr><td>État du réseau</td><td class="st-' + netCls + '">' + net + '</td></tr>' +
       '<tr><td>Rubriques complètes</td><td>' + okCount + '/' + SECTIONS.length + '</td></tr>' +
@@ -356,27 +357,18 @@
     return f ? f.libelle : code;
   }
 
-  /* ------------------------- À propos ------------------------- */
-  function apropos() {
-    var a = D.apropos || {}, c = D.contact || {};
-    var photo = c.photo ? '<figure><img src="' + esc(c.photo) + '" alt="Photo de profil" loading="lazy" style="max-width:220px"></figure>' : '<div class="ph" style="width:200px">Emplacement — photo<br>(contact.photo)</div>';
-    var brief = tabs('ap', [
-      { label: 'Pourquoi le SISR ?', html: '<p>' + t(a.pourquoi) + '</p>' },
-      { label: 'Objectifs professionnels', html: ul(a.objectifs) },
-      { label: 'Centres d\'intérêt', html: ul(a.interets) }
-    ]);
-    var sh = '<pre class="term" id="shellOut" role="log" aria-live="polite">$ help\nCommandes : whoami · parcours · pourquoi · objectifs · interets · ls · goto &lt;rubrique&gt; · theme · clear</pre>' +
-      '<form class="term-in" id="shellForm" autocomplete="off"><span class="p">visiteur@portfolio:~$</span><input id="shellIn" aria-label="Commande" spellcheck="false" placeholder="tape une commande…"></form>' +
-      '<div class="chips" style="margin-top:10px">' + ['whoami', 'parcours', 'pourquoi', 'objectifs', 'interets'].map(function (k) { return '<button type="button" class="chip" data-cmd="' + k + '">' + k + '</button>'; }).join('') + '</div>';
-    return '<div class="page">' + head('apropos', 'À propos', 'Qui je suis, d\'où je viens et où je vais.') +
-      panel('Présentation', '<div style="display:flex;gap:16px;flex-wrap:wrap">' + photo + '<div style="flex:1 1 240px"><p>' + t(a.presentation) + '</p></div></div>') +
-      panel('Parcours', '<ol class="steps">' + (a.parcours || []).map(function (p) { return '<li><h3>' + t(p.periode) + '</h3><p>' + t(p.texte) + '</p></li>'; }).join('') + '</ol>') +
-      panel('En bref', brief) +
-      panel('Terminal — interroge mon profil', sh) + '</div>';
-  }
-
   /* ------------------------- CV ------------------------- */
+  function certifications(list) {
+    if (!list || !list.length) return '<p class="tbd">À compléter — aucun badge ni certification ajouté pour le moment</p>';
+    return '<ul class="certs">' + list.map(function (x) {
+      return '<li class="cert">' + (x.badge ? '<img src="' + esc(x.badge) + '" alt="Badge ' + esc(x.titre) + '" loading="lazy">' : '') +
+        '<div><h3>' + t(x.titre) + '</h3><p>' + t(x.organisme) + (x.date ? ', ' + t(x.date) : '') + '</p>' +
+        (x.statut ? '<span class="tag c">' + esc(x.statut) + '</span>' : '') +
+        (x.lien ? ' <a href="' + esc(x.lien) + '" target="_blank" rel="noopener">Vérifier</a>' : '') + '</div></li>';
+    }).join('') + '</ul>';
+  }
   function cv() {
+    var a = D.apropos || {};
     var v = D.cv || {}, c = D.contact || {}, id = v.identite || {}, M = D.meta || {};
     var btns = (c.cvPdf ? '<a class="btn" href="' + esc(c.cvPdf) + '" target="_blank" rel="noopener">Consulter le CV (PDF)</a> <a class="btn" href="' + esc(c.cvPdf) + '" download>Télécharger</a> ' :
       '<span class="btn disabled" aria-disabled="true">CV PDF — à ajouter (contact.cvPdf)</span> ') + '<button type="button" class="btn" data-print>Imprimer cette page</button>' +
@@ -392,13 +384,25 @@
     var exps = '<ol class="steps">' + (v.experiences || []).map(function (e) {
       return '<li><h3>' + t(e.poste) + ' — ' + t(e.entreprise) + '</h3><p>' + t(e.periode) + '</p>' + ul(e.missions) + '</li>';
     }).join('') + '</ol>';
-    var divers = '<h3>Langues</h3><ul>' + (v.langues || []).map(function (l) { return '<li>' + t(l.langue) + ' : ' + t(l.niveau) + '</li>'; }).join('') + '</ul><h3>Centres d\'intérêt</h3>' + ul(v.interets);
-    return '<div class="page">' + head('cv', 'Curriculum vitae', 'Voici la version web (la version PDF reste bien sur à disposition).') + '<p>' + btns + '</p>' +
+    var divers = '<h3>Langues</h3><ul>' + (v.langues || []).map(function (l) { return '<li>' + t(l.langue) + ' : ' + t(l.niveau) + '</li>'; }).join('') + '</ul><h3>Centres d\'intérêt</h3>' + ul((v.interets || []).concat(a.interets || []));
+    var photo = c.photo ? '<img class="cv-photo" src="' + esc(c.photo) + '" alt="Photo de profil">' : '';
+    var brief = tabs('ap', [
+      { label: 'Pourquoi le SISR ?', html: '<p>' + t(a.pourquoi) + '</p>' },
+      { label: 'Objectifs professionnels', html: ul(a.objectifs) }
+    ]);
+    var sh = '<pre class="term" id="shellOut" role="log" aria-live="polite">$ help\nCommandes : whoami · parcours · pourquoi · objectifs · interets · ls · goto &lt;rubrique&gt; · theme · clear</pre>' +
+      '<form class="term-in" id="shellForm" autocomplete="off"><span class="p">visiteur@portfolio:~$</span><input id="shellIn" aria-label="Commande" spellcheck="false" placeholder="tape une commande…"></form>' +
+      '<div class="chips" style="margin-top:10px">' + ['whoami', 'parcours', 'pourquoi', 'objectifs', 'interets'].map(function (k) { return '<button type="button" class="chip" data-cmd="' + k + '">' + k + '</button>'; }).join('') + '</div>';
+    return '<div class="page">' + head('cv', 'Curriculum vitae', 'Voici la version web (la version PDF reste bien sûr à disposition).') + '<p>' + btns + '</p>' +
+      panel('Présentation', '<div class="cv-intro">' + photo + '<p>' + t(a.presentation) + '</p></div>') +
       panel('Informations personnelles', '<dl class="kv"><dt>Nom</dt><dd>' + t(M.nom) + '</dd><dt>E-mail</dt><dd>' + t(c.email) + '</dd><dt>Adresse</dt><dd>' + t(id.adresse) +
         '</dd><dt>Téléphone</dt><dd>' + t(id.telephone) + '</dd></dl>') +
       panel('Parcours détaillé', tabs('cv', [
         { label: 'Formation', html: formations }, { label: 'Expériences', html: exps },
-        { label: 'Compétences techniques', html: comp }, { label: 'Langues · centres d’intérêt', html: divers }])) + '</div>';
+        { label: 'Compétences techniques', html: comp }, { label: 'Langues · centres d’intérêt', html: divers }])) +
+      panel('Badges & certifications', certifications(v.certifications)) +
+      panel('En bref', brief) +
+      panel('Terminal — interroge mon profil', sh) + '</div>';
   }
 
 
@@ -810,7 +814,6 @@
   /* ------------------------- routeur ------------------------- */
   var ROUTES = {
     '': function () { return { html: home(), title: 'Portfolio BTS SIO SISR — topologie réseau' }; },
-    'a-propos': function () { return { html: apropos(), title: 'À propos' }; },
     'cv': function () { return { html: cv(), title: 'CV' }; },
     'formation-alternance': function () { return { html: formationAlternance(), title: 'Formation & Alternance' }; },
     'realisations-projets': function () { return { html: realisationsProjets(), title: 'Réalisations & Projets' }; },
@@ -1005,7 +1008,7 @@
     });
   }
 
-  /* terminal « à propos » */
+  /* terminal de la page CV */
   function shellExec(raw) {
     var out = g('shellOut'); if (!out) return;
     var parts = raw.trim().split(/\s+/), cmd = (parts[0] || '').toLowerCase(), a = D.apropos || {}, M = D.meta || {}, res, tgt;
