@@ -89,7 +89,11 @@ globalThis.PORTFOLIO = {
        { titre: "Nom de la certification", organisme: "Organisme", date: "2027", statut: "Obtenue",
          badge: "assets/badge.png", lien: "https://..." }
        statut, badge et lien sont facultatifs. */
-    certifications: []
+    certifications: [
+       { titre: "Atelier RGPD - Module 1 : LE RGPD ET SES NOTIONS CLES", organisme: "CNIL", date: "2026", statut: "Obtenue",
+         badge: "assets/CNILM1.png""},
+       { titre: "Introduction à la cybersécurité", organisme: "CiscoNetworkAcademy", date: "2026", statut: "En cours d'obtention",
+         badge: "assets/badge.png", lien: "https://..." }]
   },
 
   /* ---------------- Formation ---------------- */
