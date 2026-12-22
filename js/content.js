@@ -90,8 +90,18 @@ globalThis.PORTFOLIO = {
          badge: "assets/badge.png", lien: "https://..." }
        statut, badge et lien sont facultatifs. */
     certifications: [
-      { titre: "Atelier RGPD, module 1 : le RGPD et ses notions clés", organisme: "CNIL", date: "2026", statut: "Obtenue",
+      { titre: "Atelier RGPD, module 1 : Le RGPD et ses notions clés.", organisme: "CNIL", date: "2026", statut: "Obtenue",
         lien: "assets/CNILM1.pdf" },
+       { titre: "Atelier RGPD, module 2 : Les principes de la protection des données.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
+        /*lien: "assets/CNILM2.pdf"*/},
+       { titre: "Atelier RGPD, module 3 : Les responsabilités des acteurs.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
+        /*lien: "assets/CNILM3.pdf"*/},
+         { titre: "Atelier RGPD, module 4 : Le DPO et les outils de la conformité.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
+        /*lien: "assets/CNILM4.pdf"*/},
+         { titre: "Atelier RGPD, module 5 : Les collectivités territoriales.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
+        /*lien: "assets/CNILM5.pdf"*/},
+         { titre: "Atelier RGPD, module 6 : Travail et données personnelles.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
+        /*lien: "assets/CNILM6.pdf"*/},
       { titre: "Introduction à la cybersécurité", organisme: "Cisco Networking Academy", date: "2026", statut: "En cours d'obtention" }
     ],
   },
