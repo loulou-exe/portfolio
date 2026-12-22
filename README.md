@@ -39,7 +39,7 @@ La matrice de compétences se remplit **toute seule** : elle relie chaque compé
 
 ## Architecture des pages et correspondance topologie → rubriques
 
-Le menu compte 7 entrées : **Accueil · À propos · CV · Formation & Alternance · Réalisations & Projets · Veille · Contact**.
+Le menu compte 6 entrées : **Accueil · CV · Formation & Alternance · Réalisations & Projets · Veille · Contact**.
 Chaque équipement de la topologie ouvre directement l'**encart** correspondant (ancre dans l'URL) :
 
 | Équipement | Rubrique | Destination |
@@ -52,7 +52,7 @@ Chaque équipement de la topologie ouvre directement l'**encart** correspondant 
 | NAS | Documentation | `#/realisations-projets/documentation` |
 | Serveur de supervision | Veille | `#/veille` (inchangée) |
 | Routeur / passerelle | Contact | `#/contact` |
-| Serveur principal | À propos | `#/a-propos` |
+| Serveur principal | Présentation | `#/cv` |
 | Poste client | CV | `#/cv` |
 
 Les anciennes adresses (`#/formation`, `#/alternance`, `#/competences`, `#/realisations`, `#/projets`, `#/documentation`, `#/formation/tp-ec1`…) sont redirigées automatiquement vers le bon encart. Les fiches détaillées `#/projets/<id>` et `#/documentation/<id>` sont conservées.
