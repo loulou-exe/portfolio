@@ -20,6 +20,7 @@
     <a class="brand" href="#/" aria-label="Accueil — topologie réseau"><span class="led-dot green"></span><span>portfolio<span class="long">@sisr</span>:~</span></a>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Navigation principale"></nav>
+    <div class="fs-ctl"><label for="fsRange" title="Taille des caractères">Aa</label><input type="range" id="fsRange" min="90" max="150" step="10" value="100" aria-label="Taille des caractères"><output id="fsOut" for="fsRange">100 %</output></div>
     <button class="theme-toggle" id="themeToggle" type="button" aria-label="Changer de thème (bleu clair / bleu nuit)" title="Thème clair / sombre">◐ Thème</button>
   </header>
   <main id="main" tabindex="-1"></main>
@@ -29,5 +30,16 @@
   <script src="js/content.js"></script>
   <script src="js/veille.js"></script>
   <script src="js/app.js"></script>
+<script>
+  (function(){
+    var r=document.getElementById("fsRange"),o=document.getElementById("fsOut"),bar=document.querySelector(".topbar"),root=document.documentElement;
+    function hh(){root.style.setProperty("--hh",bar.offsetHeight+"px")}
+    function set(v){v=Math.min(150,Math.max(90,+v||100));r.value=v;o.textContent=v+" %";r.setAttribute("aria-valuetext",v+" %");root.style.setProperty("--fs",v/100);hh()}
+    var v=100;try{v=localStorage.getItem("fontScale")||100}catch(e){}
+    set(v);
+    r.addEventListener("input",function(){set(r.value);try{localStorage.setItem("fontScale",r.value)}catch(e){}});
+    window.addEventListener("resize",hh);
+  })();
+  </script>
 </body>
 </html>
