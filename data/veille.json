@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-22T09:57:09.906Z",
+ "generatedAt": "2026-12-22T13:08:17.494Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -659,6 +660,20 @@
    "source": "cnil"
   },
   {
+   "title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+   "date": "2026-12-22T12:30:00.000Z",
+   "summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+   "date": "2026-12-22T10:49:57.000Z",
+   "summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également d’intégrer d’éventuelles…",
+   "source": "lmi"
+  },
+  {
    "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
    "date": "2026-12-22T09:14:46.000Z",
@@ -852,20 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
    "date": "2026-12-14T07:15:00.000Z",
    "summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours du week-end des 12 et…",
-   "source": "lmi"
-  },
-  {
-   "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
-   "date": "2026-12-11T14:58:19.000Z",
-   "summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le dispositif NIS 2.",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
-   "date": "2026-12-11T13:52:02.000Z",
-   "summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans authentification…",
    "source": "lmi"
   }
  ]
