@@ -91,7 +91,7 @@ globalThis.PORTFOLIO = {
        statut, badge et lien sont facultatifs. */
     certifications: [
        { titre: "Atelier RGPD - Module 1 : LE RGPD ET SES NOTIONS CLES", organisme: "CNIL", date: "2026", statut: "Obtenue",
-         badge: "assets/CNILM1.png""},
+         badge: "assets/CNILM1.pdf""},
        { titre: "Introduction à la cybersécurité", organisme: "CiscoNetworkAcademy", date: "2026", statut: "En cours d'obtention",
          badge: "assets/badge.png", lien: "https://..." }]
   },
