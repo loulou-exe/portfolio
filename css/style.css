@@ -458,7 +458,7 @@ html{font-size:calc(100% * var(--fs,1))}
 
 /* évite tout débordement horizontal quand le texte est agrandi */
 main{overflow-wrap:break-word}
-.page,.page *{min-width:0}
+.page,.panel,.panel-b,.home-grid>*,.cols>*{min-width:0}
 .topo{min-width:760px}
 .btn,.tag,.chip{max-width:100%}
 .btn{white-space:normal}
@@ -474,3 +474,17 @@ input,textarea,select{max-width:100%;min-width:0}
 .toc .chip{flex:none;min-width:max-content;max-width:none}
 .toc{scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
 .panel,.zone-block{scroll-margin-top:calc(var(--hh,46px) + 70px * var(--fs,1))}
+
+/* aucun mot coupé quand le texte est agrandi : on passe à la ligne entre les blocs */
+.led-dot{flex:none}
+.hosttag{flex-wrap:wrap}
+.hosttag [class^="st-"],.hostitem{white-space:nowrap}
+.skill-groups{grid-template-columns:repeat(auto-fit,minmax(min(100%,calc(300px * var(--fs,1))),1fr))}
+.skill,.skill-group-items .skill{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 12px}
+.skill>span:first-child{flex:1 1 11em}
+.bars .bar{grid-template-columns:minmax(0,calc(240px * var(--fs,1))) minmax(40px,1fr) 2.5em}
+.vbars .vbar{grid-template-columns:minmax(0,calc(160px * var(--fs,1))) minmax(40px,1fr) 2.5em}
+@media (max-width:700px){
+  .bars .bar,.vbars .vbar{grid-template-columns:minmax(0,1fr) 2.5em;gap:4px 10px}
+  .bars .bar>span:first-child,.vbars .vbar>span:first-child{grid-column:1/-1}
+}
