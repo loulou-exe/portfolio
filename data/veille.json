@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:17:11.630Z",
+ "generatedAt": "2026-12-24T09:58:21.948Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "date": "2026-12-24T08:00:00.000Z",
+   "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal configurés révèlent…",
+   "source": "lmi"
+  },
+  {
    "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
    "date": "2026-12-22T13:55:30.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
    "date": "2026-12-14T08:15:01.000Z",
    "summary": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et implantée au Campus Cyber, cette structure pourra mobiliser plus de 600…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
-   "date": "2026-12-14T07:30:00.000Z",
-   "summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être submergées par la…",
    "source": "lmi"
   }
  ]
