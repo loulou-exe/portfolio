@@ -1,10 +1,11 @@
 {
- "generatedAt": "2026-12-28T13:12:55.020Z",
+ "generatedAt": "2026-12-28T15:57:23.202Z",
  "sources": {
   "anssi": {
-   "ok": true,
-   "url": "https://cyber.gouv.fr/actualites/rss/",
-   "count": 20
+   "ok": false,
+   "count": 20,
+   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
+   "keptFromPrevious": true
   },
   "certfr": {
    "ok": true,
@@ -659,6 +660,34 @@
    "source": "cnil"
   },
   {
+   "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "date": "2026-12-28T15:18:04.000Z",
+   "summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à rebours avant une…",
+   "source": "lmi"
+  },
+  {
+   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "date": "2026-12-28T14:32:02.000Z",
+   "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les menaces et par des…",
+   "source": "lmi"
+  },
+  {
+   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "date": "2026-12-28T14:27:14.000Z",
+   "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "date": "2026-12-28T14:12:00.000Z",
+   "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à l'interconnexion des SI…",
+   "source": "lmi"
+  },
+  {
    "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
    "date": "2026-12-28T10:33:47.000Z",
@@ -838,34 +867,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
    "date": "2026-12-16T15:18:47.000Z",
    "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de…",
-   "source": "lmi"
-  },
-  {
-   "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-   "date": "2026-12-16T07:30:00.000Z",
-   "summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins de 80 000 comptes…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
-   "date": "2026-12-15T12:00:00.000Z",
-   "summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique. Bruxelles attribue…",
-   "source": "lmi"
-  },
-  {
-   "title": "iLovePDF victime d'une fuite de données après une intrusion",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
-   "date": "2026-12-15T10:17:02.000Z",
-   "summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques. Les noms, prénoms et adresses e-mail d'un nombre limité d'utilisateurs ont pu être copiés, tandis que les documents et les données…",
-   "source": "lmi"
-  },
-  {
-   "title": "La cybersécurité reste un point faible des TPE-PME françaises",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
-   "date": "2026-12-15T09:24:39.000Z",
-   "summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et…",
    "source": "lmi"
   }
  ]
