@@ -92,8 +92,8 @@ globalThis.PORTFOLIO = {
     certifications: [
       { titre: "Atelier RGPD, module 1 : Le RGPD et ses notions clés.", organisme: "CNIL", date: "2026", statut: "Obtenue",
         lien: "assets/CNILM1.pdf" },
-       { titre: "Atelier RGPD, module 2 : Les principes de la protection des données.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
-        /*lien: "assets/CNILM2.pdf"*/},
+       { titre: "Atelier RGPD, module 2 : Les principes de la protection des données.", organisme: "CNIL", date: "2026", statut: "Obtenue",
+        lien: "assets/CNILM2.pdf"},
        { titre: "Atelier RGPD, module 3 : Les responsabilités des acteurs.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
         /*lien: "assets/CNILM3.pdf"*/},
          { titre: "Atelier RGPD, module 4 : Le DPO et les outils de la conformité.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
