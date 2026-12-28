@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-28T10:12:14.293Z",
+ "generatedAt": "2026-12-28T13:12:55.020Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
@@ -660,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+   "date": "2026-12-28T10:33:47.000Z",
+   "summary": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+   "source": "lmi"
+  },
+  {
    "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
    "date": "2026-12-25T15:27:38.000Z",
@@ -860,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
    "date": "2026-12-15T09:24:39.000Z",
    "summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des sauvegardes régulières et…",
-   "source": "lmi"
-  },
-  {
-   "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
-   "date": "2026-12-14T15:24:27.000Z",
-   "summary": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif est de détecter les effets de bord avant leur déploiement, à l'heure où les…",
    "source": "lmi"
   }
  ]
