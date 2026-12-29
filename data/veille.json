@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T09:59:42.750Z",
+ "generatedAt": "2026-12-29T13:07:48.107Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "date": "2026-12-29T12:10:15.000Z",
+   "summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré, vice-présidente chez Capgemini…",
+   "source": "lmi"
+  },
+  {
+   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+   "date": "2026-12-29T11:32:24.000Z",
+   "summary": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic affirme avoir expérimenté ce mécanisme pour lutter contre les fermes de comptes…",
+   "source": "lmi"
+  },
+  {
    "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
    "date": "2026-12-29T09:14:34.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
    "date": "2026-12-17T12:08:37.000Z",
    "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement de certains modèles…",
-   "source": "lmi"
-  },
-  {
-   "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-   "date": "2026-12-17T10:55:11.000Z",
-   "summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous support du langage…",
-   "source": "lmi"
-  },
-  {
-   "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
-   "date": "2026-12-17T07:15:00.000Z",
-   "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilégiés par le…",
    "source": "lmi"
   }
  ]
