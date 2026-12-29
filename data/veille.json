@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:30:06.483Z",
+ "generatedAt": "2026-12-29T09:59:42.750Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+   "date": "2026-12-29T09:14:34.000Z",
+   "summary": "Google DeepMind déploie de nouvelles protections sur ses modèles Gemini Carbon et Neon afin d'empêcher leur utilisation pour affaiblir les systèmes de chiffrement. Cette décision intervient dans un contexte de préoccupations croissantes autour des capacités…",
+   "source": "lmi"
+  },
+  {
+   "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+   "date": "2026-12-29T08:06:34.000Z",
+   "summary": "Le PDG de Microsoft préconise de dissocier les capacités des agents d'intelligence artificielle de leurs droits d'action sur les systèmes informatiques. Il plaide également pour une évaluation de l'IA fondée sur ses bénéfices concrets plutôt que sur les seuls…",
+   "source": "lmi"
+  },
+  {
    "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
    "date": "2026-12-28T15:18:04.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
    "date": "2026-12-17T07:15:00.000Z",
    "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays privilégiés par le…",
-   "source": "lmi"
-  },
-  {
-   "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-   "date": "2026-12-17T07:00:00.000Z",
-   "summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique…",
-   "source": "lmi"
-  },
-  {
-   "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-   "date": "2026-12-16T15:18:47.000Z",
-   "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026. Les bases de…",
    "source": "lmi"
   }
  ]
