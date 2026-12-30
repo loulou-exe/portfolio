@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:57:21.163Z",
+ "generatedAt": "2026-12-30T18:59:32.324Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,13 @@
    "source": "cnil"
   },
   {
+   "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+   "date": "2026-12-30T16:51:11.000Z",
+   "summary": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants. L'un d'eux, P7, dissimule les adresses de ses serveurs d'exfiltration dans des…",
+   "source": "lmi"
+  },
+  {
    "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
    "date": "2026-12-30T14:23:34.000Z",
@@ -859,13 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
    "date": "2026-12-21T10:41:09.000Z",
    "summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des…",
-   "source": "lmi"
-  },
-  {
-   "title": "Microsoft avance de deux ans son calendrier post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
-   "date": "2026-12-21T08:05:01.000Z",
-   "summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie…",
    "source": "lmi"
   }
  ]
