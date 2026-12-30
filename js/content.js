@@ -102,7 +102,7 @@ globalThis.PORTFOLIO = {
         /*lien: "assets/CNILM5.pdf"*/},
          { titre: "Atelier RGPD, module 6 : Travail et données personnelles.", organisme: "CNIL", date: "2026", statut: "En cours d'obtention",
         /*lien: "assets/CNILM6.pdf"*/},
-      { titre: "Introduction à la cybersécurité", organisme: "Cisco Networking Academy", date: "2026", statut: "En cours d'obtention", 
+      { titre: "Introduction à la cybersécurité", organisme: "Cisco Networking Academy", date: "2026", statut: "Obtenue", 
         lien: "assets/ICYBCISCO.pdf" }
     ],
   },
