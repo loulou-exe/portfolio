@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:56:21.980Z",
+ "generatedAt": "2026-12-30T13:05:09.801Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "date": "2026-12-30T11:53:13.000Z",
+   "summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+   "date": "2026-12-30T09:53:43.000Z",
+   "summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message revendiquant l’intrusion sous…",
+   "source": "lmi"
+  },
+  {
    "title": "Google confirme le vol de code de deux modèles Gemini 4",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
    "date": "2026-12-29T16:07:58.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
    "date": "2026-12-18T13:34:46.000Z",
    "summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
-   "source": "lmi"
-  },
-  {
-   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-   "date": "2026-12-18T12:03:45.000Z",
-   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072 bits minimum. Cette…",
-   "source": "lmi"
-  },
-  {
-   "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-   "date": "2026-12-17T16:53:48.000Z",
-   "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environnements Apache, le…",
    "source": "lmi"
   }
  ]
