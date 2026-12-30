@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:05:09.801Z",
+ "generatedAt": "2026-12-30T15:57:21.163Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -173,6 +173,20 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
    "date": "2026-12-30T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+   "source": "certfr"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "source": "certfr"
+  },
+  {
+   "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+   "date": "2026-12-30T00:00:00.000Z",
+   "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "source": "certfr"
   },
   {
@@ -362,20 +376,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
    "date": "2026-12-11T00:00:00.000Z",
    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   "date": "2026-12-11T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "source": "certfr"
-  },
-  {
-   "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
-   "date": "2026-12-11T00:00:00.000Z",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
    "source": "certfr"
   },
   {
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+   "date": "2026-12-30T14:23:34.000Z",
+   "summary": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les défaillances de leurs…",
+   "source": "lmi"
+  },
+  {
+   "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+   "date": "2026-12-30T13:35:16.000Z",
+   "summary": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire, Isoskèle, tandis…",
+   "source": "lmi"
+  },
+  {
    "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
    "date": "2026-12-30T11:53:13.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
    "date": "2026-12-21T08:05:01.000Z",
    "summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant cryptographie…",
-   "source": "lmi"
-  },
-  {
-   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-   "date": "2026-12-18T15:54:19.000Z",
-   "summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de conformité vise notamment à…",
-   "source": "lmi"
-  },
-  {
-   "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
-   "date": "2026-12-18T13:34:46.000Z",
-   "summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
    "source": "lmi"
   }
  ]
