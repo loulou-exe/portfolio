@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T13:03:38.538Z",
+ "generatedAt": "2026-12-31T15:56:14.927Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -221,7 +221,7 @@
    "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
    "date": "2026-12-24T00:00:00.000Z",
-   "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le…",
+   "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause…",
    "source": "certfr"
   },
   {
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+   "date": "2026-12-31T14:15:00.000Z",
+   "summary": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS. Cette mesure pourrait contraindre les DSI à revoir le…",
+   "source": "lmi"
+  },
+  {
+   "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+   "date": "2026-12-31T13:15:00.000Z",
+   "summary": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows. Après avoir préconisé l'abandon des machines concernées, le constructeur recommande désormais de supprimer les…",
+   "source": "lmi"
+  },
+  {
    "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
    "date": "2026-12-31T12:45:00.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
    "date": "2026-12-22T12:30:00.000Z",
    "summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments examinés par des…",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
-   "date": "2026-12-22T10:49:57.000Z",
-   "summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également d’intégrer d’éventuelles…",
-   "source": "lmi"
-  },
-  {
-   "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
-   "date": "2026-12-22T09:14:46.000Z",
-   "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
    "source": "lmi"
   }
  ]
