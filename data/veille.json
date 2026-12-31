@@ -1,11 +1,10 @@
 {
- "generatedAt": "2026-12-31T01:07:52.798Z",
+ "generatedAt": "2026-12-31T03:59:56.145Z",
  "sources": {
   "anssi": {
-   "ok": false,
-   "count": 20,
-   "error": "https://cyber.gouv.fr/actualites/atom/ : flux vide ou format non reconnu",
-   "keptFromPrevious": true
+   "ok": true,
+   "url": "https://cyber.gouv.fr/actualites/rss/",
+   "count": 20
   },
   "certfr": {
    "ok": true,
