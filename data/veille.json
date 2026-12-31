@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T07:21:46.651Z",
+ "generatedAt": "2026-12-31T09:57:15.971Z",
  "sources": {
   "anssi": {
    "ok": true,
@@ -659,6 +659,20 @@
    "source": "cnil"
   },
   {
+   "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+   "date": "2026-12-31T08:07:28.000Z",
+   "summary": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges. Un chercheur de Wakefield a publié un code d'exploitation le 30…",
+   "source": "lmi"
+  },
+  {
+   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "date": "2026-12-31T07:45:00.000Z",
+   "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source proche du dossier…",
+   "source": "lmi"
+  },
+  {
    "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
    "date": "2026-12-30T16:51:11.000Z",
@@ -852,20 +866,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
    "date": "2026-12-21T15:31:28.000Z",
    "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
-   "source": "lmi"
-  },
-  {
-   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-   "date": "2026-12-21T12:59:07.000Z",
-   "summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
-   "source": "lmi"
-  },
-  {
-   "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
-   "date": "2026-12-21T10:41:09.000Z",
-   "summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des…",
    "source": "lmi"
   }
  ]
